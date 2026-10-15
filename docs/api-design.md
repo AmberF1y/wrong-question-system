@@ -815,3 +815,36 @@ Source：reference（S1～S8）、questionId、chunkNumber（从零起）、ques
 `/api/ai/calls` 的 CallEntry 扩展为 `{taskId,fileName,call,kind,targetPath,purpose}`：IMAGE 或 RAG；targetPath 指向实际页面，purpose 为 RECOGNITION / EMBEDDING / GENERATION。两类账本的自增 call.id 只在各自表内唯一；全局列表以 createdAt、kind、id 排序，不能把 call.id 当作全局业务 ID。`/api/ai/statistics` 的调用汇总涵盖三种用途，taskCount 等任务数字仍指图片任务。每日额度由两者共享。
 
 新增错误包括 RAG_INVALID_QUESTION / SUBJECT / STATUS、RAG_FOCUS_NOT_FOUND（400），会话或请求不存在（404），RAG_SESSION_BUSY / INDEX_BUSY / IDEMPOTENCY_CONFLICT / RETRY_NOT_ALLOWED / SOURCE_CHANGED（409），CORPUS_LIMIT / CHUNK_LIMIT（413），QUEUE_FULL / AI_DAILY_LIMIT（429）。处理期间错误记录在异步 Request 中，轮询通常返回 HTTP 200 与 status=FAILED。RAG_INVALID_OUTPUT 表示模型格式或引用未通过核验。取消和重启恢复不自动重发 HTTP；详情见 `docs/rag-usage.md`。
+
+
+## 32. F-014 关键词检索预览
+
+POST /api/rag/retrieval/preview，返回 200。读取最新题库并在内存中分块，不写索引、会话、请求或调用记录，不触发外部模型或额度预占，因此不要求幂等请求头。仅预览当前问题的关键词检索；不接收追问上下文或模拟向量。
+
+~~~json
+{
+  "question": "链表反转时为什么会丢失 next",
+  "rootId": 3,
+  "reviewStatus": "ACTIVE",
+  "focusQuestionId": 42,
+  "topK": 5
+}
+~~~
+
+question 为非空 1～2000 字；rootId、focusQuestionId 若提供须为正整数；reviewStatus 可为空或 ACTIVE / MASTERED；topK 可为空（使用服务端配置），否则为 1～8。科目必须为根节点，指定题目须在当前范围内，校验与正式问答一致。
+
+返回 Preview：
+
+| 字段 | 含义 |
+| --- | --- |
+| query / topK | 去除首尾空白的问题、片段预算 |
+| questionCount / chunkCount | 当前范围的题目数、临时片段数 |
+| matchedChunkCount | 有正 BM25 分数的片段数，可能大于展示数 |
+| queryTerms | 去重并稳定排序的有效检索词 |
+| hits | 经过同题最多两片段限制后的结果 |
+| elapsedMillis | 此次同步预览的服务端耗时毫秒；不是性能基线 |
+| warnings | 关键词模式、追问和分数的解释边界 |
+
+每个 hit 包含 questionId、chunkNumber（零起）、subject、knowledgePoints、excerpt、keywordScore（BM25）、rankingScore（融合与指定题优先分数）、keywordRank、matchedTerms、focused。无词语重合的指定题可以入选，此时 keywordRank=null、matchedTerms=[]、focused=true。分数不是概率或正确率。
+
+题库为空或无匹配时 hits=[]，HTTP 仍为 200。当前题数 / 临时片段超过配置上限返回 413；topK 超出 1～8 返回 400，包含服务层错误 RAG_INVALID_TOP_K 或请求字段校验错误。预览不保存历史快照，之后打开原题可能已有变化。无新增数据库表或迁移。

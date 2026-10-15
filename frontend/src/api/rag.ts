@@ -1,4 +1,6 @@
 import http from './http'
+import type { RagPreview, RagPreviewInput } from '../types/rag'
+export async function previewRagRetrieval(input: RagPreviewInput): Promise<RagPreview> { return (await http.post<RagPreview>('/rag/retrieval/preview', input)).data }
 import type { RagAsk, RagConfiguration, RagIndexStatus, RagPage, RagRequest, RagSession } from '../types/rag'
 export async function getRagConfiguration(): Promise<RagConfiguration> { return (await http.get<RagConfiguration>('/rag/configuration')).data }
 export async function getRagIndex(rootId?: number): Promise<RagIndexStatus> { return (await http.get<RagIndexStatus>('/rag/index', { params: { rootId } })).data }

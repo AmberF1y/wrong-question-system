@@ -18,6 +18,21 @@ public class RagRetriever {
 
     public record Hit(Document document, double score, String method) {}
 
+    public record Evidence(
+            Hit hit,
+            double keywordScore,
+            Double cosineSimilarity,
+            Integer keywordRank,
+            Integer semanticRank,
+            List<String> matchedTerms) {}
+
+    public record Explanation(
+            List<String> queryTerms,
+            int documentCount,
+            int keywordCandidateCount,
+            int semanticCandidateCount,
+            List<Evidence> results) {}
+
     private static final Pattern TERMS =
             Pattern.compile("[\\p{IsHan}]+|[\\p{L}\\p{N}_]+", Pattern.UNICODE_CHARACTER_CLASS);
     private static final Set<String> STOP =
@@ -51,8 +66,24 @@ public class RagRetriever {
             int topK,
             double minimumSimilarity,
             Long focusId) {
-        if (documents.isEmpty()) return List.of();
-        Set<String> queryTerms = new HashSet<>(tokenize(query));
+        return explain(query, documents, queryVector, topK, minimumSimilarity, focusId)
+                .results()
+                .stream()
+                .map(Evidence::hit)
+                .toList();
+    }
+
+    public Explanation explain(
+            String query,
+            List<Document> documents,
+            double[] queryVector,
+            int topK,
+            double minimumSimilarity,
+            Long focusId) {
+        if (topK < 1 || topK > 8)
+            throw new IllegalArgumentException("topK must be between 1 and 8");
+        List<String> queryTerms = tokenize(query).stream().distinct().sorted().toList();
+        if (documents.isEmpty()) return new Explanation(queryTerms, 0, 0, 0, List.of());
         Map<Long, Map<String, Integer>> terms = new HashMap<>();
         Map<String, Integer> frequency = new HashMap<>();
         Map<Long, Integer> lengths = new HashMap<>();
@@ -91,8 +122,10 @@ public class RagRetriever {
             }
         }
         Map<Long, Double> fused = new HashMap<>();
-        rank(lexical, fused);
-        rank(semantic, fused);
+        Map<Long, Document> byId = new HashMap<>();
+        documents.forEach(d -> byId.put(d.id(), d));
+        var keywordRanks = rank(lexical, fused, byId);
+        var semanticRanks = rank(semantic, fused, byId);
         List<Document> ordered = new ArrayList<>(documents);
         ordered.sort(
                 Comparator.<Document>comparingDouble(
@@ -103,7 +136,7 @@ public class RagRetriever {
                         .reversed()
                         .thenComparing(Document::questionId, Comparator.reverseOrder())
                         .thenComparingInt(Document::chunkNumber));
-        List<Hit> result = new ArrayList<>();
+        List<Evidence> result = new ArrayList<>();
         Map<Long, Integer> perQuestion = new HashMap<>();
         for (Document doc : ordered) {
             boolean focus = Objects.equals(focusId, doc.questionId());
@@ -116,31 +149,56 @@ public class RagRetriever {
                             : lexical.containsKey(doc.id()) && semantic.containsKey(doc.id())
                                     ? "HYBRID"
                                     : semantic.containsKey(doc.id()) ? "SEMANTIC" : "KEYWORD";
-            result.add(new Hit(doc, focus ? 1 + score : score, method));
+            result.add(
+                    new Evidence(
+                            new Hit(doc, focus ? 1 + score : score, method),
+                            lexical.getOrDefault(doc.id(), 0d),
+                            semantic.get(doc.id()),
+                            keywordRanks.get(doc.id()),
+                            semanticRanks.get(doc.id()),
+                            queryTerms.stream()
+                                    .filter(t -> terms.get(doc.id()).containsKey(t))
+                                    .toList()));
             perQuestion.merge(doc.questionId(), 1, Integer::sum);
             if (result.size() == topK) break;
         }
-        return result;
+        return new Explanation(
+                queryTerms, documents.size(), lexical.size(), semantic.size(), List.copyOf(result));
     }
 
-    private void rank(Map<Long, Double> scores, Map<Long, Double> fused) {
+    private Map<Long, Integer> rank(
+            Map<Long, Double> scores, Map<Long, Double> fused, Map<Long, Document> documents) {
         var entries = new ArrayList<>(scores.entrySet());
         entries.sort(
                 Map.Entry.<Long, Double>comparingByValue()
                         .reversed()
+                        .thenComparingLong(e -> documents.get(e.getKey()).questionId())
+                        .thenComparingInt(e -> documents.get(e.getKey()).chunkNumber())
                         .thenComparing(Map.Entry.comparingByKey()));
-        for (int i = 0; i < Math.min(50, entries.size()); i++)
+        Map<Long, Integer> ranks = new HashMap<>();
+        for (int i = 0; i < Math.min(50, entries.size()); i++) {
             fused.merge(entries.get(i).getKey(), 1.0 / (60 + i + 1), Double::sum);
+            ranks.put(entries.get(i).getKey(), i + 1);
+        }
+        return ranks;
     }
 
     public double cosine(double[] a, double[] b) {
         if (a.length != b.length || a.length == 0) return -1;
+        double scaleA = 0, scaleB = 0;
+        for (int i = 0; i < a.length; i++) {
+            if (!Double.isFinite(a[i]) || !Double.isFinite(b[i])) return -1;
+            scaleA = Math.max(scaleA, Math.abs(a[i]));
+            scaleB = Math.max(scaleB, Math.abs(b[i]));
+        }
+        if (scaleA == 0 || scaleB == 0) return -1;
         double dot = 0, aa = 0, bb = 0;
         for (int i = 0; i < a.length; i++) {
-            dot += a[i] * b[i];
-            aa += a[i] * a[i];
-            bb += b[i] * b[i];
+            double x = a[i] / scaleA, y = b[i] / scaleB;
+            dot += x * y;
+            aa += x * x;
+            bb += y * y;
         }
-        return aa == 0 || bb == 0 ? -1 : dot / Math.sqrt(aa * bb);
+        return Math.max(-1, Math.min(1, dot / Math.sqrt(aa * bb)));
     }
 }

@@ -220,17 +220,7 @@ public class RagIndexService {
     }
 
     public List<String> split(String text) {
-        int overlap = Math.min(config.chunkOverlap(), config.chunkSize() / 3);
-        List<String> result = new ArrayList<>();
-        for (int start = 0; start < text.length(); ) {
-            int end = Math.min(text.length(), start + config.chunkSize());
-            if (end < text.length() && Character.isHighSurrogate(text.charAt(end - 1))) end--;
-            result.add(text.substring(start, end));
-            if (end == text.length()) break;
-            start = end - overlap;
-            if (start > 0 && Character.isLowSurrogate(text.charAt(start))) start++;
-        }
-        return result;
+        return RagChunker.split(text, config.chunkSize(), config.chunkOverlap());
     }
 
     public String fingerprint() {

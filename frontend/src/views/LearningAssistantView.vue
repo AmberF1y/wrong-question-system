@@ -44,6 +44,7 @@
             <el-button :disabled="busy" @click="refresh">刷新</el-button>
           </div>
           <p class="rag-note">只使用当前范围内的错题文本。相关片段会发送到已配置的模型服务；图片不会用于问答。资料不足时会说明原因，生成解释请结合原题核对。</p>
+          <RagRetrievalPreview :question="question" :root-id="rootId" :review-status="reviewStatus" :focus-question-id="focusId" :disabled="busy || !!pendingId || followUp" />
         </el-card>
         <el-card v-if="!history.items.length" shadow="never" class="rag-gap"><p class="rag-note">可以查找同类错题、比较正确答案与错误原因，或从错题详情进入并追问。回答来源会显示在这里。</p></el-card>
         <article v-for="request in history.items" :key="request.id" class="rag-gap">
@@ -76,6 +77,7 @@ import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import AppPageHeader from '../components/AppPageHeader.vue'
 import MathText from '../components/MathText.vue'
+import RagRetrievalPreview from '../components/RagRetrievalPreview.vue'
 import { getKnowledgePointTree } from '../api/knowledge-points'
 import { askRag, buildRagIndex, cancelRagRequest, createRagSession, deleteRagSession, getRagConfiguration, getRagHistory, getRagIndex, getRagRequest, getRagSessions, retryRagRequest } from '../api/rag'
 import { isRagActive, ragMethods, ragPhase, ragStatus, type RagConfiguration, type RagIndexStatus, type RagPage, type RagRequest, type RagSession } from '../types/rag'

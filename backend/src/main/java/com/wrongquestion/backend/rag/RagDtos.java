@@ -18,6 +18,36 @@ public final class RagDtos {
 
     public record IndexCommand(Long rootId) {}
 
+    public record PreviewInput(
+            @NotBlank @Size(max = 2000) String question,
+            @Positive Long rootId,
+            String reviewStatus,
+            @Positive Long focusQuestionId,
+            @Min(1) @Max(8) Integer topK) {}
+
+    public record PreviewHit(
+            long questionId,
+            int chunkNumber,
+            String subject,
+            List<String> knowledgePoints,
+            String excerpt,
+            double keywordScore,
+            double rankingScore,
+            Integer keywordRank,
+            List<String> matchedTerms,
+            boolean focused) {}
+
+    public record Preview(
+            String query,
+            int topK,
+            int questionCount,
+            int chunkCount,
+            int matchedChunkCount,
+            List<String> queryTerms,
+            List<PreviewHit> hits,
+            long elapsedMillis,
+            List<String> warnings) {}
+
     public record Configuration(
             boolean generationEnabled,
             boolean demo,
