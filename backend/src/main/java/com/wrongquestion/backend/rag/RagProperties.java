@@ -24,4 +24,5 @@ public record RagProperties(
         @DecimalMin("0") @DecimalMax("1") double minimumSimilarity,
         @DecimalMin("0") BigDecimal inputPricePerMillion,
         @DecimalMin("0") BigDecimal outputPricePerMillion,
-        @DecimalMin("0") BigDecimal embeddingPricePerMillion) {}
+        @DecimalMin("0") BigDecimal embeddingPricePerMillion,
+        boolean evidenceGateEnabled) {}

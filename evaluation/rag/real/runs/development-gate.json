@@ -1,0 +1,3914 @@
+{
+  "version" : "evidence-gate",
+  "createdAt" : "2026-12-10T12:43:17.262880Z",
+  "split" : "development",
+  "corpusSha256" : "6eeeec18719eabaafdc5a3de7134bfca404dc67b4c57f747d210740eb74dc552",
+  "queriesSha256" : "368fb8dcca5f1d2d64f8905890b6cf413e47a1ec5586bf1f7b78376cfaca5e57",
+  "embeddingInputSha256" : "0e86af1f76c2b17373b46167cabbbf13b836ddbf60eac4db278452dfe438e8a5",
+  "embeddingModel" : "qwen3-embedding-0.6b",
+  "embeddingArtifact" : "sha256:06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+  "chatModel" : "qwen2.5-3b-instruct",
+  "chatArtifact" : "sha256:626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+  "runtime" : "llama.cpp-b7501-vulkan-emb-cuda-chat-temp0-seed42-json-object",
+  "topK" : 6,
+  "chunkSize" : 900,
+  "overlap" : 100,
+  "minimumSimilarity" : 0.45,
+  "dimensions" : 1024,
+  "generatesAnswers" : true,
+  "evidenceGateEnabled" : true,
+  "embeddingMillis" : 16919,
+  "embeddingInputTokens" : 4520,
+  "embeddingCalls" : 14,
+  "results" : [ {
+    "query" : {
+      "id" : "D01",
+      "split" : "development",
+      "category" : "边界推理",
+      "question" : "有序表里出现多个相等的元素，命中一个以后为什么还得往左找？",
+      "subject" : "408",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ {
+        "questionId" : 1,
+        "anchor" : "找到相等项仍收缩右边界",
+        "expected" : "找到相等项后继续缩小右边界，避免漏掉更早的相等项。"
+      } ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.06110608243340574,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 12,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.033826867540503576,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.033826867540503576,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.033826867540503576,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 3,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.027279214892902158,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.02296638634934715,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.06110608243340574,
+          "cosineSimilarity" : 0.6220984518934898,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.02296638634934715,
+          "cosineSimilarity" : 0.5349951786730598,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.02296638634934715,
+          "cosineSimilarity" : 0.5202022184519592,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 5,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.0,
+          "cosineSimilarity" : 0.4816172976411547,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 3,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.027279214892902158,
+          "cosineSimilarity" : 0.45665282185518596,
+          "rankScore" : 0.015384615384615385
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.06110608243340574,
+          "cosineSimilarity" : 0.6220984518934898,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 1,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.06110608243340574,
+      "cosineSimilarity" : 0.6220984518934898
+    }, {
+      "questionId" : 2,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.02296638634934715,
+      "cosineSimilarity" : 0.5202022184519592
+    }, {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.027279214892902158,
+      "cosineSimilarity" : 0.45665282185518596
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.4496808421714794
+    }, {
+      "questionId" : 5,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.4816172976411547
+    }, {
+      "questionId" : 6,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.34027803587611444
+    }, {
+      "questionId" : 7,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.02296638634934715,
+      "cosineSimilarity" : 0.5349951786730598
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3673648499217637
+    }, {
+      "questionId" : 9,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.34554178685573617
+    }, {
+      "questionId" : 10,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.033826867540503576,
+      "cosineSimilarity" : 0.41039185935315836
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.033826867540503576,
+      "cosineSimilarity" : 0.43999816437720995
+    }, {
+      "questionId" : 12,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.033826867540503576,
+      "cosineSimilarity" : 0.3900964579616625
+    }, {
+      "questionId" : 13,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3993079358175269
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2918278106862735
+    }, {
+      "questionId" : 15,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.02296638634934715,
+      "cosineSimilarity" : 0.3577533273035309
+    }, {
+      "questionId" : 16,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.31401248317826913
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.38131405791057515
+    }, {
+      "questionId" : 18,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3833906627545839
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.36682424627441906
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 1,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.398442337669395
+    } ],
+    "generation" : {
+      "status" : "ANSWERED",
+      "answer" : "命中一个以后还得往左找是因为在左闭右开区间 [left,right)，找到相等项仍需要收缩右边界，以确保找到第一个相等元素。[S1]",
+      "citations" : [ "S1" ],
+      "errorCode" : null,
+      "inputTokens" : 371,
+      "outputTokens" : 60,
+      "millis" : 1143
+    }
+  }, {
+    "query" : {
+      "id" : "D02",
+      "split" : "development",
+      "category" : "术语改写",
+      "question" : "改完当前节点的指向就无法往后走，入循环需要先留住哪个引用？",
+      "subject" : "408",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ {
+        "questionId" : 2,
+        "anchor" : "先保存 next",
+        "expected" : "在覆盖 current.next 之前保存原 next／后继引用。"
+      } ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03086907642487676,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.02489394468262068,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 6,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03086907642487676,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.02489394468262068,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03086907642487676,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 12,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.020958226018781088,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.03086907642487676,
+          "cosineSimilarity" : 0.6433022396130068,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 8,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.0,
+          "cosineSimilarity" : 0.4786834527236359,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.03086907642487676,
+          "cosineSimilarity" : 0.46945120157129927,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.02489394468262068,
+          "cosineSimilarity" : 0.45974299911070515,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 5,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.0,
+          "cosineSimilarity" : 0.45620172937752773,
+          "rankScore" : 0.015384615384615385
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.03086907642487676,
+          "cosineSimilarity" : 0.6433022396130068,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 1,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.02489394468262068,
+      "cosineSimilarity" : 0.45974299911070515
+    }, {
+      "questionId" : 2,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03086907642487676,
+      "cosineSimilarity" : 0.6433022396130068
+    }, {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3961427364754942
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3019069257175165
+    }, {
+      "questionId" : 5,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.45620172937752773
+    }, {
+      "questionId" : 6,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03086907642487676,
+      "cosineSimilarity" : 0.4356296555405195
+    }, {
+      "questionId" : 7,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03086907642487676,
+      "cosineSimilarity" : 0.46945120157129927
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.4786834527236359
+    }, {
+      "questionId" : 9,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.38029731270311384
+    }, {
+      "questionId" : 10,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.02489394468262068,
+      "cosineSimilarity" : 0.4409872410303037
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.44404634013840444
+    }, {
+      "questionId" : 12,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.020958226018781088,
+      "cosineSimilarity" : 0.3291399128196085
+    }, {
+      "questionId" : 13,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.37916182467942705
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.020958226018781088,
+      "cosineSimilarity" : 0.29440681648077577
+    }, {
+      "questionId" : 15,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.020958226018781088,
+      "cosineSimilarity" : 0.31641475545245934
+    }, {
+      "questionId" : 16,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.28281789490357817
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.38223397763999833
+    }, {
+      "questionId" : 18,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.367522106113347
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.35854268599862277
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 1,
+      "keywordCoverage" : 0.03086907642487676,
+      "cosineSimilarity" : 0.4199476933285906
+    } ],
+    "generation" : {
+      "status" : "ANSWERED",
+      "answer" : "入循环需要先留住 next 引用。[S1]",
+      "citations" : [ "S1" ],
+      "errorCode" : null,
+      "inputTokens" : 373,
+      "outputTokens" : 31,
+      "millis" : 510
+    }
+  }, {
+    "query" : {
+      "id" : "D03",
+      "split" : "development",
+      "category" : "范围过滤",
+      "question" : "显式栈做二叉搜索树中序，弹出某节点后下一步往哪里走？",
+      "subject" : "408",
+      "reviewStatus" : "MASTERED",
+      "focusQuestionId" : null,
+      "checks" : [ {
+        "questionId" : 3,
+        "anchor" : "弹出访问，再转到右子树",
+        "expected" : "访问弹出的节点，再进入其右子树。"
+      } ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 3,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.22384727854688205,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.06395636529910916,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 3,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.22384727854688205,
+          "cosineSimilarity" : 0.7521359446065294,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 8,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.0,
+          "cosineSimilarity" : 0.48526021761097815,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 3,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.22384727854688205,
+          "cosineSimilarity" : 0.7521359446065294,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.22384727854688205,
+      "cosineSimilarity" : 0.7521359446065294
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3739838486068595
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.48526021761097815
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3764971186484597
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.23635293246797137
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.06395636529910916,
+      "cosineSimilarity" : 0.32186382579540607
+    } ],
+    "generation" : {
+      "status" : "ANSWERED",
+      "answer" : "弹出访问后，再转到右子树。[S1]",
+      "citations" : [ "S1" ],
+      "errorCode" : null,
+      "inputTokens" : 371,
+      "outputTokens" : 33,
+      "millis" : 520
+    }
+  }, {
+    "query" : {
+      "id" : "D04",
+      "split" : "development",
+      "category" : "组合来源",
+      "question" : "从起点找最少边数。全图无权时如何做，边带非负权时适合换成什么？",
+      "subject" : "408",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ {
+        "questionId" : 5,
+        "anchor" : "BFS 队列按层遍历",
+        "expected" : "无权使用 BFS 按层求最短路。"
+      }, {
+        "questionId" : 6,
+        "anchor" : "所有边权非负",
+        "expected" : "非负权使用 Dijkstra。"
+      } ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 6,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.06781220939226203,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03390610469613101,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 5,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03390610469613101,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 5,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.03390610469613101,
+          "cosineSimilarity" : 0.6717644308560121,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 6,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.06781220939226203,
+          "cosineSimilarity" : 0.6689892004280432,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.0,
+          "cosineSimilarity" : 0.5219624049152632,
+          "rankScore" : 0.015873015873015872
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 6,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.06781220939226203,
+          "cosineSimilarity" : 0.6689892004280432,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 5,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.03390610469613101,
+          "cosineSimilarity" : 0.6717644308560121,
+          "rankScore" : 0.032266458495966696
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 1,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.4052853617026766
+    }, {
+      "questionId" : 2,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3215779529427114
+    }, {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.26955934707165574
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3125493413418687
+    }, {
+      "questionId" : 5,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03390610469613101,
+      "cosineSimilarity" : 0.6717644308560121
+    }, {
+      "questionId" : 6,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.06781220939226203,
+      "cosineSimilarity" : 0.6689892004280432
+    }, {
+      "questionId" : 7,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.5219624049152632
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2943322502192203
+    }, {
+      "questionId" : 9,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.23464300554168888
+    }, {
+      "questionId" : 10,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.33027370175608434
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03390610469613101,
+      "cosineSimilarity" : 0.3985225028226336
+    }, {
+      "questionId" : 12,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.24179880392981368
+    }, {
+      "questionId" : 13,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.24471021308317098
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.29466335125444787
+    }, {
+      "questionId" : 15,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.283090712564892
+    }, {
+      "questionId" : 16,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2811006327117345
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.23437841424646352
+    }, {
+      "questionId" : 18,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.23553282367683723
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.30135349176315523
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 1,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.31084820391757956
+    } ],
+    "generation" : {
+      "status" : "ANSWERED",
+      "answer" : "全图无权时，从起点找最少边数的方法是使用广度优先搜索（BFS）。边带非负权时，适合换成 Dijkstra 算法。[S1],[S2]",
+      "citations" : [ "S1", "S2" ],
+      "errorCode" : null,
+      "inputTokens" : 482,
+      "outputTokens" : 66,
+      "millis" : 1019
+    }
+  }, {
+    "query" : {
+      "id" : "D05",
+      "split" : "development",
+      "category" : "工程细节",
+      "question" : "为什么 0/1 背包压成一行时，容量从小到大走会错？",
+      "subject" : "408",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ {
+        "questionId" : 7,
+        "anchor" : "正序会重复使用当前物品",
+        "expected" : "正序读取本轮已更新状态，会重复选择当前物品。"
+      } ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.2610953235579754,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.06617091193647076,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.04873110290537614,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03308545596823538,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 4,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03308545596823538,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.2610953235579754,
+          "cosineSimilarity" : 0.8119502413359142,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 5,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.0,
+          "cosineSimilarity" : 0.4895560127575879,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.06617091193647076,
+          "cosineSimilarity" : 0.47004732732452,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.0,
+          "cosineSimilarity" : 0.46231721599517944,
+          "rankScore" : 0.015625
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2610953235579754,
+          "cosineSimilarity" : 0.8119502413359142,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 1,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.46231721599517944
+    }, {
+      "questionId" : 2,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.06617091193647076,
+      "cosineSimilarity" : 0.47004732732452
+    }, {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.39009129869561004
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03308545596823538,
+      "cosineSimilarity" : 0.43428493002528323
+    }, {
+      "questionId" : 5,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.4895560127575879
+    }, {
+      "questionId" : 6,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.4420048838512315
+    }, {
+      "questionId" : 7,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.2610953235579754,
+      "cosineSimilarity" : 0.8119502413359142
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.4222310063620942
+    }, {
+      "questionId" : 9,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3606545472937616
+    }, {
+      "questionId" : 10,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.35179817260300167
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.4242905495316508
+    }, {
+      "questionId" : 12,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.31756095252153255
+    }, {
+      "questionId" : 13,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.38099350124311254
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.40419623463622334
+    }, {
+      "questionId" : 15,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03308545596823538,
+      "cosineSimilarity" : 0.3572793041044198
+    }, {
+      "questionId" : 16,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.04873110290537614,
+      "cosineSimilarity" : 0.3742669058164659
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2962189320505359
+    }, {
+      "questionId" : 18,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.27778328564103827
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.32287026763015025
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 1,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3989285774234201
+    } ],
+    "generation" : {
+      "status" : "ERROR",
+      "answer" : "回答缺少可核对的来源引用",
+      "citations" : [ ],
+      "errorCode" : "RAG_INVALID_OUTPUT",
+      "inputTokens" : 360,
+      "outputTokens" : 77,
+      "millis" : 1167
+    }
+  }, {
+    "query" : {
+      "id" : "D06",
+      "split" : "development",
+      "category" : "组合来源",
+      "question" : "比较 FIFO 和 LRU 的牺牲页依据，再说查不到 TLB 是否一定缺页。",
+      "subject" : "408",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ {
+        "questionId" : 11,
+        "anchor" : "LRU 依据最近访问时间；FIFO 依据进入内存的先后",
+        "expected" : "LRU 按最近使用，FIFO 按进入内存先后。"
+      }, {
+        "questionId" : 12,
+        "anchor" : "快表未命中不等于需要从磁盘调页",
+        "expected" : "TLB miss 先查页表，未必缺页。"
+      } ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.20925450190684708,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 12,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.08707261994875053,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 8,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.04353630997437526,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.04353630997437526,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.035109262009346026,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 12,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.08707261994875053,
+          "cosineSimilarity" : 0.7331564255790571,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.20925450190684708,
+          "cosineSimilarity" : 0.7202226306306034,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.0,
+          "cosineSimilarity" : 0.4618796235393213,
+          "rankScore" : 0.015873015873015872
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 12,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.08707261994875053,
+          "cosineSimilarity" : 0.7331564255790571,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.20925450190684708,
+          "cosineSimilarity" : 0.7202226306306034,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 1,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.04353630997437526,
+      "cosineSimilarity" : 0.38268133321841413
+    }, {
+      "questionId" : 2,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3727131840418404
+    }, {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.314111953154122
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.33151994352259784
+    }, {
+      "questionId" : 5,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.39808878422544997
+    }, {
+      "questionId" : 6,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.31168621542883823
+    }, {
+      "questionId" : 7,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.35132401343525416
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.04353630997437526,
+      "cosineSimilarity" : 0.33797936917328886
+    }, {
+      "questionId" : 9,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.40786419638101523
+    }, {
+      "questionId" : 10,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3814170466721943
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.20925450190684708,
+      "cosineSimilarity" : 0.7202226306306034
+    }, {
+      "questionId" : 12,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.08707261994875053,
+      "cosineSimilarity" : 0.7331564255790571
+    }, {
+      "questionId" : 13,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.40457741569114986
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.4618796235393213
+    }, {
+      "questionId" : 15,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.302395484363977
+    }, {
+      "questionId" : 16,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3083683841241472
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3824031543521653
+    }, {
+      "questionId" : 18,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.035109262009346026,
+      "cosineSimilarity" : 0.3934988991825501
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3722377902430643
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 1,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3672001942528382
+    } ],
+    "generation" : {
+      "status" : "ERROR",
+      "answer" : "回答缺少可核对的来源引用",
+      "citations" : [ ],
+      "errorCode" : "RAG_INVALID_OUTPUT",
+      "inputTokens" : 493,
+      "outputTokens" : 89,
+      "millis" : 1377
+    }
+  }, {
+    "query" : {
+      "id" : "D07",
+      "split" : "development",
+      "category" : "组合来源",
+      "question" : "同一个进程的线程分不分开保存调用栈？递归调用次数多会增大什么空间？",
+      "subject" : "408",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ {
+        "questionId" : 9,
+        "anchor" : "但各有栈和程序计数器",
+        "expected" : "同进程各线程有自己的栈。"
+      }, {
+        "questionId" : 8,
+        "anchor" : "递归深度决定调用栈空间",
+        "expected" : "递归深度增大调用栈占用。"
+      } ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 9,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10706744936211364,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 8,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10095433080112966,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.05001666386427399,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03158195202941182,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03158195202941182,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.025468833468427828,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 9,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.10706744936211364,
+          "cosineSimilarity" : 0.6493594402834745,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 8,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.10095433080112966,
+          "cosineSimilarity" : 0.5446612127318778,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 9,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10706744936211364,
+          "cosineSimilarity" : 0.6493594402834745,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 8,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10095433080112966,
+          "cosineSimilarity" : 0.5446612127318778,
+          "rankScore" : 0.03225806451612903
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 1,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3409826480245664
+    }, {
+      "questionId" : 2,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.05001666386427399,
+      "cosineSimilarity" : 0.3616155325237112
+    }, {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.025468833468427828,
+      "cosineSimilarity" : 0.3388708049971616
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.018434711834862175,
+      "cosineSimilarity" : 0.39490005964815017
+    }, {
+      "questionId" : 5,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.28700836863316814
+    }, {
+      "questionId" : 6,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.21331127429368085
+    }, {
+      "questionId" : 7,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3688703155612046
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.10095433080112966,
+      "cosineSimilarity" : 0.5446612127318778
+    }, {
+      "questionId" : 9,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.10706744936211364,
+      "cosineSimilarity" : 0.6493594402834745
+    }, {
+      "questionId" : 10,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3203066296347626
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03158195202941182,
+      "cosineSimilarity" : 0.3508880293250179
+    }, {
+      "questionId" : 12,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.33112458409970325
+    }, {
+      "questionId" : 13,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.33054596301197336
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.025468833468427828,
+      "cosineSimilarity" : 0.40086592187421544
+    }, {
+      "questionId" : 15,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03158195202941182,
+      "cosineSimilarity" : 0.3062549455524982
+    }, {
+      "questionId" : 16,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3499013684358636
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.025468833468427828,
+      "cosineSimilarity" : 0.3955011289545745
+    }, {
+      "questionId" : 18,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3147297684782619
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3324637324521699
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 1,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3688742407655626
+    } ],
+    "generation" : {
+      "status" : "ANSWERED",
+      "answer" : "同一个进程的线程分不开保存调用栈。递归调用次数多会增大栈空间。[S1],[S2]",
+      "citations" : [ "S1", "S2" ],
+      "errorCode" : null,
+      "inputTokens" : 473,
+      "outputTokens" : 50,
+      "millis" : 806
+    }
+  }, {
+    "query" : {
+      "id" : "D08",
+      "split" : "development",
+      "category" : "细节定位",
+      "question" : "估算 RTO 时，Karn 为什么不用已经重传的报文对应的 RTT？",
+      "subject" : "408",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ {
+        "questionId" : 31,
+        "anchor" : "因为无法区分确认的是哪一次发送",
+        "expected" : "无法区分 ACK 对应原发送还是重传。"
+      } ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 31,
+          "chunkNumber" : 1,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.1572837747637843,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 31,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.11215699474004094,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.030638339878391905,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.030638339878391905,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.030638339878391905,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.030638339878391905,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 31,
+          "chunkNumber" : 1,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.1572837747637843,
+          "cosineSimilarity" : 0.7725698461902135,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 31,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.11215699474004094,
+          "cosineSimilarity" : 0.7259919333165628,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.0,
+          "cosineSimilarity" : 0.45315455636098084,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.030638339878391905,
+          "cosineSimilarity" : 0.4512670384966225,
+          "rankScore" : 0.015625
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 31,
+          "chunkNumber" : 1,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1572837747637843,
+          "cosineSimilarity" : 0.7725698461902135,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 31,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.11215699474004094,
+          "cosineSimilarity" : 0.7259919333165628,
+          "rankScore" : 0.03225806451612903
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 1,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3433764264303616
+    }, {
+      "questionId" : 2,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.030638339878391905,
+      "cosineSimilarity" : 0.3780702956337466
+    }, {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.24020678598129236
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.28498047253464553
+    }, {
+      "questionId" : 5,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3012634017353586
+    }, {
+      "questionId" : 6,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3314649837335341
+    }, {
+      "questionId" : 7,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.030638339878391905,
+      "cosineSimilarity" : 0.3519709926514755
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.337744137400122
+    }, {
+      "questionId" : 9,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.29049995383767396
+    }, {
+      "questionId" : 10,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2799209252954238
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.41371428998302356
+    }, {
+      "questionId" : 12,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3838989299233375
+    }, {
+      "questionId" : 13,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2862010283415894
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.45315455636098084
+    }, {
+      "questionId" : 15,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.030638339878391905,
+      "cosineSimilarity" : 0.44606825263076916
+    }, {
+      "questionId" : 16,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.030638339878391905,
+      "cosineSimilarity" : 0.4512670384966225
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3747232476511819
+    }, {
+      "questionId" : 18,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.34099478572293407
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.11215699474004094,
+      "cosineSimilarity" : 0.7259919333165628
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 1,
+      "keywordCoverage" : 0.1572837747637843,
+      "cosineSimilarity" : 0.7725698461902135
+    } ],
+    "generation" : {
+      "status" : "ANSWERED",
+      "answer" : "估算 RTO 时，Karn 不使用已经重传的报文对应的 RTT，因为无法区分确认的是哪一次发送。[S1],[S2]",
+      "citations" : [ "S1", "S2" ],
+      "errorCode" : null,
+      "inputTokens" : 1340,
+      "outputTokens" : 56,
+      "millis" : 1194
+    }
+  }, {
+    "query" : {
+      "id" : "D09",
+      "split" : "development",
+      "category" : "术语改写",
+      "question" : "一条一致性读要从历史行版本里挑出可见版本，题库说用哪两类信息？",
+      "subject" : "Java",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ {
+        "questionId" : 20,
+        "anchor" : "利用行版本、undo log 与 Read View 判断可见版本",
+        "expected" : "行历史／undo log 和 Read View。"
+      } ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 20,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.19219318794187146,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 19,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03501812600922231,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 20,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.19219318794187146,
+          "cosineSimilarity" : 0.7332067686525482,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 19,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.03501812600922231,
+          "cosineSimilarity" : 0.5419451847723843,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 20,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.19219318794187146,
+          "cosineSimilarity" : 0.7332067686525482,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 19,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03501812600922231,
+      "cosineSimilarity" : 0.5419451847723843
+    }, {
+      "questionId" : 20,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.19219318794187146,
+      "cosineSimilarity" : 0.7332067686525482
+    }, {
+      "questionId" : 21,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.43118128475276357
+    }, {
+      "questionId" : 22,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.37233531950145277
+    }, {
+      "questionId" : 23,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3196164360829815
+    }, {
+      "questionId" : 24,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.33772671936871096
+    } ],
+    "generation" : {
+      "status" : "ANSWERED",
+      "answer" : "一条一致性读要从历史行版本里挑出可见版本，题库说用行版本与 undo log 两类信息。[S1]",
+      "citations" : [ "S1" ],
+      "errorCode" : null,
+      "inputTokens" : 355,
+      "outputTokens" : 48,
+      "millis" : 780
+    }
+  }, {
+    "query" : {
+      "id" : "D10",
+      "split" : "development",
+      "category" : "工程细节",
+      "question" : "客户端的 ETag 拿去向服务端验证时用哪个请求头，未改时返回什么？",
+      "subject" : "408",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ {
+        "questionId" : 18,
+        "anchor" : "ETag 搭配 If-None-Match",
+        "expected" : "用 If-None-Match。"
+      }, {
+        "questionId" : 18,
+        "anchor" : "未修改时返回 304",
+        "expected" : "未修改返回 304。"
+      } ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.23839444010126318,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.14933891199401614,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.11203234415124876,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03008537163191121,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.02177622925551511,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 2
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.23839444010126318,
+          "cosineSimilarity" : 0.6280616181610008,
+          "rankScore" : 0.01639344262295082
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 2
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.23839444010126318,
+          "cosineSimilarity" : 0.6280616181610008,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.14933891199401614,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.11203234415124876,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 2
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 1,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.28269229503043786
+    }, {
+      "questionId" : 2,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2437046951407574
+    }, {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.23841385641295168
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.19083230622518052
+    }, {
+      "questionId" : 5,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.18378107699992843
+    }, {
+      "questionId" : 6,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.1712270733533851
+    }, {
+      "questionId" : 7,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2415625552638897
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2074419959164318
+    }, {
+      "questionId" : 9,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.20675452301745767
+    }, {
+      "questionId" : 10,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03008537163191121,
+      "cosineSimilarity" : 0.2628097941349142
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2332077608242666
+    }, {
+      "questionId" : 12,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.25641095530851366
+    }, {
+      "questionId" : 13,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2746704369527836
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.02177622925551511,
+      "cosineSimilarity" : 0.16593930079375668
+    }, {
+      "questionId" : 15,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.14933891199401614,
+      "cosineSimilarity" : 0.35124745899979654
+    }, {
+      "questionId" : 16,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2664185058825647
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.11203234415124876,
+      "cosineSimilarity" : 0.32340931101924186
+    }, {
+      "questionId" : 18,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.23839444010126318,
+      "cosineSimilarity" : 0.6280616181610008
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3479082748219607
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 1,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.31793081283713603
+    } ],
+    "generation" : {
+      "status" : "ANSWERED",
+      "answer" : "客户端的 ETag 拿去向服务端验证时用 If-None-Match 请求头。未改时返回 304。[S1]",
+      "citations" : [ "S1" ],
+      "errorCode" : null,
+      "inputTokens" : 617,
+      "outputTokens" : 52,
+      "millis" : 903
+    }
+  }, {
+    "query" : {
+      "id" : "D11",
+      "split" : "development",
+      "category" : "数学改写",
+      "question" : "把定积分的自变量改成 u 以后，原来的两个积分端点怎么处理？",
+      "subject" : "数学",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ {
+        "questionId" : 27,
+        "anchor" : "上下限随新变量一起变换",
+        "expected" : "按代换关系变换两个端点。"
+      } ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 27,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.154269297667901,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 27,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.154269297667901,
+          "cosineSimilarity" : 0.7382235298862796,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 25,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.0,
+          "cosineSimilarity" : 0.46359888392482806,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 27,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.154269297667901,
+          "cosineSimilarity" : 0.7382235298862796,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 25,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.46359888392482806
+    }, {
+      "questionId" : 26,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.37545081506595734
+    }, {
+      "questionId" : 27,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.154269297667901,
+      "cosineSimilarity" : 0.7382235298862796
+    }, {
+      "questionId" : 28,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3895300550281114
+    }, {
+      "questionId" : 29,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.364182099809728
+    }, {
+      "questionId" : 30,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.31315320214751735
+    } ],
+    "generation" : {
+      "status" : "ANSWERED",
+      "answer" : "把定积分的自变量改成 u 以后，原来的两个积分端点应随新变量 u 一起变换。[S1]",
+      "citations" : [ "S1" ],
+      "errorCode" : null,
+      "inputTokens" : 351,
+      "outputTokens" : 46,
+      "millis" : 727
+    }
+  }, {
+    "query" : {
+      "id" : "D12",
+      "split" : "development",
+      "category" : "指定题",
+      "question" : "这道题里，我为什么不能把矩阵合同理解成相似？",
+      "subject" : "数学",
+      "reviewStatus" : "MASTERED",
+      "focusQuestionId" : 30,
+      "checks" : [ {
+        "questionId" : 30,
+        "anchor" : "相似保持特征值；实对称矩阵合同保持正负惯性指数",
+        "expected" : "相似保持特征值，实对称矩阵合同保持惯性指标。"
+      } ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 30,
+          "chunkNumber" : 0,
+          "method" : "FOCUS",
+          "keywordCoverage" : 0.138813505410221,
+          "cosineSimilarity" : null,
+          "rankScore" : 1.0163934426229508
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 30,
+          "chunkNumber" : 0,
+          "method" : "FOCUS",
+          "keywordCoverage" : 0.138813505410221,
+          "cosineSimilarity" : 0.7966723152396076,
+          "rankScore" : 1.0163934426229508
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 30,
+          "chunkNumber" : 0,
+          "method" : "FOCUS",
+          "keywordCoverage" : 0.138813505410221,
+          "cosineSimilarity" : 0.7966723152396076,
+          "rankScore" : 1.0327868852459017
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 27,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.30302917562377385
+    }, {
+      "questionId" : 30,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.138813505410221,
+      "cosineSimilarity" : 0.7966723152396076
+    } ],
+    "generation" : {
+      "status" : "ANSWERED",
+      "answer" : "这道题里，我不能把矩阵合同理解成相似，因为相似与合同的变换形式不同，不能用合同变换直接推断特征值相等。[S1]",
+      "citations" : [ "S1" ],
+      "errorCode" : null,
+      "inputTokens" : 338,
+      "outputTokens" : 56,
+      "millis" : 839
+    }
+  }, {
+    "query" : {
+      "id" : "D13",
+      "split" : "development",
+      "category" : "过滤无资料",
+      "question" : "当前只看数学错题，链表反转为什么会丢 next？",
+      "subject" : "数学",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 26,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.0020017868544867936,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 28,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.0020017868544867936,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 30,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.0020017868544867936,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 27,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.0020017868544867936,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 29,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.0020017868544867936,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 25,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.0020017868544867936,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "VECTOR" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "HYBRID" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 25,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0020017868544867936,
+      "cosineSimilarity" : 0.3345955222059906
+    }, {
+      "questionId" : 26,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0020017868544867936,
+      "cosineSimilarity" : 0.3180936042275489
+    }, {
+      "questionId" : 27,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0020017868544867936,
+      "cosineSimilarity" : 0.33977322315013997
+    }, {
+      "questionId" : 28,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0020017868544867936,
+      "cosineSimilarity" : 0.3658617594425253
+    }, {
+      "questionId" : 29,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0020017868544867936,
+      "cosineSimilarity" : 0.3292545613476757
+    }, {
+      "questionId" : 30,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0020017868544867936,
+      "cosineSimilarity" : 0.2437323410930952
+    } ],
+    "generation" : {
+      "status" : "NO_HITS",
+      "answer" : null,
+      "citations" : [ ],
+      "errorCode" : null,
+      "inputTokens" : null,
+      "outputTokens" : null,
+      "millis" : 0
+    }
+  }, {
+    "query" : {
+      "id" : "D14",
+      "split" : "development",
+      "category" : "相近但无证据",
+      "question" : "TCP 三次握手失败时，Linux 的 tcp_syn_retries 默认值是多少？",
+      "subject" : "408",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.2061973460801616,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03805321409098925,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 31,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03805321409098925,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.2061973460801616,
+          "cosineSimilarity" : 0.592094644565982,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 31,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.03805321409098925,
+          "cosineSimilarity" : 0.5385671675660335,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 31,
+          "chunkNumber" : 1,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.0,
+          "cosineSimilarity" : 0.4798038541747596,
+          "rankScore" : 0.015873015873015872
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2061973460801616,
+          "cosineSimilarity" : 0.592094644565982,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 1,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2991718656709369
+    }, {
+      "questionId" : 2,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.272118311262464
+    }, {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.20646264706700806
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.20752277913466177
+    }, {
+      "questionId" : 5,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.25844380494598246
+    }, {
+      "questionId" : 6,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.23996090085979369
+    }, {
+      "questionId" : 7,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2533308866524239
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3150143420824575
+    }, {
+      "questionId" : 9,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.23263736174461494
+    }, {
+      "questionId" : 10,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.33858314198368217
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2958978873404664
+    }, {
+      "questionId" : 12,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.25772812457571614
+    }, {
+      "questionId" : 13,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.21491835692346228
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3142441654556878
+    }, {
+      "questionId" : 15,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.2061973460801616,
+      "cosineSimilarity" : 0.592094644565982
+    }, {
+      "questionId" : 16,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03805321409098925,
+      "cosineSimilarity" : 0.36631712318497117
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.31284501515798396
+    }, {
+      "questionId" : 18,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.29678905317332843
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03805321409098925,
+      "cosineSimilarity" : 0.5385671675660335
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 1,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.4798038541747596
+    } ],
+    "generation" : {
+      "status" : "ERROR",
+      "answer" : "回答字段不完整或超出限制",
+      "citations" : [ ],
+      "errorCode" : "RAG_INVALID_OUTPUT",
+      "inputTokens" : 352,
+      "outputTokens" : 23,
+      "millis" : 505
+    }
+  }, {
+    "query" : {
+      "id" : "D15",
+      "split" : "development",
+      "category" : "相近但无证据",
+      "question" : "HTTP 缓存响应里的 Age 如何用 RFC 的 corrected_initial_age 算出来？",
+      "subject" : "408",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.15883851086552392,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10294686110507348,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 3,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.05589164976045041,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.05589164976045041,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 12,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.04705521134462307,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 31,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.05589164976045041,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.15883851086552392,
+          "cosineSimilarity" : 0.5851552838774794,
+          "rankScore" : 0.01639344262295082
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.15883851086552392,
+          "cosineSimilarity" : 0.5851552838774794,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10294686110507348,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 1,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.35315083874438413
+    }, {
+      "questionId" : 2,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3010485991946117
+    }, {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.05589164976045041,
+      "cosineSimilarity" : 0.2525308716619656
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.24285453401295187
+    }, {
+      "questionId" : 5,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.25130417562081864
+    }, {
+      "questionId" : 6,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.24412517922808596
+    }, {
+      "questionId" : 7,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.31765647023339616
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.31779105327291884
+    }, {
+      "questionId" : 9,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2132536861386523
+    }, {
+      "questionId" : 10,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.237484126166012
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.4361097983846671
+    }, {
+      "questionId" : 12,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.04705521134462307,
+      "cosineSimilarity" : 0.3508720786163637
+    }, {
+      "questionId" : 13,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2611762849638142
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.05589164976045041,
+      "cosineSimilarity" : 0.22974668193390782
+    }, {
+      "questionId" : 15,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3070369626266762
+    }, {
+      "questionId" : 16,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.30655117007275823
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.10294686110507348,
+      "cosineSimilarity" : 0.4299973952568012
+    }, {
+      "questionId" : 18,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.15883851086552392,
+      "cosineSimilarity" : 0.5851552838774794
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.05589164976045041,
+      "cosineSimilarity" : 0.44685425951303376
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 1,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.4187502621497214
+    } ],
+    "generation" : {
+      "status" : "ANSWERED",
+      "answer" : "HTTP 缓存响应里的 Age 不能通过 RFC 的 corrected_initial_age 算出来。[S1],[S2]",
+      "citations" : [ "S1", "S2" ],
+      "errorCode" : null,
+      "inputTokens" : 503,
+      "outputTokens" : 47,
+      "millis" : 771
+    }
+  }, {
+    "query" : {
+      "id" : "D16",
+      "split" : "development",
+      "category" : "相近但无证据",
+      "question" : "Java 的 G1 如何按 region 划分混合回收集合？",
+      "subject" : "Java",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 24,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.06365010733026476,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 22,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.00292153948698987,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 19,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.00292153948698987,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 23,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.00292153948698987,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 20,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.00292153948698987,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 21,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.00292153948698987,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 24,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.06365010733026476,
+          "cosineSimilarity" : 0.5221567161399813,
+          "rankScore" : 0.01639344262295082
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "HYBRID" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 19,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.00292153948698987,
+      "cosineSimilarity" : 0.3760802788147922
+    }, {
+      "questionId" : 20,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.00292153948698987,
+      "cosineSimilarity" : 0.35529733399330127
+    }, {
+      "questionId" : 21,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.00292153948698987,
+      "cosineSimilarity" : 0.3508358954655752
+    }, {
+      "questionId" : 22,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.00292153948698987,
+      "cosineSimilarity" : 0.27345789932751535
+    }, {
+      "questionId" : 23,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.00292153948698987,
+      "cosineSimilarity" : 0.306209365680904
+    }, {
+      "questionId" : 24,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.06365010733026476,
+      "cosineSimilarity" : 0.5221567161399813
+    } ],
+    "generation" : {
+      "status" : "NO_HITS",
+      "answer" : null,
+      "citations" : [ ],
+      "errorCode" : null,
+      "inputTokens" : null,
+      "outputTokens" : null,
+      "millis" : 0
+    }
+  }, {
+    "query" : {
+      "id" : "D17",
+      "split" : "development",
+      "category" : "相近但无证据",
+      "question" : "MySQL 事务日志的 undo 表空间怎样在线收缩？",
+      "subject" : "Java",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 20,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.11504924617924459,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 23,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.02113017309289412,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 19,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.02113017309289412,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 20,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.11504924617924459,
+          "cosineSimilarity" : 0.47012442139641347,
+          "rankScore" : 0.01639344262295082
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 20,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.11504924617924459,
+          "cosineSimilarity" : 0.47012442139641347,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 19,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.02113017309289412,
+      "cosineSimilarity" : 0.3915127791935988
+    }, {
+      "questionId" : 20,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.11504924617924459,
+      "cosineSimilarity" : 0.47012442139641347
+    }, {
+      "questionId" : 21,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3146679294570047
+    }, {
+      "questionId" : 22,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2927699561383598
+    }, {
+      "questionId" : 23,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.02113017309289412,
+      "cosineSimilarity" : 0.33493375764347944
+    }, {
+      "questionId" : 24,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.23379571570388066
+    } ],
+    "generation" : {
+      "status" : "ERROR",
+      "answer" : "回答缺少可核对的来源引用",
+      "citations" : [ ],
+      "errorCode" : "RAG_INVALID_OUTPUT",
+      "inputTokens" : 347,
+      "outputTokens" : 91,
+      "millis" : 1379
+    }
+  }, {
+    "query" : {
+      "id" : "D18",
+      "split" : "development",
+      "category" : "相近但无证据",
+      "question" : "定积分换元遇到 Lebesgue 可积函数时，Jacobian 行列式如何处理？",
+      "subject" : "数学",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 27,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.20124803132704328,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 26,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.040249606265408654,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 27,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.20124803132704328,
+          "cosineSimilarity" : 0.6704047499311518,
+          "rankScore" : 0.01639344262295082
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 27,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.20124803132704328,
+          "cosineSimilarity" : 0.6704047499311518,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 25,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.42466885284212447
+    }, {
+      "questionId" : 26,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.040249606265408654,
+      "cosineSimilarity" : 0.34584953267571233
+    }, {
+      "questionId" : 27,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.20124803132704328,
+      "cosineSimilarity" : 0.6704047499311518
+    }, {
+      "questionId" : 28,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.4377381906377519
+    }, {
+      "questionId" : 29,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.40994614345513875
+    }, {
+      "questionId" : 30,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3688984194762021
+    } ],
+    "generation" : {
+      "status" : "ERROR",
+      "answer" : "回答字段不完整或超出限制",
+      "citations" : [ ],
+      "errorCode" : "RAG_INVALID_OUTPUT",
+      "inputTokens" : 355,
+      "outputTokens" : 22,
+      "millis" : 500
+    }
+  }, {
+    "query" : {
+      "id" : "D19",
+      "split" : "development",
+      "category" : "无关无资料",
+      "question" : "量子线路里，H 门作用于 |0⟩ 的测量概率是什么？",
+      "subject" : null,
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 29,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.0536610675876295,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.0536610675876295,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 25,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.0536610675876295,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03895182032261917,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 6,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03895182032261917,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 9,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03895182032261917,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "VECTOR" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "HYBRID" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 1,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.28602638055340185
+    }, {
+      "questionId" : 2,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.19125536749571848
+    }, {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.16241468810927007
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.21514996323659827
+    }, {
+      "questionId" : 5,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.24688798125619407
+    }, {
+      "questionId" : 6,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03895182032261917,
+      "cosineSimilarity" : 0.23099424373059668
+    }, {
+      "questionId" : 7,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0536610675876295,
+      "cosineSimilarity" : 0.2595550031261732
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.18133647019316465
+    }, {
+      "questionId" : 9,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03895182032261917,
+      "cosineSimilarity" : 0.21893946574223816
+    }, {
+      "questionId" : 10,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03895182032261917,
+      "cosineSimilarity" : 0.26097189890550204
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2792520090597288
+    }, {
+      "questionId" : 12,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2357231300006719
+    }, {
+      "questionId" : 13,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.25839516199751966
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.18754841708587094
+    }, {
+      "questionId" : 15,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.20579761683528214
+    }, {
+      "questionId" : 16,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2305690970753487
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.20928951481297184
+    }, {
+      "questionId" : 18,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.25671011453345144
+    }, {
+      "questionId" : 19,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.21301021900951841
+    }, {
+      "questionId" : 20,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2345837786703236
+    }, {
+      "questionId" : 21,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.21227930435894202
+    }, {
+      "questionId" : 22,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2379241565106982
+    }, {
+      "questionId" : 23,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.18951319510973602
+    }, {
+      "questionId" : 24,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2188753657685237
+    }, {
+      "questionId" : 25,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0536610675876295,
+      "cosineSimilarity" : 0.19542747175379646
+    }, {
+      "questionId" : 26,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.13204682071555127
+    }, {
+      "questionId" : 27,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.18693348211964278
+    }, {
+      "questionId" : 28,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.20608804509577133
+    }, {
+      "questionId" : 29,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0536610675876295,
+      "cosineSimilarity" : 0.33730120524969437
+    }, {
+      "questionId" : 30,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2569396818332663
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.18565836318696471
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 1,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.22344598724122894
+    } ],
+    "generation" : {
+      "status" : "NO_HITS",
+      "answer" : null,
+      "citations" : [ ],
+      "errorCode" : null,
+      "inputTokens" : null,
+      "outputTokens" : null,
+      "millis" : 0
+    }
+  }, {
+    "query" : {
+      "id" : "D20",
+      "split" : "development",
+      "category" : "相近但无证据",
+      "question" : "LRU 缓存做成分段 LRU 后，新进入的条目如何晋升到 protected segment？",
+      "subject" : "408",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.08360056198320888,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.028379849290359915,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.028379849290359915,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 12,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.028379849290359915,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.08360056198320888,
+          "cosineSimilarity" : 0.6210725407297556,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 12,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.028379849290359915,
+          "cosineSimilarity" : 0.4792775835829349,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "HYBRID" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.08360056198320888,
+          "cosineSimilarity" : 0.6210725407297556,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 1,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.402606978369471
+    }, {
+      "questionId" : 2,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.38400259326106057
+    }, {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.27142710876226217
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2983863971394331
+    }, {
+      "questionId" : 5,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2862444500665055
+    }, {
+      "questionId" : 6,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.24365012047017673
+    }, {
+      "questionId" : 7,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3853904977200562
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.29982250728280474
+    }, {
+      "questionId" : 9,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3823788645621046
+    }, {
+      "questionId" : 10,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.32727453608652235
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.08360056198320888,
+      "cosineSimilarity" : 0.6210725407297556
+    }, {
+      "questionId" : 12,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.028379849290359915,
+      "cosineSimilarity" : 0.4792775835829349
+    }, {
+      "questionId" : 13,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.41318480020438214
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.36400695449180903
+    }, {
+      "questionId" : 15,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.24468515300141655
+    }, {
+      "questionId" : 16,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.32211575926142744
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.028379849290359915,
+      "cosineSimilarity" : 0.3700294385980997
+    }, {
+      "questionId" : 18,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.028379849290359915,
+      "cosineSimilarity" : 0.44001192236798925
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3337050747204808
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 1,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.33789757057650843
+    } ],
+    "generation" : {
+      "status" : "ANSWERED",
+      "answer" : "LRU 缓存做成分段 LRU 后，新进入的条目不会自动晋升到 protected segment。需要通过特定的替换策略来决定哪个条目会被替换。[S1]",
+      "citations" : [ "S1" ],
+      "errorCode" : null,
+      "inputTokens" : 367,
+      "outputTokens" : 60,
+      "millis" : 930
+    }
+  }, {
+    "query" : {
+      "id" : "D21",
+      "split" : "development",
+      "category" : "相近但无证据",
+      "question" : "Java 事务场景里 XA PREPARE 之后崩溃怎么恢复？",
+      "subject" : "Java",
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 23,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.025749508133757978,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 19,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.025749508133757978,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 20,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.025749508133757978,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 22,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.00248710461571929,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 24,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.00248710461571929,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 21,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.00248710461571929,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "VECTOR" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 23,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.025749508133757978,
+          "cosineSimilarity" : 0.5100186561293887,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 19,
+          "chunkNumber" : 0,
+          "method" : "SEMANTIC",
+          "keywordCoverage" : 0.025749508133757978,
+          "cosineSimilarity" : 0.49896984581222564,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "HYBRID" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 19,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.025749508133757978,
+      "cosineSimilarity" : 0.49896984581222564
+    }, {
+      "questionId" : 20,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.025749508133757978,
+      "cosineSimilarity" : 0.4148419341352914
+    }, {
+      "questionId" : 21,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.00248710461571929,
+      "cosineSimilarity" : 0.3095020101891864
+    }, {
+      "questionId" : 22,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.00248710461571929,
+      "cosineSimilarity" : 0.2560719611964368
+    }, {
+      "questionId" : 23,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.025749508133757978,
+      "cosineSimilarity" : 0.5100186561293887
+    }, {
+      "questionId" : 24,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.00248710461571929,
+      "cosineSimilarity" : 0.24804610414885833
+    } ],
+    "generation" : {
+      "status" : "NO_HITS",
+      "answer" : null,
+      "citations" : [ ],
+      "errorCode" : null,
+      "inputTokens" : null,
+      "outputTokens" : null,
+      "millis" : 0
+    }
+  }, {
+    "query" : {
+      "id" : "D22",
+      "split" : "development",
+      "category" : "无关无资料",
+      "question" : "Rust 生命周期参数 'a 为什么不能用于延长引用实际存活时间？",
+      "subject" : null,
+      "reviewStatus" : null,
+      "focusQuestionId" : null,
+      "checks" : [ ]
+    },
+    "retrieval" : {
+      "KEYWORD" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 29,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03910220364377248,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 24,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.03910220364377248,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 30,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.05626141403140353,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 8,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.05626141403140353,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 25,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.05626141403140353,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.04533211348831091,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "VECTOR" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "HYBRID" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      }
+    },
+    "diagnostics" : [ {
+      "questionId" : 1,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.32848932732170466
+    }, {
+      "questionId" : 2,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.04533211348831091,
+      "cosineSimilarity" : 0.2657695551077591
+    }, {
+      "questionId" : 3,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.17583678923889187
+    }, {
+      "questionId" : 4,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.20926259322593344
+    }, {
+      "questionId" : 5,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.25493624816693927
+    }, {
+      "questionId" : 6,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.017159210387631043,
+      "cosineSimilarity" : 0.24219714402350284
+    }, {
+      "questionId" : 7,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.022666056744155456,
+      "cosineSimilarity" : 0.26850286319820094
+    }, {
+      "questionId" : 8,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.05626141403140353,
+      "cosineSimilarity" : 0.3255778809468547
+    }, {
+      "questionId" : 9,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.3277407366150883
+    }, {
+      "questionId" : 10,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.26776033724123277
+    }, {
+      "questionId" : 11,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.022666056744155456,
+      "cosineSimilarity" : 0.3887253819997961
+    }, {
+      "questionId" : 12,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.24222360821960262
+    }, {
+      "questionId" : 13,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.017159210387631043,
+      "cosineSimilarity" : 0.28152579299285835
+    }, {
+      "questionId" : 14,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.022666056744155456,
+      "cosineSimilarity" : 0.30274426373746455
+    }, {
+      "questionId" : 15,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0398252671317865,
+      "cosineSimilarity" : 0.24375802220906276
+    }, {
+      "questionId" : 16,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.2480342627117773
+    }, {
+      "questionId" : 17,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.25096469262194615
+    }, {
+      "questionId" : 18,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.34300978440884644
+    }, {
+      "questionId" : 19,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.30137013974688076
+    }, {
+      "questionId" : 20,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.25981131648700573
+    }, {
+      "questionId" : 21,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.022666056744155456,
+      "cosineSimilarity" : 0.25181097217102716
+    }, {
+      "questionId" : 22,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.20443871931562044
+    }, {
+      "questionId" : 23,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.022666056744155456,
+      "cosineSimilarity" : 0.23163472825892512
+    }, {
+      "questionId" : 24,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03910220364377248,
+      "cosineSimilarity" : 0.3598796091638787
+    }, {
+      "questionId" : 25,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.05626141403140353,
+      "cosineSimilarity" : 0.18610848940950117
+    }, {
+      "questionId" : 26,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.017159210387631043,
+      "cosineSimilarity" : 0.1302455533272759
+    }, {
+      "questionId" : 27,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.0,
+      "cosineSimilarity" : 0.26838419740898195
+    }, {
+      "questionId" : 28,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.017159210387631043,
+      "cosineSimilarity" : 0.22514333913614937
+    }, {
+      "questionId" : 29,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.03910220364377248,
+      "cosineSimilarity" : 0.18726986232209103
+    }, {
+      "questionId" : 30,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.05626141403140353,
+      "cosineSimilarity" : 0.21919363287880297
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 0,
+      "keywordCoverage" : 0.022666056744155456,
+      "cosineSimilarity" : 0.37767924866615327
+    }, {
+      "questionId" : 31,
+      "chunkNumber" : 1,
+      "keywordCoverage" : 0.022666056744155456,
+      "cosineSimilarity" : 0.4017350027297699
+    } ],
+    "generation" : {
+      "status" : "NO_HITS",
+      "answer" : null,
+      "citations" : [ ],
+      "errorCode" : null,
+      "inputTokens" : null,
+      "outputTokens" : null,
+      "millis" : 0
+    }
+  } ]
+}

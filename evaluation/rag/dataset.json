@@ -1,0 +1,895 @@
+{
+  "version": 1,
+  "name": "个人错题库关键词检索教学基线 v1",
+  "provenance": "项目内自编、AI 辅助编写的教学题目与预置来源标注，不含用户真实错题。开发 / 留出划分同批编写，仅用于固定回归，不是独立人工盲测。",
+  "documents": [
+    {
+      "id": 1,
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：408\n知识点：二分查找\n题目：在有序数组中寻找第一个等于 target 的位置。\n我的错误答案：把闭区间和开区间规则混用，遗漏边界检查。\n正确答案：用左闭右开区间 [left,right)，循环 left < right；找到相等项仍收缩右边界。\n解析：区间定义、循环条件和更新规则必须一致；空区间退出后检查 left 是否越界。\n错误原因：把闭区间和开区间规则混用，遗漏边界检查。"
+    },
+    {
+      "id": 2,
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：408\n知识点：链表反转\n题目：原地反转单链表时为什么会丢失后续节点？\n我的错误答案：覆盖 next 后再读 next，导致后继节点丢失。\n正确答案：先保存 next，再令 current.next = previous，最后移动两个指针。\n解析：链表反转时间复杂度 $O(n)$，额外空间 $O(1)$。先保存后继才能继续遍历。\n错误原因：覆盖 next 后再读 next，导致后继节点丢失。"
+    },
+    {
+      "id": 3,
+      "subject": "408",
+      "reviewStatus": "MASTERED",
+      "text": "科目：408\n知识点：二叉树遍历\n题目：如何用栈实现二叉树中序遍历？\n我的错误答案：把先序的根、左、右当成中序。\n正确答案：先沿左子树入栈，弹出访问，再转到右子树。\n解析：中序遍历顺序为左、根、右；二叉搜索树的中序序列有序。\n错误原因：把先序的根、左、右当成中序。"
+    },
+    {
+      "id": 4,
+      "subject": "408",
+      "reviewStatus": "MASTERED",
+      "text": "科目：408\n知识点：堆排序\n题目：堆排序和快速排序的复杂度与稳定性有什么区别？\n我的错误答案：误以为所有交换排序都稳定。\n正确答案：堆排序最坏 $O(n\\log n)$，额外空间 $O(1)$，不稳定。\n解析：堆排序先建大根堆，再交换堆顶到末尾并下沉。快速排序最坏 $O(n^2)$，通常平均 $O(n\\log n)$，也不稳定。\n错误原因：误以为所有交换排序都稳定。"
+    },
+    {
+      "id": 5,
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：408\n知识点：广度优先搜索\n题目：无权图如何求单源最短路径？\n我的错误答案：在加权图上误用 BFS。\n正确答案：使用 BFS 队列按层遍历，首次到达的距离最短。\n解析：入队时标记访问，避免重复入队；只有无权或等权边才可直接用层数作为最短距离。\n错误原因：在加权图上误用 BFS。"
+    },
+    {
+      "id": 6,
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：408\n知识点：Dijkstra\n题目：带权图中 Dijkstra 算法的前提是什么？\n我的错误答案：把无负环当成足够条件。\n正确答案：所有边权非负，每次选择暂定距离最小的顶点执行松弛。\n解析：含负权边时贪心定点的前提不成立；不能因为没有负环就使用 Dijkstra。\n错误原因：把无负环当成足够条件。"
+    },
+    {
+      "id": 7,
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：408\n知识点：动态规划\n题目：0/1 背包为什么要倒序枚举容量？\n我的错误答案：正序更新覆盖上一轮状态。\n正确答案：一维状态压缩后容量从大到小遍历。\n解析：逆序保证使用上一轮状态，每件物品只选一次；正序会重复使用当前物品，变成完全背包。\n错误原因：正序更新覆盖上一轮状态。"
+    },
+    {
+      "id": 8,
+      "subject": "408",
+      "reviewStatus": "MASTERED",
+      "text": "科目：408\n知识点：递归\n题目：递归函数怎样避免无限递归与栈溢出？\n我的错误答案：出口条件不可达，或递归深度过大。\n正确答案：设置能到达的递归出口，保证参数朝出口收敛。\n解析：递归深度决定调用栈空间；尾递归也不能假设 JVM 一定做尾调用优化。\n错误原因：出口条件不可达，或递归深度过大。"
+    },
+    {
+      "id": 9,
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：408\n知识点：进程与线程\n题目：进程和线程的资源共享边界是什么？\n我的错误答案：误以为线程连栈也共享。\n正确答案：同进程线程共享地址空间，但各有栈和程序计数器。\n解析：进程是资源分配的基本单位，线程是调度的基本单位；共享变量访问要同步。\n错误原因：误以为线程连栈也共享。"
+    },
+    {
+      "id": 10,
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：408\n知识点：死锁\n题目：死锁产生的四个必要条件是什么？\n我的错误答案：只检查互斥，忽略锁获取顺序。\n正确答案：互斥、请求并保持、不可剥夺、循环等待。\n解析：预防死锁可破坏其中一个必要条件；统一加锁顺序可破坏循环等待。\n错误原因：只检查互斥，忽略锁获取顺序。"
+    },
+    {
+      "id": 11,
+      "subject": "408",
+      "reviewStatus": "MASTERED",
+      "text": "科目：408\n知识点：页面置换\n题目：LRU 页面置换算法如何选择牺牲页？\n我的错误答案：把最近最少使用理解成访问次数最少的 LFU。\n正确答案：淘汰最久未被访问的页面。\n解析：LRU 依据最近访问时间；FIFO 依据进入内存的先后，FIFO 可能出现 Belady 异常。\n错误原因：把最近最少使用理解成访问次数最少的 LFU。"
+    },
+    {
+      "id": 12,
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：408\n知识点：虚拟内存\n题目：TLB 命中和缺页中断有什么区别？\n我的错误答案：把 TLB miss 与 page fault 混淆。\n正确答案：TLB 缓存页表映射；TLB 未命中先查页表，页不在内存才缺页。\n解析：地址转换先查快表；快表未命中不等于需要从磁盘调页。\n错误原因：把 TLB miss 与 page fault 混淆。"
+    },
+    {
+      "id": 13,
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：408\n知识点：信号量\n题目：生产者消费者如何使用 P/V 操作？\n我的错误答案：先拿 mutex 再等 empty，可能阻塞消费者释放资源。\n正确答案：生产者先 P(empty) 再 P(mutex)，写入后 V(mutex) 再 V(full)。\n解析：消费者对 full 与 empty 做对称操作；不能持有互斥锁等待资源信号量。\n错误原因：先拿 mutex 再等 empty，可能阻塞消费者释放资源。"
+    },
+    {
+      "id": 14,
+      "subject": "408",
+      "reviewStatus": "MASTERED",
+      "text": "科目：408\n知识点：进程调度\n题目：时间片轮转调度的时间片过大会怎样？\n我的错误答案：以为时间片越小总吞吐越高。\n正确答案：时间片很大时趋近先来先服务 FCFS。\n解析：时间片太小会频繁上下文切换；响应速度和切换开销需要权衡。\n错误原因：以为时间片越小总吞吐越高。"
+    },
+    {
+      "id": 15,
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：408\n知识点：TCP 建立连接\n题目：TCP 为什么需要三次握手？\n我的错误答案：把三次握手简单理解成三次发送同一个包。\n正确答案：双方确认发送与接收能力，并同步初始序列号。\n解析：客户端 SYN、服务端 SYN+ACK、客户端 ACK；旧连接请求不能直接建立有效连接。\n错误原因：把三次握手简单理解成三次发送同一个包。"
+    },
+    {
+      "id": 16,
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：408\n知识点：TCP 窗口\n题目：TCP 流量控制与拥塞控制有什么区别？\n我的错误答案：把接收窗口和拥塞窗口当成一个量。\n正确答案：流量控制保护接收方，拥塞控制保护网络。\n解析：发送窗口同时受接收窗口 rwnd 与拥塞窗口 cwnd 限制；慢开始、拥塞避免、快重传和快恢复属于拥塞控制。\n错误原因：把接收窗口和拥塞窗口当成一个量。"
+    },
+    {
+      "id": 17,
+      "subject": "408",
+      "reviewStatus": "MASTERED",
+      "text": "科目：408\n知识点：DNS\n题目：DNS 递归查询与迭代查询如何区分？\n我的错误答案：把 DNS 缓存误认为 HTTP 页面缓存。\n正确答案：递归查询由被询问服务器负责给出最终结果；迭代查询返回下一步应询问的服务器。\n解析：本地域名服务器通常替客户端继续解析，并按 TTL 缓存域名记录。\n错误原因：把 DNS 缓存误认为 HTTP 页面缓存。"
+    },
+    {
+      "id": 18,
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：408\n知识点：HTTP 缓存\n题目：HTTP 强缓存和协商缓存有什么区别？\n我的错误答案：把 304 当成携带完整新响应体的状态。\n正确答案：强缓存依据 Cache-Control 等直接使用缓存，协商缓存向服务器验证资源。\n解析：ETag 搭配 If-None-Match，Last-Modified 搭配 If-Modified-Since；未修改时返回 304。\n错误原因：把 304 当成携带完整新响应体的状态。"
+    },
+    {
+      "id": 19,
+      "subject": "Java",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java\n知识点：数据库事务\n题目：事务 ACID 分别指什么？\n我的错误答案：把一致性直接等同于最高隔离级别。\n正确答案：原子性、一致性、隔离性、持久性。\n解析：隔离级别影响脏读、不可重复读和幻读；提交后持久化不等于事务之间完全串行。\n错误原因：把一致性直接等同于最高隔离级别。"
+    },
+    {
+      "id": 20,
+      "subject": "Java",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java\n知识点：MVCC\n题目：MySQL 一致性读如何使用 MVCC？\n我的错误答案：以为事务一开始就一定创建 Read View。\n正确答案：利用行版本、undo log 与 Read View 判断可见版本。\n解析：读已提交通常每条一致性读创建快照；可重复读通常在事务首次一致性读时创建快照。\n错误原因：以为事务一开始就一定创建 Read View。"
+    },
+    {
+      "id": 21,
+      "subject": "Java",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java\n知识点：B+ 树索引\n题目：为什么数据库索引常用 B+ 树？\n我的错误答案：以为联合索引中任意列都能等效使用完整索引。\n正确答案：多路分支减少树高，叶子链表便于范围查询。\n解析：联合索引应关注最左前缀；回表与覆盖索引影响查询访问次数。\n错误原因：以为联合索引中任意列都能等效使用完整索引。"
+    },
+    {
+      "id": 22,
+      "subject": "Java",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java\n知识点：SQL 连接\n题目：LEFT JOIN 的过滤条件放 ON 和 WHERE 有什么差别？\n我的错误答案：认为两个位置的条件始终等价。\n正确答案：ON 决定连接匹配；WHERE 在连接结果上过滤。\n解析：对右表列做非空限制若放在 WHERE，可能排除左表未匹配行。\n错误原因：认为两个位置的条件始终等价。"
+    },
+    {
+      "id": 23,
+      "subject": "Java",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java\n知识点：Spring 事务\n题目：Spring 的事务自调用为什么可能失效？\n我的错误答案：以为加上 @Transactional 就能拦截一切调用。\n正确答案：同对象内部调用没有经过代理，事务拦截器不生效。\n解析：基于代理的声明式事务需要经过代理；异常回滚规则也应显式核对。\n错误原因：以为加上 @Transactional 就能拦截一切调用。"
+    },
+    {
+      "id": 24,
+      "subject": "Java",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java\n知识点：JVM 垃圾回收\n题目：可达性分析如何判断对象能否回收？\n我的错误答案：用引用计数思路误判循环引用。\n正确答案：从 GC Roots 出发，判断对象是否仍可达。\n解析：循环引用也可以回收；对象之间互相引用不等于存在到 GC Roots 的路径。\n错误原因：用引用计数思路误判循环引用。"
+    },
+    {
+      "id": 25,
+      "subject": "数学",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：数学\n知识点：泰勒与极限\n题目：计算 x 趋于零时 (sin x - x) / x^3 的极限。\n我的错误答案：在相减中随意替换等价无穷小。\n正确答案：由 $\\sin x=x-\\frac{x^3}{6}+o(x^3)$，极限为 $-\\frac16$。\n解析：泰勒展开保留到抵消后的首个非零项；sin x 与 x 等价不能直接用于减法抵消。\n错误原因：在相减中随意替换等价无穷小。"
+    },
+    {
+      "id": 26,
+      "subject": "数学",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：数学\n知识点：复合函数求导\n题目：复合函数 y=sin(x^2) 如何求导？\n我的错误答案：只对外层函数求导。\n正确答案：由链式法则得到 $y'=2x\\cos(x^2)$。\n解析：先求外层导数，再乘内层函数导数；不能遗漏 2x。\n错误原因：只对外层函数求导。"
+    },
+    {
+      "id": 27,
+      "subject": "数学",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数学\n知识点：定积分换元\n题目：定积分换元时积分上下限怎么处理？\n我的错误答案：用新变量却保留原上下限。\n正确答案：上下限随新变量一起变换。\n解析：换元后积分变量、微分和上下限应保持一致；若换回原变量才能使用原上下限。\n错误原因：用新变量却保留原上下限。"
+    },
+    {
+      "id": 28,
+      "subject": "数学",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：数学\n知识点：无穷级数\n题目：交错级数满足莱布尼茨判别法后是否绝对收敛？\n我的错误答案：把收敛和绝对收敛混为一谈。\n正确答案：只能得到收敛，不能推出绝对收敛。\n解析：还需检验绝对值级数；交错调和级数条件收敛。\n错误原因：把收敛和绝对收敛混为一谈。"
+    },
+    {
+      "id": 29,
+      "subject": "数学",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：数学\n知识点：条件概率\n题目：如何用贝叶斯公式计算后验概率？\n我的错误答案：把 P(A|B) 与 P(B|A) 直接互换。\n正确答案：后验概率由似然与先验结合，并用全概率归一化。\n解析：$P(A|B)=P(B|A)P(A)/P(B)$，注意分母要覆盖所有互斥完备情形。\n错误原因：把 P(A|B) 与 P(B|A) 直接互换。"
+    },
+    {
+      "id": 30,
+      "subject": "数学",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数学\n知识点：特征值\n题目：矩阵相似与合同能保留哪些性质？\n我的错误答案：混淆相似与合同。\n正确答案：相似保持特征值；实对称矩阵合同保持正负惯性指数。\n解析：相似与合同的变换形式不同，不能用合同变换直接推断特征值相等。\n错误原因：混淆相似与合同。"
+    },
+    {
+      "id": 31,
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：408\n知识点：TCP 超时重传\n题目：TCP 如何用往返时延估计重传超时？\n我的错误答案：忽略重传歧义。\n正确答案：根据平滑 RTT 及其变化设置 RTO。\n解析：超时重传处理未及时确认的数据。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。每次估计要区分采样时延和重传后的歧义，避免机械套用固定时间。Karn 算法不使用重传报文的 RTT 样本，因为无法区分确认的是哪一次发送。\n错误原因：忽略重传歧义。"
+    }
+  ],
+  "queries": [
+    {
+      "id": "D01",
+      "split": "development",
+      "category": "直接提问",
+      "question": "二分查找左闭右开边界",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        1
+      ]
+    },
+    {
+      "id": "D02",
+      "split": "development",
+      "category": "直接提问",
+      "question": "链表反转为什么丢失 next",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        2
+      ]
+    },
+    {
+      "id": "D03",
+      "split": "development",
+      "category": "直接提问",
+      "question": "二叉树中序遍历栈",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        3
+      ]
+    },
+    {
+      "id": "D04",
+      "split": "development",
+      "category": "直接提问",
+      "question": "堆排序最坏复杂度",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        4
+      ]
+    },
+    {
+      "id": "D05",
+      "split": "development",
+      "category": "直接提问",
+      "question": "BFS 无权图最短路径",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        5
+      ]
+    },
+    {
+      "id": "D06",
+      "split": "development",
+      "category": "直接提问",
+      "question": "Dijkstra 负权边",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        6
+      ]
+    },
+    {
+      "id": "D07",
+      "split": "development",
+      "category": "直接提问",
+      "question": "0/1 背包倒序容量",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        7
+      ]
+    },
+    {
+      "id": "D08",
+      "split": "development",
+      "category": "直接提问",
+      "question": "递归出口栈溢出",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        8
+      ]
+    },
+    {
+      "id": "D09",
+      "split": "development",
+      "category": "直接提问",
+      "question": "进程线程共享栈",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        9
+      ]
+    },
+    {
+      "id": "D10",
+      "split": "development",
+      "category": "直接提问",
+      "question": "死锁循环等待加锁顺序",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        10
+      ]
+    },
+    {
+      "id": "D11",
+      "split": "development",
+      "category": "直接提问",
+      "question": "LRU 与 FIFO 页面置换",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        11
+      ]
+    },
+    {
+      "id": "D12",
+      "split": "development",
+      "category": "直接提问",
+      "question": "TLB miss 和 page fault",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        12
+      ]
+    },
+    {
+      "id": "D13",
+      "split": "development",
+      "category": "直接提问",
+      "question": "生产者消费者信号量 P V",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        13
+      ]
+    },
+    {
+      "id": "D14",
+      "split": "development",
+      "category": "直接提问",
+      "question": "时间片轮转 FCFS",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        14
+      ]
+    },
+    {
+      "id": "D15",
+      "split": "development",
+      "category": "直接提问",
+      "question": "TCP 三次握手序列号",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        15
+      ]
+    },
+    {
+      "id": "D16",
+      "split": "development",
+      "category": "直接提问",
+      "question": "流量控制与拥塞控制窗口",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        16
+      ]
+    },
+    {
+      "id": "D17",
+      "split": "development",
+      "category": "直接提问",
+      "question": "DNS 递归与迭代查询",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        17
+      ]
+    },
+    {
+      "id": "D18",
+      "split": "development",
+      "category": "直接提问",
+      "question": "HTTP ETag 304 缓存",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        18
+      ]
+    },
+    {
+      "id": "D19",
+      "split": "development",
+      "category": "直接提问",
+      "question": "事务 ACID 隔离性",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        19
+      ]
+    },
+    {
+      "id": "D20",
+      "split": "development",
+      "category": "直接提问",
+      "question": "MVCC Read View undo log",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        20
+      ]
+    },
+    {
+      "id": "D21",
+      "split": "development",
+      "category": "直接提问",
+      "question": "B+ 树联合索引最左前缀",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        21
+      ]
+    },
+    {
+      "id": "D22",
+      "split": "development",
+      "category": "直接提问",
+      "question": "LEFT JOIN ON WHERE 右表过滤",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        22
+      ]
+    },
+    {
+      "id": "D23",
+      "split": "development",
+      "category": "直接提问",
+      "question": "Spring @Transactional 自调用",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        23
+      ]
+    },
+    {
+      "id": "D24",
+      "split": "development",
+      "category": "直接提问",
+      "question": "GC Roots 可达性循环引用",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        24
+      ]
+    },
+    {
+      "id": "D25",
+      "split": "development",
+      "category": "科目过滤",
+      "question": "事务快照可见版本",
+      "subject": "Java",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        20
+      ]
+    },
+    {
+      "id": "D26",
+      "split": "development",
+      "category": "掌握过滤",
+      "question": "页面置换算法",
+      "subject": "408",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        11
+      ]
+    },
+    {
+      "id": "D27",
+      "split": "development",
+      "category": "多来源",
+      "question": "BFS 与 Dijkstra 最短路径适用范围",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "D28",
+      "split": "development",
+      "category": "多来源",
+      "question": "数据库事务隔离与 MVCC 快照",
+      "subject": "Java",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": "D29",
+      "split": "development",
+      "category": "同义表达",
+      "question": "反向连接每个节点时怎样保留后继",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        2
+      ]
+    },
+    {
+      "id": "D30",
+      "split": "development",
+      "category": "同义表达",
+      "question": "为什么一件物品被选了好多次",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        7
+      ]
+    },
+    {
+      "id": "D31",
+      "split": "development",
+      "category": "长解析",
+      "question": "Karn 算法为什么丢弃重传 RTT 样本",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        31
+      ]
+    },
+    {
+      "id": "D32",
+      "split": "development",
+      "category": "指定错题",
+      "question": "请解释这道题",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": 25,
+      "relevantQuestionIds": [
+        25
+      ]
+    },
+    {
+      "id": "D33",
+      "split": "development",
+      "category": "无资料",
+      "question": "量子纠缠贝尔不等式",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "D34",
+      "split": "development",
+      "category": "无资料",
+      "question": "Rust borrow checker 生命周期",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "D35",
+      "split": "development",
+      "category": "无资料",
+      "question": "傅里叶变换频谱",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "D36",
+      "split": "development",
+      "category": "无资料",
+      "question": "数据库分布式事务两阶段提交",
+      "subject": "Java",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "D37",
+      "split": "development",
+      "category": "范围外资料",
+      "question": "链表反转",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "D38",
+      "split": "development",
+      "category": "范围外资料",
+      "question": "Spring 事务自调用",
+      "subject": "Java",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "D39",
+      "split": "development",
+      "category": "无资料",
+      "question": "TCP 四次挥手 TIME_WAIT",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "D40",
+      "split": "development",
+      "category": "无资料",
+      "question": "操作系统文件 inode 目录",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H01",
+      "split": "holdout",
+      "category": "改写提问",
+      "question": "寻找 target 首次出现的位置时为什么继续缩小右侧",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        1
+      ]
+    },
+    {
+      "id": "H02",
+      "split": "holdout",
+      "category": "改写提问",
+      "question": "更改 current.next 前应该先保存什么",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        2
+      ]
+    },
+    {
+      "id": "H03",
+      "split": "holdout",
+      "category": "改写提问",
+      "question": "不带权的图按层扩展怎么保证最短",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        5
+      ]
+    },
+    {
+      "id": "H04",
+      "split": "holdout",
+      "category": "改写提问",
+      "question": "带负权但是没有负环可以使用 Dijkstra 吗",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        6
+      ]
+    },
+    {
+      "id": "H05",
+      "split": "holdout",
+      "category": "改写提问",
+      "question": "锁按统一顺序获取可以破坏什么条件",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        10
+      ]
+    },
+    {
+      "id": "H06",
+      "split": "holdout",
+      "category": "改写提问",
+      "question": "快表没找到映射一定需要读磁盘吗",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        12
+      ]
+    },
+    {
+      "id": "H07",
+      "split": "holdout",
+      "category": "数学公式",
+      "question": "sin x 减 x 再除以 x 三次方",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        25
+      ]
+    },
+    {
+      "id": "H08",
+      "split": "holdout",
+      "category": "数学公式",
+      "question": "sin(x^2) 求导遗漏内层",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        26
+      ]
+    },
+    {
+      "id": "H09",
+      "split": "holdout",
+      "category": "直接提问",
+      "question": "定积分换元上下限",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        27
+      ]
+    },
+    {
+      "id": "H10",
+      "split": "holdout",
+      "category": "直接提问",
+      "question": "交错级数与绝对收敛",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        28
+      ]
+    },
+    {
+      "id": "H11",
+      "split": "holdout",
+      "category": "直接提问",
+      "question": "贝叶斯后验先验条件概率",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        29
+      ]
+    },
+    {
+      "id": "H12",
+      "split": "holdout",
+      "category": "直接提问",
+      "question": "矩阵相似合同特征值",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        30
+      ]
+    },
+    {
+      "id": "H13",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "DNS 缓存与 HTTP 缓存的区别",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        17,
+        18
+      ]
+    },
+    {
+      "id": "H14",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "进程线程与递归调用栈的关系",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "H15",
+      "split": "holdout",
+      "category": "掌握过滤",
+      "question": "索引范围查询覆盖索引",
+      "subject": "Java",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        21
+      ]
+    },
+    {
+      "id": "H16",
+      "split": "holdout",
+      "category": "指定错题",
+      "question": "重新讲讲原因",
+      "subject": "Java",
+      "reviewStatus": "ACTIVE",
+      "focusQuestionId": 23,
+      "relevantQuestionIds": [
+        23
+      ]
+    },
+    {
+      "id": "H17",
+      "split": "holdout",
+      "category": "无资料",
+      "question": "Java 虚拟线程 carrier pinning",
+      "subject": "Java",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H18",
+      "split": "holdout",
+      "category": "无资料",
+      "question": "HTTP 缓存的 stale-while-revalidate 如何配置",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H19",
+      "split": "holdout",
+      "category": "范围外资料",
+      "question": "贝叶斯后验概率",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H20",
+      "split": "holdout",
+      "category": "无资料",
+      "question": "拉普拉斯变换反演",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    }
+  ]
+}
