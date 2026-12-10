@@ -142,6 +142,40 @@ class RagRetrieverTest {
     }
 
     @Test
+    void evidenceGateRemovesGenericMatchesAndStillAllowsStrongSemanticMatches() {
+        var docs =
+                List.of(
+                        doc(1, 1, "Java SQL 索引", new double[] {.56, Math.sqrt(1 - .56 * .56)}),
+                        doc(2, 2, "JNI 调用阻塞平台线程", new double[] {.80, .60}),
+                        doc(3, 3, "Java 事务", null));
+        var baseline =
+                retriever.retrieve(
+                        "Java 虚拟线程 carrier pinning JNI", docs, new double[] {1, 0}, 6, .45, null);
+        assertEquals(3, baseline.size());
+        var optimized =
+                retriever.retrieve(
+                        "Java 虚拟线程 carrier pinning JNI",
+                        docs,
+                        new double[] {1, 0},
+                        6,
+                        .45,
+                        null,
+                        true);
+        assertEquals(List.of(2L), optimized.stream().map(h -> h.document().questionId()).toList());
+    }
+
+    @Test
+    void evidenceGateRetainsStrongKeywordMatchesWithoutVectorsAndExplicitFocus() {
+        var docs = List.of(doc(1, 1, "链表反转先保存后继", null), doc(2, 2, "无关材料", null));
+        var filtered = retriever.retrieve("链表反转", docs, null, 6, .45, 2L, true);
+        assertEquals(
+                List.of(2L, 1L), filtered.stream().map(h -> h.document().questionId()).toList());
+        assertEquals("FOCUS", filtered.getFirst().method());
+        assertTrue(
+                retriever.retrieve("不相关的问题 quantumxyz", docs, null, 6, .45, null, true).isEmpty());
+    }
+
+    @Test
     void cosineHandlesHugeAndTinyFiniteVectorsAndRejectsNonFiniteValues() {
         assertEquals(
                 1,

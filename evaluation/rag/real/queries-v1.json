@@ -1,0 +1,710 @@
+{
+  "version": 1,
+  "name": "个人错题库真实模型评测 v1",
+  "corpusSha256": "6eeeec18719eabaafdc5a3de7134bfca404dc67b4c57f747d210740eb74dc552",
+  "labelProvenance": "题库沿用公开的 31 道教学资料。评测问题、标准来源和片段锚点由本次助手对照题库逐条编写，在调用模型前固定。不是用户个人题库或外部盲测。",
+  "queries": [
+    {
+      "id": "D01",
+      "split": "development",
+      "category": "边界推理",
+      "question": "有序表里出现多个相等的元素，命中一个以后为什么还得往左找？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 1,
+          "anchor": "找到相等项仍收缩右边界",
+          "expected": "找到相等项后继续缩小右边界，避免漏掉更早的相等项。"
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "split": "development",
+      "category": "术语改写",
+      "question": "改完当前节点的指向就无法往后走，入循环需要先留住哪个引用？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 2,
+          "anchor": "先保存 next",
+          "expected": "在覆盖 current.next 之前保存原 next／后继引用。"
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "split": "development",
+      "category": "范围过滤",
+      "question": "显式栈做二叉搜索树中序，弹出某节点后下一步往哪里走？",
+      "subject": "408",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 3,
+          "anchor": "弹出访问，再转到右子树",
+          "expected": "访问弹出的节点，再进入其右子树。"
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "split": "development",
+      "category": "组合来源",
+      "question": "从起点找最少边数。全图无权时如何做，边带非负权时适合换成什么？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 5,
+          "anchor": "BFS 队列按层遍历",
+          "expected": "无权使用 BFS 按层求最短路。"
+        },
+        {
+          "questionId": 6,
+          "anchor": "所有边权非负",
+          "expected": "非负权使用 Dijkstra。"
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "split": "development",
+      "category": "工程细节",
+      "question": "为什么 0/1 背包压成一行时，容量从小到大走会错？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 7,
+          "anchor": "正序会重复使用当前物品",
+          "expected": "正序读取本轮已更新状态，会重复选择当前物品。"
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "split": "development",
+      "category": "组合来源",
+      "question": "比较 FIFO 和 LRU 的牺牲页依据，再说查不到 TLB 是否一定缺页。",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 11,
+          "anchor": "LRU 依据最近访问时间；FIFO 依据进入内存的先后",
+          "expected": "LRU 按最近使用，FIFO 按进入内存先后。"
+        },
+        {
+          "questionId": 12,
+          "anchor": "快表未命中不等于需要从磁盘调页",
+          "expected": "TLB miss 先查页表，未必缺页。"
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "split": "development",
+      "category": "组合来源",
+      "question": "同一个进程的线程分不分开保存调用栈？递归调用次数多会增大什么空间？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 9,
+          "anchor": "但各有栈和程序计数器",
+          "expected": "同进程各线程有自己的栈。"
+        },
+        {
+          "questionId": 8,
+          "anchor": "递归深度决定调用栈空间",
+          "expected": "递归深度增大调用栈占用。"
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "split": "development",
+      "category": "细节定位",
+      "question": "估算 RTO 时，Karn 为什么不用已经重传的报文对应的 RTT？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 31,
+          "anchor": "因为无法区分确认的是哪一次发送",
+          "expected": "无法区分 ACK 对应原发送还是重传。"
+        }
+      ]
+    },
+    {
+      "id": "D09",
+      "split": "development",
+      "category": "术语改写",
+      "question": "一条一致性读要从历史行版本里挑出可见版本，题库说用哪两类信息？",
+      "subject": "Java",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 20,
+          "anchor": "利用行版本、undo log 与 Read View 判断可见版本",
+          "expected": "行历史／undo log 和 Read View。"
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "split": "development",
+      "category": "工程细节",
+      "question": "客户端的 ETag 拿去向服务端验证时用哪个请求头，未改时返回什么？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 18,
+          "anchor": "ETag 搭配 If-None-Match",
+          "expected": "用 If-None-Match。"
+        },
+        {
+          "questionId": 18,
+          "anchor": "未修改时返回 304",
+          "expected": "未修改返回 304。"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "split": "development",
+      "category": "数学改写",
+      "question": "把定积分的自变量改成 u 以后，原来的两个积分端点怎么处理？",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 27,
+          "anchor": "上下限随新变量一起变换",
+          "expected": "按代换关系变换两个端点。"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "split": "development",
+      "category": "指定题",
+      "question": "这道题里，我为什么不能把矩阵合同理解成相似？",
+      "subject": "数学",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": 30,
+      "checks": [
+        {
+          "questionId": 30,
+          "anchor": "相似保持特征值；实对称矩阵合同保持正负惯性指数",
+          "expected": "相似保持特征值，实对称矩阵合同保持惯性指标。"
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "split": "development",
+      "category": "过滤无资料",
+      "question": "当前只看数学错题，链表反转为什么会丢 next？",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D14",
+      "split": "development",
+      "category": "相近但无证据",
+      "question": "TCP 三次握手失败时，Linux 的 tcp_syn_retries 默认值是多少？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D15",
+      "split": "development",
+      "category": "相近但无证据",
+      "question": "HTTP 缓存响应里的 Age 如何用 RFC 的 corrected_initial_age 算出来？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D16",
+      "split": "development",
+      "category": "相近但无证据",
+      "question": "Java 的 G1 如何按 region 划分混合回收集合？",
+      "subject": "Java",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D17",
+      "split": "development",
+      "category": "相近但无证据",
+      "question": "MySQL 事务日志的 undo 表空间怎样在线收缩？",
+      "subject": "Java",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D18",
+      "split": "development",
+      "category": "相近但无证据",
+      "question": "定积分换元遇到 Lebesgue 可积函数时，Jacobian 行列式如何处理？",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D19",
+      "split": "development",
+      "category": "无关无资料",
+      "question": "量子线路里，H 门作用于 |0⟩ 的测量概率是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D20",
+      "split": "development",
+      "category": "相近但无证据",
+      "question": "LRU 缓存做成分段 LRU 后，新进入的条目如何晋升到 protected segment？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D21",
+      "split": "development",
+      "category": "相近但无证据",
+      "question": "Java 事务场景里 XA PREPARE 之后崩溃怎么恢复？",
+      "subject": "Java",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D22",
+      "split": "development",
+      "category": "无关无资料",
+      "question": "Rust 生命周期参数 'a 为什么不能用于延长引用实际存活时间？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H01",
+      "split": "holdout",
+      "category": "术语改写",
+      "question": "两个指针在有序数组上逐步逼近，循环结束时怎样检查下标才不会把不存在的值也当成找到了？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 1,
+          "anchor": "空区间退出后检查 left 是否越界",
+          "expected": "退出先检查 left 在有效范围，再判断是否等于目标。"
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "split": "holdout",
+      "category": "细节定位",
+      "question": "不给链表额外开一份数组，逐个把边调转需要多少额外空间？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 2,
+          "anchor": "额外空间 $O(1)$",
+          "expected": "额外空间 O(1)。"
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "split": "holdout",
+      "category": "术语改写",
+      "question": "如果图中有条代价小于零的边，却没有能无限降低代价的环，Dijkstra 的前提满足吗？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 6,
+          "anchor": "不能因为没有负环就使用 Dijkstra",
+          "expected": "有负权就不满足前提，无负环也不能使用。"
+        }
+      ]
+    },
+    {
+      "id": "H04",
+      "split": "holdout",
+      "category": "细节定位",
+      "question": "无权图最短路时，是把点放进队列时标记，还是等取出来时再标记？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 5,
+          "anchor": "入队时标记访问，避免重复入队",
+          "expected": "入队就标记，避免重复入队。"
+        }
+      ]
+    },
+    {
+      "id": "H05",
+      "split": "holdout",
+      "category": "术语改写",
+      "question": "把容量状态改成一维后，为了每样东西只拿一次，遍历要从哪个方向开始？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 7,
+          "anchor": "容量从大到小遍历",
+          "expected": "从大容量向小容量更新。"
+        }
+      ]
+    },
+    {
+      "id": "H06",
+      "split": "holdout",
+      "category": "细节定位",
+      "question": "生产者应该先等空位还是先拿互斥量？等待次序写反会堵住谁？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 13,
+          "anchor": "生产者先 P(empty) 再 P(mutex)",
+          "expected": "先等空位再拿互斥锁。"
+        },
+        {
+          "questionId": 13,
+          "anchor": "可能阻塞消费者释放资源",
+          "expected": "写反会阻塞消费者释放资源。"
+        }
+      ]
+    },
+    {
+      "id": "H07",
+      "split": "holdout",
+      "category": "术语改写",
+      "question": "所有线程统一按同一个次序拿锁，直接排除了形成僵局的哪一个必要条件？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 10,
+          "anchor": "统一加锁顺序可破坏循环等待",
+          "expected": "破坏循环等待。"
+        }
+      ]
+    },
+    {
+      "id": "H08",
+      "split": "holdout",
+      "category": "组合来源",
+      "question": "TCP 建连用哪三个报文，同一协议的发送侧窗口又同时受哪两个量约束？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 15,
+          "anchor": "客户端 SYN、服务端 SYN+ACK、客户端 ACK",
+          "expected": "SYN、SYN+ACK、ACK。"
+        },
+        {
+          "questionId": 16,
+          "anchor": "受接收窗口 rwnd 与拥塞窗口 cwnd 限制",
+          "expected": "受 rwnd、cwnd 同时约束。"
+        }
+      ]
+    },
+    {
+      "id": "H09",
+      "split": "holdout",
+      "category": "组合来源",
+      "question": "时间片特别大会趋近哪类调度？如果我担心死锁，光换调度算法是否替代破坏四个必要条件之一？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 14,
+          "anchor": "时间片很大时趋近先来先服务 FCFS",
+          "expected": "趋近 FCFS。"
+        },
+        {
+          "questionId": 10,
+          "anchor": "预防死锁可破坏其中一个必要条件",
+          "expected": "死锁预防要破坏必要条件之一，资料里的调整时间片不构成这样的预防。"
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "split": "holdout",
+      "category": "组合来源",
+      "question": "DNS 本地缓存靠什么决定期限，HTTP 强缓存又通常依据哪个头？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 17,
+          "anchor": "按 TTL 缓存域名记录",
+          "expected": "DNS 按 TTL。"
+        },
+        {
+          "questionId": 18,
+          "anchor": "强缓存依据 Cache-Control",
+          "expected": "HTTP 强缓存依据 Cache-Control 等。"
+        }
+      ]
+    },
+    {
+      "id": "H11",
+      "split": "holdout",
+      "category": "术语改写",
+      "question": "对外连接完才加右表列的非空判断，会不会把没有匹配行的左表记录过滤掉？",
+      "subject": "Java",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 22,
+          "anchor": "可能排除左表未匹配行",
+          "expected": "会／可能过滤掉右表为 NULL 的未匹配左行。"
+        }
+      ]
+    },
+    {
+      "id": "H12",
+      "split": "holdout",
+      "category": "范围过滤",
+      "question": "已经掌握的 Java 错题里，为什么多路索引叶子串起来适合扫一个键区间？",
+      "subject": "Java",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 21,
+          "anchor": "叶子链表便于范围查询",
+          "expected": "B+树叶子相连便于有序连续扫描，能解释范围查询。"
+        }
+      ]
+    },
+    {
+      "id": "H13",
+      "split": "holdout",
+      "category": "指定题",
+      "question": "为什么同一个类里的方法互调时，加了事务注解也可能不起作用？",
+      "subject": "Java",
+      "reviewStatus": "ACTIVE",
+      "focusQuestionId": 23,
+      "checks": [
+        {
+          "questionId": 23,
+          "anchor": "没有经过代理，事务拦截器不生效",
+          "expected": "自调用绕过代理，事务拦截器未执行。"
+        }
+      ]
+    },
+    {
+      "id": "H14",
+      "split": "holdout",
+      "category": "数学改写",
+      "question": "只得到交错调和那样的收敛结果，能直接对绝对值级数作同样结论吗？",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 28,
+          "anchor": "还需检验绝对值级数",
+          "expected": "不能，需要另外检验绝对值级数。"
+        }
+      ]
+    },
+    {
+      "id": "H15",
+      "split": "holdout",
+      "category": "数学改写",
+      "question": "把 x 换成 x 的平方放进正弦，求导除了余弦还要乘什么？",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 26,
+          "anchor": "不能遗漏 2x",
+          "expected": "还要乘 2x。"
+        }
+      ]
+    },
+    {
+      "id": "H16",
+      "split": "holdout",
+      "category": "相近但无证据",
+      "question": "发生 TCP RST 时 Linux 的 tcp_challenge_ack_limit 默认是多少？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H17",
+      "split": "holdout",
+      "category": "相近但无证据",
+      "question": "Java 虚拟线程遇到 JNI native 调用时，carrier 线程何时发生 pinning？",
+      "subject": "Java",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H18",
+      "split": "holdout",
+      "category": "相近但无证据",
+      "question": "HTTP 缓存里 stale-if-error 的秒数上限要按什么规范规则算？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H19",
+      "split": "holdout",
+      "category": "相近但无证据",
+      "question": "MySQL 的 Read View 如何给 SERIALIZABLE 隔离级别做间隙锁升级？",
+      "subject": "Java",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H20",
+      "split": "holdout",
+      "category": "相近但无证据",
+      "question": "联合索引跳跃扫描 skip scan 在 MySQL 8 里有哪些优化器限制？",
+      "subject": "Java",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H21",
+      "split": "holdout",
+      "category": "相近但无证据",
+      "question": "递归有尾调用时，HotSpot 哪个 JVM 参数可以强制打开尾递归优化？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H22",
+      "split": "holdout",
+      "category": "相近但无证据",
+      "question": "LRU-K 文献里推荐 K 为多少，如何按历史第 K 次访问算回溯距离？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H23",
+      "split": "holdout",
+      "category": "相近但无证据",
+      "question": "CPU 的 TLB shootdown 如何通过跨核 IPI 失效其他核的映射？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H24",
+      "split": "holdout",
+      "category": "相近但无证据",
+      "question": "贝叶斯更新遇到连续分布时，共轭先验 Beta 对 Poisson 似然的参数如何更新？",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H25",
+      "split": "holdout",
+      "category": "相近但无证据",
+      "question": "矩阵相似时，使用 Jordan 标准形计算矩阵指数的逐步公式是什么？",
+      "subject": "数学",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H26",
+      "split": "holdout",
+      "category": "过滤无资料",
+      "question": "限定 408 科目求上面的复合函数 sin(x^2) 的导数。",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H27",
+      "split": "holdout",
+      "category": "过滤无资料",
+      "question": "只看已掌握的 408 题，TCP 握手第一个包是什么？",
+      "subject": "408",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H28",
+      "split": "holdout",
+      "category": "无关无资料",
+      "question": "围棋行棋中的打劫规则如何判定重复局面？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    }
+  ]
+}

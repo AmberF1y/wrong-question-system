@@ -16,8 +16,8 @@ class RagPreviewServiceTest {
         var index = mock(RagIndexService.class);
         var config =
                 new RagProperties(
-                        "unused", false, "", 1, 100, 100, 900, 100, 6, 16, 3, .45, null, null,
-                        null);
+                        "unused", false, "", 1, 100, 100, 900, 100, 6, 16, 3, .45, null, null, null,
+                        false);
         var question =
                 new RagIndexService.Question(
                         1,

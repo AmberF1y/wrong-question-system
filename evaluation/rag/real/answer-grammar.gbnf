@@ -1,0 +1,7 @@
+root ::= "{" ws "\"answer\"" ws ":" ws string ws "," ws "\"citations\"" ws ":" ws citations ws "," ws "\"insufficientEvidence\"" ws ":" ws boolean ws "}" ws
+ws ::= [ \t\n\r]*
+string ::= "\"" char* "\""
+char ::= [^"\\\x00-\x1F] | "\\" (["\\/bfnrt] | "u" [0-9a-fA-F] [0-9a-fA-F] [0-9a-fA-F] [0-9a-fA-F])
+citations ::= "[" ws (reference (ws "," ws reference)*)? ws "]"
+reference ::= "\"" "S" [1-6] "\""
+boolean ::= "true" | "false"

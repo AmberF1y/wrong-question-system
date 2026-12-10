@@ -24,7 +24,8 @@ public class RagRetriever {
             Double cosineSimilarity,
             Integer keywordRank,
             Integer semanticRank,
-            List<String> matchedTerms) {}
+            List<String> matchedTerms,
+            double keywordCoverage) {}
 
     public record Explanation(
             List<String> queryTerms,
@@ -32,6 +33,25 @@ public class RagRetriever {
             int keywordCandidateCount,
             int semanticCandidateCount,
             List<Evidence> results) {}
+
+    private record Analysis(
+            List<String> queryTerms,
+            Map<Long, Map<String, Integer>> terms,
+            Map<Long, Double> lexical,
+            Map<Long, Double> similarity,
+            Map<Long, Double> coverage) {}
+
+    public record Diagnostic(
+            long questionId, int chunkNumber, double keywordCoverage, Double cosineSimilarity) {}
+
+    public enum Channels {
+        KEYWORD,
+        VECTOR,
+        HYBRID
+    }
+
+    private static final double EVIDENCE_KEYWORD_COVERAGE = .10;
+    private static final double EVIDENCE_VECTOR_SIMILARITY = .62;
 
     private static final Pattern TERMS =
             Pattern.compile("[\\p{IsHan}]+|[\\p{L}\\p{N}_]+", Pattern.UNICODE_CHARACTER_CLASS);
@@ -66,7 +86,26 @@ public class RagRetriever {
             int topK,
             double minimumSimilarity,
             Long focusId) {
-        return explain(query, documents, queryVector, topK, minimumSimilarity, focusId)
+        return retrieve(query, documents, queryVector, topK, minimumSimilarity, focusId, false);
+    }
+
+    public List<Hit> retrieve(
+            String query,
+            List<Document> documents,
+            double[] queryVector,
+            int topK,
+            double minimumSimilarity,
+            Long focusId,
+            boolean evidenceGateEnabled) {
+        return explain(
+                        query,
+                        documents,
+                        queryVector,
+                        topK,
+                        minimumSimilarity,
+                        focusId,
+                        Channels.HYBRID,
+                        evidenceGateEnabled)
                 .results()
                 .stream()
                 .map(Evidence::hit)
@@ -80,47 +119,42 @@ public class RagRetriever {
             int topK,
             double minimumSimilarity,
             Long focusId) {
+        return explain(
+                query, documents, queryVector, topK, minimumSimilarity, focusId, Channels.HYBRID);
+    }
+
+    public Explanation explain(
+            String query,
+            List<Document> documents,
+            double[] queryVector,
+            int topK,
+            double minimumSimilarity,
+            Long focusId,
+            Channels channels) {
+        return explain(
+                query, documents, queryVector, topK, minimumSimilarity, focusId, channels, false);
+    }
+
+    public Explanation explain(
+            String query,
+            List<Document> documents,
+            double[] queryVector,
+            int topK,
+            double minimumSimilarity,
+            Long focusId,
+            Channels channels,
+            boolean evidenceGateEnabled) {
         if (topK < 1 || topK > 8)
             throw new IllegalArgumentException("topK must be between 1 and 8");
-        List<String> queryTerms = tokenize(query).stream().distinct().sorted().toList();
-        if (documents.isEmpty()) return new Explanation(queryTerms, 0, 0, 0, List.of());
-        Map<Long, Map<String, Integer>> terms = new HashMap<>();
-        Map<String, Integer> frequency = new HashMap<>();
-        Map<Long, Integer> lengths = new HashMap<>();
-        double average = 0;
-        for (Document doc : documents) {
-            var tokens = tokenize(doc.content());
-            Map<String, Integer> counts = new HashMap<>();
-            tokens.forEach(t -> counts.merge(t, 1, Integer::sum));
-            terms.put(doc.id(), counts);
-            lengths.put(doc.id(), tokens.size());
-            average += tokens.size();
-            counts.keySet().forEach(t -> frequency.merge(t, 1, Integer::sum));
-        }
-        average = Math.max(1, average / documents.size());
-        Map<Long, Double> lexical = new HashMap<>(), semantic = new HashMap<>();
-        for (Document doc : documents) {
-            double score = 0;
-            for (String term : queryTerms) {
-                int tf = terms.get(doc.id()).getOrDefault(term, 0);
-                if (tf == 0) continue;
-                double idf =
-                        Math.log(
-                                1
-                                        + (documents.size() - frequency.get(term) + 0.5)
-                                                / (frequency.get(term) + 0.5));
-                score +=
-                        idf
-                                * tf
-                                * 2.2
-                                / (tf + 1.2 * (0.25 + 0.75 * lengths.get(doc.id()) / average));
-            }
-            if (score > 0) lexical.put(doc.id(), score);
-            if (queryVector != null && doc.vector() != null) {
-                double cosine = cosine(queryVector, doc.vector());
-                if (cosine >= minimumSimilarity) semantic.put(doc.id(), cosine);
-            }
-        }
+        var analysis = analyze(query, documents, channels == Channels.KEYWORD ? null : queryVector);
+        List<String> queryTerms = analysis.queryTerms();
+        Map<Long, Double> lexical = channels == Channels.VECTOR ? Map.of() : analysis.lexical();
+        Map<Long, Double> semantic = new HashMap<>();
+        analysis.similarity()
+                .forEach(
+                        (id, similarity) -> {
+                            if (similarity >= minimumSimilarity) semantic.put(id, similarity);
+                        });
         Map<Long, Double> fused = new HashMap<>();
         Map<Long, Document> byId = new HashMap<>();
         documents.forEach(d -> byId.put(d.id(), d));
@@ -143,6 +177,12 @@ public class RagRetriever {
             double score = fused.getOrDefault(doc.id(), 0d);
             if ((score <= 0 && !focus) || perQuestion.getOrDefault(doc.questionId(), 0) >= 2)
                 continue;
+            double keywordCoverage = analysis.coverage().get(doc.id());
+            Double similarity = semantic.get(doc.id());
+            if (evidenceGateEnabled
+                    && !focus
+                    && keywordCoverage < EVIDENCE_KEYWORD_COVERAGE
+                    && (similarity == null || similarity < EVIDENCE_VECTOR_SIMILARITY)) continue;
             String method =
                     focus
                             ? "FOCUS"
@@ -153,17 +193,81 @@ public class RagRetriever {
                     new Evidence(
                             new Hit(doc, focus ? 1 + score : score, method),
                             lexical.getOrDefault(doc.id(), 0d),
-                            semantic.get(doc.id()),
+                            similarity,
                             keywordRanks.get(doc.id()),
                             semanticRanks.get(doc.id()),
                             queryTerms.stream()
-                                    .filter(t -> terms.get(doc.id()).containsKey(t))
-                                    .toList()));
+                                    .filter(t -> analysis.terms().get(doc.id()).containsKey(t))
+                                    .toList(),
+                            keywordCoverage));
             perQuestion.merge(doc.questionId(), 1, Integer::sum);
             if (result.size() == topK) break;
         }
         return new Explanation(
                 queryTerms, documents.size(), lexical.size(), semantic.size(), List.copyOf(result));
+    }
+
+    public List<Diagnostic> diagnostics(
+            String query, List<Document> documents, double[] queryVector) {
+        var analysis = analyze(query, documents, queryVector);
+        return documents.stream()
+                .map(
+                        doc ->
+                                new Diagnostic(
+                                        doc.questionId(),
+                                        doc.chunkNumber(),
+                                        analysis.coverage().get(doc.id()),
+                                        analysis.similarity().get(doc.id())))
+                .toList();
+    }
+
+    private Analysis analyze(String query, List<Document> documents, double[] queryVector) {
+        List<String> queryTerms = tokenize(query).stream().distinct().sorted().toList();
+        Map<Long, Map<String, Integer>> terms = new HashMap<>();
+        Map<String, Integer> frequency = new HashMap<>();
+        Map<Long, Integer> lengths = new HashMap<>();
+        double average = 0;
+        for (Document doc : documents) {
+            var tokens = tokenize(doc.content());
+            Map<String, Integer> counts = new HashMap<>();
+            tokens.forEach(t -> counts.merge(t, 1, Integer::sum));
+            terms.put(doc.id(), counts);
+            lengths.put(doc.id(), tokens.size());
+            average += tokens.size();
+            counts.keySet().forEach(t -> frequency.merge(t, 1, Integer::sum));
+        }
+        average = Math.max(1, average / Math.max(1, documents.size()));
+        Map<String, Double> weights = new HashMap<>();
+        for (String term : queryTerms) {
+            int df = frequency.getOrDefault(term, 0);
+            weights.put(term, Math.log(1 + (documents.size() - df + 0.5) / (df + 0.5)));
+        }
+        double totalWeight = queryTerms.stream().mapToDouble(weights::get).sum();
+        Map<Long, Double> lexical = new HashMap<>();
+        Map<Long, Double> similarity = new HashMap<>();
+        Map<Long, Double> coverage = new HashMap<>();
+        for (Document doc : documents) {
+            double score = 0;
+            double matchedWeight = 0;
+            for (String term : queryTerms) {
+                int tf = terms.get(doc.id()).getOrDefault(term, 0);
+                if (tf == 0) continue;
+                double idf = weights.get(term);
+                matchedWeight += idf;
+                score +=
+                        idf
+                                * tf
+                                * 2.2
+                                / (tf + 1.2 * (0.25 + 0.75 * lengths.get(doc.id()) / average));
+            }
+            double keywordCoverage =
+                    totalWeight == 0 ? 0 : Math.min(1, matchedWeight / totalWeight);
+            coverage.put(doc.id(), keywordCoverage);
+            if (score > 0) lexical.put(doc.id(), score);
+            if (queryVector != null && doc.vector() != null)
+                similarity.put(doc.id(), cosine(queryVector, doc.vector()));
+        }
+        return new Analysis(queryTerms, terms, lexical, similarity, coverage);
     }
 
     private Map<Long, Integer> rank(

@@ -468,7 +468,8 @@ public class RagService {
                         queryVector,
                         config.topK(),
                         config.minimumSimilarity(),
-                        task.focusQuestionId());
+                        task.focusQuestionId(),
+                        config.evidenceGateEnabled());
         Map<Long, RagIndexService.Question> byId = new HashMap<>();
         questions.forEach(q -> byId.put(q.id(), q));
         List<Source> sources = new ArrayList<>();

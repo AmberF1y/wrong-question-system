@@ -38,6 +38,7 @@ app:
     embedding-batch-size: 16
     embedding-batches-per-request: ${RAG_EMBEDDING_BATCHES:3}
     minimum-similarity: ${RAG_MINIMUM_SIMILARITY:0.45}
+    evidence-gate-enabled: ${RAG_EVIDENCE_GATE_ENABLED:false}
     input-price-per-million: ${RAG_INPUT_PRICE_PER_MILLION:}
     output-price-per-million: ${RAG_OUTPUT_PRICE_PER_MILLION:}
     embedding-price-per-million: ${RAG_EMBEDDING_PRICE_PER_MILLION:}
