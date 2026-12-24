@@ -69,6 +69,8 @@ public class RagService {
                 client.rerankEnabled(),
                 client.rerankEnabled() ? config.rerankModel() : "",
                 client.generationEnabled() && config.groundedAnswerEnabled(),
+                config.decompositionEnabled(),
+                client.generationEnabled() && config.factCheckEnabled(),
                 config.topK(),
                 count,
                 ai.dailyCallLimit(),
@@ -449,14 +451,17 @@ public class RagService {
                             task.reviewStatus());
             if (!previous.isEmpty()) query = "上一问题：" + previous.getFirst() + "\n追问：" + query;
         }
-        double[] queryVector = null;
+        var parts =
+                RagQueryPlan.split(
+                        query,
+                        config.decompositionEnabled(),
+                        task.focusQuestionId(),
+                        task.followUp());
+        if (parts.size() > 1) warnings.add("已拆分为 " + parts.size() + " 个子问，分别检索后合并来源。");
+        List<double[]> vectors = Collections.nCopies(parts.size(), null);
         if (client.embeddingEnabled() && !questions.isEmpty()) {
-            String input = query;
             try {
-                queryVector =
-                        call(task, "EMBEDDING", () -> client.embed(List.of(input)))
-                                .values()
-                                .getFirst();
+                vectors = call(task, "EMBEDDING", () -> client.embed(parts)).values();
             } catch (AiException e) {
                 if ("RAG_CANCELLED".equals(e.getCode())) throw e;
                 warnings.add("问题向量获取失败（" + e.getCode() + "），已使用关键词检索。");
@@ -464,26 +469,38 @@ public class RagService {
         }
         check(task, "RETRIEVING");
         questions = index.questions(task.rootId(), task.reviewStatus());
-        var candidates =
-                retriever
-                        .explain(
-                                query,
-                                index.documents(questions),
-                                queryVector,
-                                config.topK(),
-                                config.minimumSimilarity(),
-                                task.focusQuestionId(),
-                                RagRetriever.Channels.HYBRID,
-                                config.evidenceGateEnabled())
-                        .results();
-        var selected = candidates;
+        var docs = index.documents(questions);
+        List<List<RagRetriever.Evidence>> pools = new ArrayList<>();
+        for (int i = 0; i < parts.size(); i++) {
+            pools.add(
+                    retriever
+                            .explain(
+                                    parts.get(i),
+                                    docs,
+                                    vectors.get(i),
+                                    config.topK(),
+                                    config.minimumSimilarity(),
+                                    task.focusQuestionId(),
+                                    RagRetriever.Channels.HYBRID,
+                                    config.evidenceGateEnabled())
+                            .results());
+        }
+        var selection = RagQueryPlan.merge(pools, config.topK());
         boolean reranked = false;
         boolean rerankFailed = false;
-        if (client.rerankEnabled() && !candidates.isEmpty()) {
-            String input = query;
+        if (client.rerankEnabled() && !selection.sources().isEmpty()) {
             try {
-                var ranks = call(task, "RERANK", () -> client.rerank(input, candidates));
-                selected = RagReranker.select(candidates, ranks, config.rerankMinimumScore());
+                List<List<RagRetriever.Evidence>> groups = new ArrayList<>();
+                for (int i = 0; i < parts.size(); i++) {
+                    var pool = pools.get(i);
+                    String input = parts.get(i);
+                    if (pool.isEmpty()) groups.add(List.of());
+                    else {
+                        var scores = call(task, "RERANK", () -> client.rerank(input, pool));
+                        groups.add(RagReranker.select(pool, scores, config.rerankMinimumScore()));
+                    }
+                }
+                selection = RagQueryPlan.merge(groups, config.topK());
                 reranked = true;
             } catch (AiException e) {
                 if ("RAG_CANCELLED".equals(e.getCode()) || "AI_DAILY_LIMIT".equals(e.getCode()))
@@ -492,6 +509,7 @@ public class RagService {
                 rerankFailed = true;
             }
         }
+        var selected = selection.sources();
         Map<Long, RagIndexService.Question> byId = new HashMap<>();
         questions.forEach(q -> byId.put(q.id(), q));
         List<Source> sources = new ArrayList<>();
@@ -520,8 +538,15 @@ public class RagService {
         boolean usedVector =
                 sources.stream().anyMatch(s -> Set.of("HYBRID", "SEMANTIC").contains(s.method()));
         String method = reranked ? "RERANK" : (usedVector ? "HYBRID" : "KEYWORD");
+        if (!rerankFailed && !selection.covered() && parts.size() > 1)
+            warnings.add(
+                    "第 "
+                            + String.join(
+                                    "、",
+                                    selection.missing().stream().map(Object::toString).toList())
+                            + " 问缺少可用片段，已跳过生成。");
         persistSources(task, sources, warnings, method);
-        if (sources.isEmpty()) {
+        if (sources.isEmpty() || (!rerankFailed && !selection.covered())) {
             finish(
                     task,
                     new Result(NO_EVIDENCE, "NO_EVIDENCE", List.of(), sources, warnings, method));
@@ -548,9 +573,57 @@ public class RagService {
         }
         check(task, "GENERATING");
         String question = query;
-        var answer = call(task, "GENERATION", () -> client.answer(question, sources));
+        var refs = selection.indices();
+        var answer = call(task, "GENERATION", () -> client.answer(question, sources, parts, refs));
         if (index.live(sources).stream().anyMatch(s -> !s.available() || s.changed()))
             throw new AiException("RAG_SOURCE_CHANGED", "回答期间引用错题已修改或删除，请核对来源后人工重试", 409);
+        if (config.factCheckEnabled() && !answer.insufficient()) {
+            check(task, "VERIFYING");
+            var review = RagFactCheck.review(parts, answer, sources);
+            var local = RagFactCheck.veto(review, refs, sources);
+            RagFactCheck.Decision decision;
+            try {
+                decision =
+                        local.isPresent()
+                                ? local.get()
+                                : call(task, "VERIFICATION", () -> client.verify(review))
+                                        .decision();
+            } catch (AiException e) {
+                if ("RAG_CANCELLED".equals(e.getCode()) || "AI_DAILY_LIMIT".equals(e.getCode()))
+                    throw e;
+                warnings.add("一致性校验未完成（" + e.getCode() + "），未展示生成内容。");
+                finish(
+                        task,
+                        new Result(
+                                "请对照原题与解析自行核对。",
+                                "RETRIEVAL_ONLY",
+                                List.of(),
+                                sources,
+                                warnings,
+                                method));
+                return;
+            }
+            if (decision != RagFactCheck.Decision.SUPPORTED) {
+                String reason =
+                        switch (decision) {
+                            case CONTRADICTED -> "结论与引用材料可能冲突";
+                            case INCOMPLETE -> "回答可能遗漏问题或缺少对应引用";
+                            case INVALID_FORMULA -> "回答中的公式或转义异常";
+                            default -> "引用材料可能无法支持回答";
+                        };
+                warnings.add("一致性校验未通过，" + reason + "，已隐藏草稿。");
+                finish(
+                        task,
+                        new Result(
+                                "请对照原题与解析自行核对。",
+                                "RETRIEVAL_ONLY",
+                                List.of(),
+                                sources,
+                                warnings,
+                                method));
+                return;
+            }
+        }
         finish(
                 task,
                 new Result(
@@ -570,6 +643,7 @@ public class RagService {
                                     task,
                                     switch (purpose) {
                                         case "GENERATION" -> "GENERATING";
+                                        case "VERIFICATION" -> "VERIFYING";
                                         case "RERANK" -> "RERANKING";
                                         default -> "EMBEDDING";
                                     });
@@ -612,6 +686,9 @@ public class RagService {
         if (result instanceof RagModelClient.Answer a) {
             input = a.input();
             output = a.output();
+        } else if (result instanceof RagFactCheck.Vote v) {
+            input = v.input();
+            output = v.output();
         } else if (result instanceof RagModelClient.Vectors v) {
             input = v.input();
             output = v.output();
@@ -633,7 +710,7 @@ public class RagService {
                             case "RERANK" -> config.rerankPricePerMillion();
                             default -> config.inputPricePerMillion();
                         },
-                        purpose.equals("GENERATION")
+                        (purpose.equals("GENERATION") || purpose.equals("VERIFICATION"))
                                 ? config.outputPricePerMillion()
                                 : BigDecimal.ZERO);
         boolean active =

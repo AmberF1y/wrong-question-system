@@ -1,0 +1,1342 @@
+{
+  "version": 1,
+  "name": "独立复合问题与拒答",
+  "corpusSha256": "90ac771a888fc760ec001853b88329bc5278e150bf6ed3d91732df6f8e12e8fb",
+  "labelProvenance": "编程助手在模型评测前编写问题、来源题号、原文锚点与预期结论。部分缺证要求整题拒答，子问来源另见 parts.json。未做外部盲评。",
+  "queries": [
+    {
+      "id": "D001",
+      "split": "development",
+      "category": "双问",
+      "question": "Java String 能在原处改内容吗？HashSet 遍历时一定按写入次序吗？",
+      "subject": "Java基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 1,
+          "anchor": "正确答案：字符串内容不可变",
+          "expected": "字符串内容不可变"
+        },
+        {
+          "questionId": 2,
+          "anchor": "正确答案：不保证插入顺序",
+          "expected": "不保证插入顺序"
+        }
+      ]
+    },
+    {
+      "id": "D002",
+      "split": "development",
+      "category": "双问",
+      "question": "HashMap 允许的空键数量是多少；char 的宽度是多少位？",
+      "subject": "Java基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 3,
+          "anchor": "正确答案：最多一个 null 键",
+          "expected": "最多一个 null 键"
+        },
+        {
+          "questionId": 5,
+          "anchor": "正确答案：16 位",
+          "expected": "16 位"
+        }
+      ]
+    },
+    {
+      "id": "D003",
+      "split": "development",
+      "category": "双问",
+      "question": "1、3、8、12 这组数的中位数是多少？2、6、11 这组的极差是多少？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 9,
+          "anchor": "正确答案：5.5",
+          "expected": "5.5"
+        },
+        {
+          "questionId": 10,
+          "anchor": "正确答案：9",
+          "expected": "9"
+        }
+      ]
+    },
+    {
+      "id": "D004",
+      "split": "development",
+      "category": "双问",
+      "question": "相关系数能高于 1 吗？所有数据同时加五会影响标准差吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 11,
+          "anchor": "正确答案：相关系数不能大于 1",
+          "expected": "相关系数不能大于 1"
+        },
+        {
+          "questionId": 14,
+          "anchor": "正确答案：标准差保持不变",
+          "expected": "标准差保持不变"
+        }
+      ]
+    },
+    {
+      "id": "D005",
+      "split": "development",
+      "category": "双问",
+      "question": "Everyone 应当搭配 is 还是 are？between you and 后面选哪个人称代词？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 17,
+          "anchor": "正确答案：is",
+          "expected": "is"
+        },
+        {
+          "questionId": 19,
+          "anchor": "正确答案：me",
+          "expected": "me"
+        }
+      ]
+    },
+    {
+      "id": "D006",
+      "split": "development",
+      "category": "双问",
+      "question": "good 的比较级怎么拼，child 的复数又怎么写？",
+      "subject": "英语语法",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 21,
+          "anchor": "正确答案：better",
+          "expected": "better"
+        },
+        {
+          "questionId": 22,
+          "anchor": "正确答案：children",
+          "expected": "children"
+        }
+      ]
+    },
+    {
+      "id": "D007",
+      "split": "development",
+      "category": "单问",
+      "question": "进入 sleep 后，线程一定会把之前获得的监视器让出去吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 6,
+          "anchor": "正确答案：不会释放已持有的监视器",
+          "expected": "不会释放已持有的监视器"
+        }
+      ]
+    },
+    {
+      "id": "D008",
+      "split": "development",
+      "category": "单问",
+      "question": "已分配的 Java 数组长度能直接修改吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 8,
+          "anchor": "正确答案：不能直接改变长度",
+          "expected": "不能直接改变长度"
+        }
+      ]
+    },
+    {
+      "id": "D009",
+      "split": "development",
+      "category": "单问",
+      "question": "1、7 和 100 的中位数是几？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 12,
+          "anchor": "正确答案：7",
+          "expected": "7"
+        }
+      ]
+    },
+    {
+      "id": "D010",
+      "split": "development",
+      "category": "单问",
+      "question": "3、3、4、5 里哪个数是众数？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 15,
+          "anchor": "正确答案：3",
+          "expected": "3"
+        }
+      ]
+    },
+    {
+      "id": "D011",
+      "split": "development",
+      "category": "单问",
+      "question": "If I 后填什么才能表达“假如我是你”？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 18,
+          "anchor": "正确答案：were",
+          "expected": "were"
+        }
+      ]
+    },
+    {
+      "id": "D012",
+      "split": "development",
+      "category": "单问",
+      "question": "rarely 可以理解成“经常”吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 20,
+          "anchor": "正确答案：很少",
+          "expected": "很少"
+        }
+      ]
+    },
+    {
+      "id": "D013",
+      "split": "development",
+      "category": "部分缺证",
+      "question": "正常 return 前会运行 finally 吗？关闭虚拟机时如何强制执行 finally？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D014",
+      "split": "development",
+      "category": "部分缺证",
+      "question": "所有数乘二后均值怎么变？截尾均值的置信区间怎么求？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D015",
+      "split": "development",
+      "category": "部分缺证",
+      "question": "Java 类能实现多个接口吗？类加载器如何解析接口冲突？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D016",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "HashSet 扩容时树化和反树化阈值各是多少？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D017",
+      "split": "development",
+      "category": "范围缺证",
+      "question": "每个个体简单随机抽样时被选中的概率一样吗？",
+      "subject": "英语语法",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D018",
+      "split": "development",
+      "category": "无关",
+      "question": "滑雪双板转弯的重心如何调整？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H001",
+      "split": "holdout",
+      "category": "双问",
+      "question": "Java 的 Integer 空值拆箱会变成零吗？整数 17 除以 5 得多少？",
+      "subject": "Java基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 23,
+          "anchor": "正确答案：抛出 NullPointerException",
+          "expected": "抛出 NullPointerException"
+        },
+        {
+          "questionId": 24,
+          "anchor": "正确答案：3",
+          "expected": "3"
+        }
+      ]
+    },
+    {
+      "id": "H002",
+      "split": "holdout",
+      "category": "双问",
+      "question": "ArrayList 按下标 get 是什么时间复杂度？在 ArrayList 最前面插入一个值通常要挪动几个旧元素？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 25,
+          "anchor": "正确答案：O(1)",
+          "expected": "O(1)"
+        },
+        {
+          "questionId": 26,
+          "anchor": "正确答案：全部原有元素",
+          "expected": "全部原有元素"
+        }
+      ]
+    },
+    {
+      "id": "H003",
+      "split": "holdout",
+      "category": "双问",
+      "question": "调用 Thread.run 会启动新线程吗；同一个线程实例可以 start 两遍吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 27,
+          "anchor": "正确答案：不会创建新线程",
+          "expected": "不会创建新线程"
+        },
+        {
+          "questionId": 28,
+          "anchor": "正确答案：不能重复启动",
+          "expected": "不能重复启动"
+        }
+      ]
+    },
+    {
+      "id": "H004",
+      "split": "holdout",
+      "category": "双问",
+      "question": "final 引用还能换成别的对象吗？用 final 声明的可变 List 一定不能添加元素吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 29,
+          "anchor": "正确答案：不能重新赋值",
+          "expected": "不能重新赋值"
+        },
+        {
+          "questionId": 30,
+          "anchor": "正确答案：仍可向可变列表添加元素",
+          "expected": "仍可向可变列表添加元素"
+        }
+      ]
+    },
+    {
+      "id": "H005",
+      "split": "holdout",
+      "category": "双问",
+      "question": "Java 的 List<Integer> 算 List<Number> 的子类型吗？List<?> 可以直接写入非空字符串吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 31,
+          "anchor": "正确答案：不是子类型",
+          "expected": "不是子类型"
+        },
+        {
+          "questionId": 32,
+          "anchor": "正确答案：不能直接写入非空字符串",
+          "expected": "不能直接写入非空字符串"
+        }
+      ]
+    },
+    {
+      "id": "H006",
+      "split": "holdout",
+      "category": "双问",
+      "question": "String 的 equals 看什么，两个对象引用用 == 又比较什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 33,
+          "anchor": "正确答案：字符串内容",
+          "expected": "字符串内容"
+        },
+        {
+          "questionId": 34,
+          "anchor": "正确答案：是否指向同一对象",
+          "expected": "是否指向同一对象"
+        }
+      ]
+    },
+    {
+      "id": "H007",
+      "split": "holdout",
+      "category": "双问",
+      "question": "父异常和子异常都有 catch 时哪个放前面？依次打开 A 和 B 两个 try 资源后要先关闭谁？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 35,
+          "anchor": "正确答案：子异常的 catch 在前",
+          "expected": "子异常的 catch 在前"
+        },
+        {
+          "questionId": 36,
+          "anchor": "正确答案：先关 B",
+          "expected": "先关 B"
+        }
+      ]
+    },
+    {
+      "id": "H008",
+      "split": "holdout",
+      "category": "双问",
+      "question": "TreeSet 的迭代次序由什么决定？LinkedHashSet 默认以什么顺序遍历？",
+      "subject": "Java基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 39,
+          "anchor": "正确答案：按自然顺序或指定的比较器排序",
+          "expected": "按自然顺序或指定的比较器排序"
+        },
+        {
+          "questionId": 40,
+          "anchor": "正确答案：按插入顺序",
+          "expected": "按插入顺序"
+        }
+      ]
+    },
+    {
+      "id": "H009",
+      "split": "holdout",
+      "category": "三问",
+      "question": "三条年龄记录为 20、NULL、30 时 COUNT(年龄) 是几？三行里一行年龄为空时 COUNT(*) 是几？金额为 12、NULL、24 时 AVG(金额) 是几？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 49,
+          "anchor": "正确答案：2",
+          "expected": "2"
+        },
+        {
+          "questionId": 50,
+          "anchor": "正确答案：3",
+          "expected": "3"
+        },
+        {
+          "questionId": 51,
+          "anchor": "正确答案：18",
+          "expected": "18"
+        }
+      ]
+    },
+    {
+      "id": "H010",
+      "split": "holdout",
+      "category": "双问",
+      "question": "要过滤分组聚合的结果用哪个 SQL 子句；在分组之前筛掉原始行又用什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 52,
+          "anchor": "正确答案：HAVING",
+          "expected": "HAVING"
+        },
+        {
+          "questionId": 53,
+          "anchor": "正确答案：WHERE",
+          "expected": "WHERE"
+        }
+      ]
+    },
+    {
+      "id": "H011",
+      "split": "holdout",
+      "category": "双问",
+      "question": "UNION 默认留下重复行吗？UNION ALL 也会去重吗？",
+      "subject": "数据库",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 54,
+          "anchor": "正确答案：默认去重",
+          "expected": "默认去重"
+        },
+        {
+          "questionId": 55,
+          "anchor": "正确答案：保留重复记录",
+          "expected": "保留重复记录"
+        }
+      ]
+    },
+    {
+      "id": "H012",
+      "split": "holdout",
+      "category": "双问",
+      "question": "查邮箱为空应当用哪个 SQL 谓词？SQL 里 FALSE AND UNKNOWN 的结果是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 56,
+          "anchor": "正确答案：IS NULL",
+          "expected": "IS NULL"
+        },
+        {
+          "questionId": 57,
+          "anchor": "正确答案：FALSE",
+          "expected": "FALSE"
+        }
+      ]
+    },
+    {
+      "id": "H013",
+      "split": "holdout",
+      "category": "双问",
+      "question": "事务要么全成功要么全撤销是哪个性质？提交后即使故障也能恢复属于哪个性质？",
+      "subject": "数据库",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 58,
+          "anchor": "正确答案：原子性",
+          "expected": "原子性"
+        },
+        {
+          "questionId": 59,
+          "anchor": "正确答案：持久性",
+          "expected": "持久性"
+        }
+      ]
+    },
+    {
+      "id": "H014",
+      "split": "holdout",
+      "category": "双问",
+      "question": "要求属性原子化对应第几范式？再消除非主属性对候选键的部分依赖达到第几范式？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 60,
+          "anchor": "正确答案：第一范式",
+          "expected": "第一范式"
+        },
+        {
+          "questionId": 61,
+          "anchor": "正确答案：第二范式",
+          "expected": "第二范式"
+        }
+      ]
+    },
+    {
+      "id": "H015",
+      "split": "holdout",
+      "category": "双问",
+      "question": "空结果集上的 COUNT(*) 和 SUM(金额) 分别返回什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 66,
+          "anchor": "正确答案：返回 0",
+          "expected": "返回 0"
+        },
+        {
+          "questionId": 67,
+          "anchor": "正确答案：返回 NULL",
+          "expected": "返回 NULL"
+        }
+      ]
+    },
+    {
+      "id": "H016",
+      "split": "holdout",
+      "category": "双问",
+      "question": "读到别的事务回滚前的未提交修改叫什么？同一事务两次读同一行却因别的事务提交更新而不同又叫什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 68,
+          "anchor": "正确答案：脏读",
+          "expected": "脏读"
+        },
+        {
+          "questionId": 69,
+          "anchor": "正确答案：不可重复读",
+          "expected": "不可重复读"
+        }
+      ]
+    },
+    {
+      "id": "H017",
+      "split": "holdout",
+      "category": "三问",
+      "question": "所有观测值相同，方差是多少？数据全部乘 3 后方差变成多少倍？所有数据乘以负三时标准差变成多少倍？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 72,
+          "anchor": "正确答案：0",
+          "expected": "0"
+        },
+        {
+          "questionId": 73,
+          "anchor": "正确答案：9 倍",
+          "expected": "9 倍"
+        },
+        {
+          "questionId": 74,
+          "anchor": "正确答案：3 倍",
+          "expected": "3 倍"
+        }
+      ]
+    },
+    {
+      "id": "H018",
+      "split": "holdout",
+      "category": "双问",
+      "question": "独立事件概率 0.4、0.5 时同时发生概率是多少？互斥事件概率 0.4、0.5 时至少发生一个的概率呢？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 76,
+          "anchor": "正确答案：0.2",
+          "expected": "0.2"
+        },
+        {
+          "questionId": 77,
+          "anchor": "正确答案：0.9",
+          "expected": "0.9"
+        }
+      ]
+    },
+    {
+      "id": "H019",
+      "split": "holdout",
+      "category": "双问",
+      "question": "标准正态分布的均值是多少？标准正态分布的方差是多少？",
+      "subject": "统计基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 80,
+          "anchor": "正确答案：0",
+          "expected": "0"
+        },
+        {
+          "questionId": 81,
+          "anchor": "正确答案：1",
+          "expected": "1"
+        }
+      ]
+    },
+    {
+      "id": "H020",
+      "split": "holdout",
+      "category": "双问",
+      "question": "两个正概率互斥事件能独立吗？相关系数为零就能保证独立吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 84,
+          "anchor": "正确答案：不能独立",
+          "expected": "不能独立"
+        },
+        {
+          "questionId": 86,
+          "anchor": "正确答案：不一定独立",
+          "expected": "不一定独立"
+        }
+      ]
+    },
+    {
+      "id": "H021",
+      "split": "holdout",
+      "category": "三问",
+      "question": "teach 的过去式是什么？write 的过去分词是什么？老鼠 mouse 的复数是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 89,
+          "anchor": "正确答案：taught",
+          "expected": "taught"
+        },
+        {
+          "questionId": 90,
+          "anchor": "正确答案：written",
+          "expected": "written"
+        },
+        {
+          "questionId": 97,
+          "anchor": "正确答案：mice",
+          "expected": "mice"
+        }
+      ]
+    },
+    {
+      "id": "H022",
+      "split": "holdout",
+      "category": "双问",
+      "question": "She enjoys 后面的 read 要变成什么形式；They decided 后面的 leave 该怎么填？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 91,
+          "anchor": "正确答案：reading",
+          "expected": "reading"
+        },
+        {
+          "questionId": 92,
+          "anchor": "正确答案：to leave",
+          "expected": "to leave"
+        }
+      ]
+    },
+    {
+      "id": "H023",
+      "split": "holdout",
+      "category": "双问",
+      "question": "几乎没有水要用 few 还是 little？几乎没有朋友用 few 还是 a few？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 93,
+          "anchor": "正确答案：little",
+          "expected": "little"
+        },
+        {
+          "questionId": 94,
+          "anchor": "正确答案：few",
+          "expected": "few"
+        }
+      ]
+    },
+    {
+      "id": "H024",
+      "split": "holdout",
+      "category": "三问",
+      "question": "hour 前用哪个不定冠词？university 前面用哪个不定冠词？analysis 的复数怎么写？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 95,
+          "anchor": "正确答案：an",
+          "expected": "an"
+        },
+        {
+          "questionId": 96,
+          "anchor": "正确答案：a",
+          "expected": "a"
+        },
+        {
+          "questionId": 98,
+          "anchor": "正确答案：analyses",
+          "expected": "analyses"
+        }
+      ]
+    },
+    {
+      "id": "H025",
+      "split": "holdout",
+      "category": "单问",
+      "question": "ArrayDeque 里可以直接放 null 吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 37,
+          "anchor": "正确答案：不允许 null 元素",
+          "expected": "不允许 null 元素"
+        }
+      ]
+    },
+    {
+      "id": "H026",
+      "split": "holdout",
+      "category": "单问",
+      "question": "ConcurrentHashMap 的值能否为 null？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 38,
+          "anchor": "正确答案：不允许 null 值",
+          "expected": "不允许 null 值"
+        }
+      ]
+    },
+    {
+      "id": "H027",
+      "split": "holdout",
+      "category": "单问",
+      "question": "在 Java 里，NaN == NaN 会得到 true 吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 41,
+          "anchor": "正确答案：false",
+          "expected": "false"
+        }
+      ]
+    },
+    {
+      "id": "H028",
+      "split": "holdout",
+      "category": "单问",
+      "question": "给计数器加 volatile 修饰就能保证自增是原子操作吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 42,
+          "anchor": "正确答案：不能保证自增的原子性",
+          "expected": "不能保证自增的原子性"
+        }
+      ]
+    },
+    {
+      "id": "H029",
+      "split": "holdout",
+      "category": "单问",
+      "question": "Java 抽象类一定不能定义构造器吗？",
+      "subject": "Java基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 43,
+          "anchor": "正确答案：抽象类可以有构造器",
+          "expected": "抽象类可以有构造器"
+        }
+      ]
+    },
+    {
+      "id": "H030",
+      "split": "holdout",
+      "category": "单问",
+      "question": "接口中的普通字段隐含了哪三个 Java 修饰符？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 44,
+          "anchor": "正确答案：public、static、final",
+          "expected": "public、static、final"
+        }
+      ]
+    },
+    {
+      "id": "H031",
+      "split": "holdout",
+      "category": "单问",
+      "question": "同一个线程再次进入自己持有的 synchronized 监视器会把自己锁死吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 45,
+          "anchor": "正确答案：允许重入",
+          "expected": "允许重入"
+        }
+      ]
+    },
+    {
+      "id": "H032",
+      "split": "holdout",
+      "category": "单问",
+      "question": "Arrays.asList 得到的列表支持 add 增长长度吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 46,
+          "anchor": "正确答案：不能直接增加元素",
+          "expected": "不能直接增加元素"
+        }
+      ]
+    },
+    {
+      "id": "H033",
+      "split": "holdout",
+      "category": "单问",
+      "question": "关系表允许把主键列设成 NULL 吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 63,
+          "anchor": "正确答案：主键列不能为 NULL",
+          "expected": "主键列不能为 NULL"
+        }
+      ]
+    },
+    {
+      "id": "H034",
+      "split": "holdout",
+      "category": "单问",
+      "question": "4 行和 6 行的两张表做笛卡尔积，得到几行？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 64,
+          "anchor": "正确答案：24",
+          "expected": "24"
+        }
+      ]
+    },
+    {
+      "id": "H035",
+      "split": "holdout",
+      "category": "单问",
+      "question": "ORDER BY 没写 ASC 或 DESC 时是降序吗？",
+      "subject": "数据库",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 65,
+          "anchor": "正确答案：升序",
+          "expected": "升序"
+        }
+      ]
+    },
+    {
+      "id": "H036",
+      "split": "holdout",
+      "category": "单问",
+      "question": "关系表是不是最多只能有一个候选键？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 70,
+          "anchor": "正确答案：可以有多个候选键",
+          "expected": "可以有多个候选键"
+        }
+      ]
+    },
+    {
+      "id": "H037",
+      "split": "holdout",
+      "category": "单问",
+      "question": "合格率已经是 92%，那么不合格的概率等于多少？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 78,
+          "anchor": "正确答案：8%",
+          "expected": "8%"
+        }
+      ]
+    },
+    {
+      "id": "H038",
+      "split": "holdout",
+      "category": "单问",
+      "question": "一个事件的概率等于零，就说明它肯定是空集吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 79,
+          "anchor": "正确答案：不一定是空集",
+          "expected": "不一定是空集"
+        }
+      ]
+    },
+    {
+      "id": "H039",
+      "split": "holdout",
+      "category": "单问",
+      "question": "常数与另一有限方差随机变量的协方差等于几？",
+      "subject": "统计基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 85,
+          "anchor": "正确答案：0",
+          "expected": "0"
+        }
+      ]
+    },
+    {
+      "id": "H040",
+      "split": "holdout",
+      "category": "单问",
+      "question": "hardly 就是努力地的意思吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 101,
+          "anchor": "正确答案：几乎不",
+          "expected": "几乎不"
+        }
+      ]
+    },
+    {
+      "id": "H041",
+      "split": "holdout",
+      "category": "单问",
+      "question": "eventually 是表示偶尔吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 104,
+          "anchor": "正确答案：最终",
+          "expected": "最终"
+        }
+      ]
+    },
+    {
+      "id": "H042",
+      "split": "holdout",
+      "category": "单问",
+      "question": "Neither of the two plans worked 是否表示至少有一个成功了？",
+      "subject": "英语语法",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 107,
+          "anchor": "正确答案：两个方案都没成功",
+          "expected": "两个方案都没成功"
+        }
+      ]
+    },
+    {
+      "id": "H043",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "StringBuilder 做 append 时原对象会变化吗？StringBuilder 扩容时采用什么公式？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H044",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "Java 受检异常要捕获或声明吗？有哪些受检异常是文件系统特有的？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H045",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "索引 (a,b,c) 固定前两列对第三列做范围查询，能用几列定位？MySQL 选索引的成本模型公式是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H046",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "未提交事务的回滚命令是什么？事务日志检查点如何决定回滚边界？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H047",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "9 个样本求均值分母是多少？这组样本均值的双侧置信区间怎么求？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H048",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "无偏估计量的期望应等于什么？最小方差无偏估计怎么用充分统计量构造？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H049",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "be interested 后接什么介词？这个短语起源于哪个世纪？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H050",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "since 2020 表示时间起点吗？since 引导原因状语从句时与 because 语气有何区别？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H051",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "HashMap 的红黑树退化成链表的条件是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H052",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "ConcurrentHashMap 如何实现无锁读取，请给出源码步骤。",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H053",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "ArrayDeque 扩容时的数组拷贝顺序是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H054",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "SQL 中 COUNT(DISTINCT a,b) 在不同数据库里是否都支持？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H055",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "SQL 的可重复读隔离级别如何处理幻读？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H056",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "第二范式如何继续分解成 BCNF，给出判定流程。",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H057",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "如何用最大似然法估计正态总体的方差？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H058",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "协方差矩阵奇异时如何计算马氏距离？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H059",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "英语里 neither 引起的倒装句的助动词是哪一个？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H060",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "比较级在古英语和中古英语里有什么音变规律？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H061",
+      "split": "holdout",
+      "category": "范围缺证",
+      "question": "算术平均数题里 4、8、12 三个数的均值是多少？",
+      "subject": "数据库",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H062",
+      "split": "holdout",
+      "category": "范围缺证",
+      "question": "SQL 默认的排序方向是什么？",
+      "subject": "英语语法",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H063",
+      "split": "holdout",
+      "category": "范围缺证",
+      "question": "bad 一词的比较级怎么写？",
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H064",
+      "split": "holdout",
+      "category": "范围缺证",
+      "question": "be good 表示擅长时后面加哪个介词？",
+      "subject": "英语语法",
+      "reviewStatus": "ACTIVE",
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H065",
+      "split": "holdout",
+      "category": "无关",
+      "question": "北半球冬至日正午影长如何计算？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H066",
+      "split": "holdout",
+      "category": "无关",
+      "question": "羽毛球比赛决胜局何时交换场地？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    }
+  ]
+}

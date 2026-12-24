@@ -33,6 +33,14 @@ describe('global AI call history', () => {
     await wrapper.findAll('button').find(button => button.text() === '解释链表反转')!.trigger('click')
     expect(mocks.push).toHaveBeenCalledWith('/learning-assistant?request=rag-1'); wrapper.unmount()
   })
+  it('shows the additional verification call as a distinct purpose', async () => {
+    vi.mocked(getAllAiCalls).mockResolvedValue({ ...result, items: [{ ...result.items[0]!, kind: 'RAG', purpose: 'VERIFICATION' }] })
+    const wrapper = mountHistory()
+    await flushPromises()
+    expect(wrapper.text()).toContain('事实校验')
+    expect(wrapper.text()).not.toContain('图片识别')
+    wrapper.unmount()
+  })
   it('distinguishes reranking from generation and recognition', async () => {
     vi.mocked(getAllAiCalls).mockResolvedValue({ ...result, items: [{ ...result.items[0]!, kind: 'RAG', purpose: 'RERANK' }] })
     const wrapper = mountHistory()

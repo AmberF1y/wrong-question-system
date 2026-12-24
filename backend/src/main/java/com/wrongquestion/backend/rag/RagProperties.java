@@ -34,7 +34,9 @@ public record RagProperties(
         String localEmbeddingUrl,
         String localRerankUrl,
         boolean groundedAnswerEnabled,
-        @Min(64) @Max(4096) @DefaultValue("4096") int maxAnswerTokens) {
+        @Min(64) @Max(4096) @DefaultValue("4096") int maxAnswerTokens,
+        boolean decompositionEnabled,
+        boolean factCheckEnabled) {
     @AssertTrue(message = "启用重排须配置模型名和有效分数门槛")
     public boolean isRerankConfigured() {
         return !rerankEnabled

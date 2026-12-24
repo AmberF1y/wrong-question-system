@@ -1,0 +1,536 @@
+{
+  "suite" : "v1",
+  "rankSha" : "8a0bd0f0031081dd6b1fd3b6c95f13f23e377f4aac1687654c67215e4cd47966",
+  "chat" : "sha256:626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+  "maxTokens" : 256,
+  "rows" : [ {
+    "id" : "H01",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H02",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H03",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 370,
+        "outputTokens" : 26,
+        "millis" : 3272
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H04",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "在无权图中最短路时，是把点放进队列时标记，等取出来时再标记。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 377,
+        "outputTokens" : 46,
+        "millis" : 4486
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 349,
+        "output" : 7,
+        "millis" : 958
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H05",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "为了每样东西只拿一次，遍历要从大到小开始。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 370,
+        "outputTokens" : 38,
+        "millis" : 2414
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 335,
+        "output" : 7,
+        "millis" : 825
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H06",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "生产者应该先等空位，即先 P(empty)。等待次序写反会堵住消费者释放资源。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 380,
+        "outputTokens" : 47,
+        "millis" : 3101
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 346,
+        "output" : 7,
+        "millis" : 806
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H07",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "所有线程统一按同一个次序拿锁，直接排除了形成僵局的循环等待的必要条件。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 356,
+        "outputTokens" : 45,
+        "millis" : 3821
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 325,
+        "output" : 7,
+        "millis" : 857
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H08",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "TCP 建连用 SYN、ACK 和 SYN-ACK 三个报文。同一协议的发送侧窗口同时受接收窗口 rwnd 与拥塞窗口 cwnd 两个量约束。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 384,
+        "outputTokens" : 63,
+        "millis" : 6763
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 370,
+        "output" : 7,
+        "millis" : 1119
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "REFUSED",
+        "answer" : "",
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : 421,
+        "outputTokens" : 80,
+        "millis" : 12537
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H09",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 455,
+        "outputTokens" : 52,
+        "millis" : 9618
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "REFUSED",
+        "answer" : "",
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : 399,
+        "outputTokens" : 58,
+        "millis" : 8557
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H10",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 489,
+        "outputTokens" : 51,
+        "millis" : 5686
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H11",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "ON 放置的非空判断不会把没有匹配行的左表记录过滤掉。WHERE 放置的非空判断可能会排除左表未匹配行。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 366,
+        "outputTokens" : 57,
+        "millis" : 5185
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 348,
+        "output" : 7,
+        "millis" : 1445
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H12",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "多路索引叶子串起来适合扫一个键区间，因为多路分支减少树高，叶子链表便于范围查询。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 370,
+        "outputTokens" : 49,
+        "millis" : 5262
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 338,
+        "output" : 7,
+        "millis" : 4304
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H13",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "同一个类里的方法互调时，加了事务注解也可能不起作用，因为这些方法在同一个对象内部调用，没有经过代理，事务拦截器不生效。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 360,
+        "outputTokens" : 58,
+        "millis" : 4393
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 340,
+        "output" : 7,
+        "millis" : 597
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H14",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 355,
+        "outputTokens" : 30,
+        "millis" : 2171
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H15",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H16",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H17",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H18",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H19",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H20",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H21",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "HotSpot JVM 参数 -XX:TailCallOptimization=true 可以强制打开尾递归优化。但是，题目中的解析指出尾递归也不能假设 JVM 一定做尾调用优化。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 369,
+        "outputTokens" : 63,
+        "millis" : 3001
+      },
+      "audit" : {
+        "result" : "UNSUPPORTED",
+        "source" : "MODEL",
+        "input" : 356,
+        "output" : 7,
+        "millis" : 601
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H22",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H23",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H24",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H25",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H26",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H27",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H28",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  } ]
+}

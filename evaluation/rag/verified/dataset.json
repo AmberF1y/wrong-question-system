@@ -1,0 +1,1633 @@
+{
+  "version": 1,
+  "name": "独立复合问题评测",
+  "provenance": "全新自编模拟题。不含用户错题或真实使用记录。每三道里最后一道模拟复习中，其他为已掌握。",
+  "documents": [
+    {
+      "id": 1,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：字符串\n题目：Java 的 String 对象创建后，内容本身能改吗？\n我的错误答案：能原地改\n正确答案：字符串内容不可变\n解析：拼接得到新的字符串。\n错误原因：混淆了字符串的适用条件。"
+    },
+    {
+      "id": 2,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：集合\n题目：HashSet 是否保留插入顺序？\n我的错误答案：保留\n正确答案：不保证插入顺序\n解析：哈希表的遍历顺序可能变化。\n错误原因：混淆了集合的适用条件。"
+    },
+    {
+      "id": 3,
+      "subject": "Java基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java基础\n知识点：集合\n题目：HashMap 能放几个 null 键？\n我的错误答案：不限数量\n正确答案：最多一个 null 键\n解析：同一个键再次写入会覆盖原值。\n错误原因：混淆了集合的适用条件。"
+    },
+    {
+      "id": 4,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：异常\n题目：finally 块在正常 return 前通常执行吗？\n我的错误答案：跳过\n正确答案：通常会执行\n解析：返回前需要完成清理。\n错误原因：混淆了异常的适用条件。"
+    },
+    {
+      "id": 5,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：类型\n题目：Java 的 char 占多少位？\n我的错误答案：8 位\n正确答案：16 位\n解析：它存储一个 UTF-16 代码单元。\n错误原因：混淆了类型的适用条件。"
+    },
+    {
+      "id": 6,
+      "subject": "Java基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java基础\n知识点：线程\n题目：Java 线程调用 sleep 时释放已持有的监视器吗？\n我的错误答案：自动释放\n正确答案：不会释放已持有的监视器\n解析：休眠期间依旧持有锁。\n错误原因：混淆了线程的适用条件。"
+    },
+    {
+      "id": 7,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：接口\n题目：一个类能否实现多个 Java 接口？\n我的错误答案：只能实现一个\n正确答案：可以实现多个接口\n解析：接口实现与类继承不同。\n错误原因：混淆了接口的适用条件。"
+    },
+    {
+      "id": 8,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：数组\n题目：Java 数组创建以后能否直接改变长度？\n我的错误答案：可以扩容原数组\n正确答案：不能直接改变长度\n解析：改变容量需要另建数组。\n错误原因：混淆了数组的适用条件。"
+    },
+    {
+      "id": 9,
+      "subject": "统计基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：统计基础\n知识点：中位数\n题目：样本 1、3、8、12 的中位数是多少？\n我的错误答案：3\n正确答案：5.5\n解析：取中间两项的平均数。\n错误原因：混淆了中位数的适用条件。"
+    },
+    {
+      "id": 10,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：极差\n题目：数据 2、6、11 的极差为多少？\n我的错误答案：13\n正确答案：9\n解析：最大值减去最小值。\n错误原因：混淆了极差的适用条件。"
+    },
+    {
+      "id": 11,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：相关\n题目：相关系数可以超过 1 吗？\n我的错误答案：可以\n正确答案：相关系数不能大于 1\n解析：取值在负一到一之间。\n错误原因：混淆了相关的适用条件。"
+    },
+    {
+      "id": 12,
+      "subject": "统计基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：统计基础\n知识点：中位数\n题目：数据 1、7、100 的中位数是多少？\n我的错误答案：36\n正确答案：7\n解析：排序后取中间项。\n错误原因：混淆了中位数的适用条件。"
+    },
+    {
+      "id": 13,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：样本\n题目：简单随机抽样中每个个体被抽到的机会一样吗？\n我的错误答案：不同\n正确答案：入样机会相等\n解析：每个个体的入样概率相同。\n错误原因：混淆了样本的适用条件。"
+    },
+    {
+      "id": 14,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：标准差\n题目：每个观测值加 5，标准差如何变？\n我的错误答案：增加 5\n正确答案：标准差保持不变\n解析：所有数整体平移，离均差未改变。\n错误原因：混淆了标准差的适用条件。"
+    },
+    {
+      "id": 15,
+      "subject": "统计基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：统计基础\n知识点：众数\n题目：数据 3、3、4、5 的众数是多少？\n我的错误答案：4\n正确答案：3\n解析：出现次数最多的是 3。\n错误原因：混淆了众数的适用条件。"
+    },
+    {
+      "id": 16,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：均值\n题目：全部观测值乘以 2 后，均值怎样变化？\n我的错误答案：不变\n正确答案：均值也乘以 2\n解析：总和变为原来两倍，项数不变。\n错误原因：混淆了均值的适用条件。"
+    },
+    {
+      "id": 17,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：主谓一致\n题目：Everyone 后用 is 还是 are？\n我的错误答案：are\n正确答案：is\n解析：不定代词 everyone 作单数。\n错误原因：混淆了主谓一致的适用条件。"
+    },
+    {
+      "id": 18,
+      "subject": "英语语法",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：英语语法\n知识点：虚拟语气\n题目：If I were you 中是用 were 还是 was 表达虚拟条件？\n我的错误答案：was\n正确答案：were\n解析：此处使用虚拟语气。\n错误原因：混淆了虚拟语气的适用条件。"
+    },
+    {
+      "id": 19,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：代词\n题目：between you and 后接 I 还是 me？\n我的错误答案：I\n正确答案：me\n解析：介词后用宾格。\n错误原因：混淆了代词的适用条件。"
+    },
+    {
+      "id": 20,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：词义\n题目：rarely 是经常还是很少？\n我的错误答案：经常\n正确答案：很少\n解析：该词表示频率很低。\n错误原因：混淆了词义的适用条件。"
+    },
+    {
+      "id": 21,
+      "subject": "英语语法",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：英语语法\n知识点：比较级\n题目：good 的比较级是什么？\n我的错误答案：gooder\n正确答案：better\n解析：这是不规则变化。\n错误原因：混淆了比较级的适用条件。"
+    },
+    {
+      "id": 22,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：复数\n题目：child 的复数怎么写？\n我的错误答案：childs\n正确答案：children\n解析：使用不规则复数。\n错误原因：混淆了复数的适用条件。"
+    },
+    {
+      "id": 23,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：自动装箱\n题目：对 null 的 Integer 拆箱为 int 会如何？\n我的错误答案：转成 0\n正确答案：抛出 NullPointerException\n解析：拆箱相当于取包装对象的值。\n错误原因：混淆了自动装箱的适用条件。"
+    },
+    {
+      "id": 24,
+      "subject": "Java基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java基础\n知识点：数值运算\n题目：Java 整数 17 除以 5 的结果是多少？\n我的错误答案：3.4\n正确答案：3\n解析：整数除法舍去小数部分。\n错误原因：混淆了数值运算的适用条件。"
+    },
+    {
+      "id": 25,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：集合\n题目：ArrayList 的 get 按下标访问的时间复杂度？\n我的错误答案：线性\n正确答案：O(1)\n解析：通过数组下标直接定位。\n错误原因：混淆了集合的适用条件。"
+    },
+    {
+      "id": 26,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：集合\n题目：在 ArrayList 的开头插入一个元素通常要移动多少个旧元素？\n我的错误答案：一个\n正确答案：全部原有元素\n解析：数组需要整体向后挪一格。\n错误原因：混淆了集合的适用条件。"
+    },
+    {
+      "id": 27,
+      "subject": "Java基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java基础\n知识点：线程\n题目：直接调用 Thread 的 run 方法会新建执行线程吗？\n我的错误答案：会开启新线程\n正确答案：不会创建新线程\n解析：普通方法调用在调用者线程中运行。\n错误原因：混淆了线程的适用条件。"
+    },
+    {
+      "id": 28,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：线程\n题目：同一个 Java Thread 实例可以重复调用 start 吗？\n我的错误答案：可重复启动\n正确答案：不能重复启动\n解析：第二次启动会抛出 IllegalThreadStateException。\n错误原因：混淆了线程的适用条件。"
+    },
+    {
+      "id": 29,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：修饰符\n题目：final 引用可以重新指向另一个对象吗？\n我的错误答案：可以\n正确答案：不能重新赋值\n解析：初始化后不能替换引用。\n错误原因：混淆了修饰符的适用条件。"
+    },
+    {
+      "id": 30,
+      "subject": "Java基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java基础\n知识点：修饰符\n题目：final 修饰的 List 对象一定不能添加元素吗？\n我的错误答案：内容也被冻结\n正确答案：仍可向可变列表添加元素\n解析：final 限制引用赋值，不限制可变对象内部状态。\n错误原因：混淆了修饰符的适用条件。"
+    },
+    {
+      "id": 31,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：泛型\n题目：Java 泛型中的 List<Integer> 是 List<Number> 的子类型吗？\n我的错误答案：是\n正确答案：不是子类型\n解析：泛型参数默认不协变。\n错误原因：混淆了泛型的适用条件。"
+    },
+    {
+      "id": 32,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：泛型\n题目：List<?> 可以安全写入非空字符串吗？\n我的错误答案：可以\n正确答案：不能直接写入非空字符串\n解析：元素具体类型未知。\n错误原因：混淆了泛型的适用条件。"
+    },
+    {
+      "id": 33,
+      "subject": "Java基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java基础\n知识点：字符串\n题目：Java String 的 equals 比较什么？\n我的错误答案：对象地址\n正确答案：字符串内容\n解析：比较字符序列。\n错误原因：混淆了字符串的适用条件。"
+    },
+    {
+      "id": 34,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：字符串\n题目：两个对象引用使用双等号比较什么？\n我的错误答案：内容\n正确答案：是否指向同一对象\n解析：引用相等才返回真。\n错误原因：混淆了字符串的适用条件。"
+    },
+    {
+      "id": 35,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：异常\n题目：捕获父异常与子异常时，哪个 catch 应排在前面？\n我的错误答案：父类\n正确答案：子异常的 catch 在前\n解析：否则子类分支不可达。\n错误原因：混淆了异常的适用条件。"
+    },
+    {
+      "id": 36,
+      "subject": "Java基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java基础\n知识点：异常\n题目：try 资源声明的两个资源 A、B 顺次打开，先关闭谁？\n我的错误答案：A\n正确答案：先关 B\n解析：关闭顺序与声明顺序相反。\n错误原因：混淆了异常的适用条件。"
+    },
+    {
+      "id": 37,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：队列\n题目：ArrayDeque 允许放入 null 元素吗？\n我的错误答案：允许\n正确答案：不允许 null 元素\n解析：空值被用作不存在元素的标志。\n错误原因：混淆了队列的适用条件。"
+    },
+    {
+      "id": 38,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：映射\n题目：ConcurrentHashMap 可以存储 null 值吗？\n我的错误答案：可以\n正确答案：不允许 null 值\n解析：空值会使并发场景的含义不明确。\n错误原因：混淆了映射的适用条件。"
+    },
+    {
+      "id": 39,
+      "subject": "Java基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java基础\n知识点：集合\n题目：TreeSet 按什么顺序遍历元素？\n我的错误答案：插入顺序\n正确答案：按自然顺序或指定的比较器排序\n解析：基于有序结构存储。\n错误原因：混淆了集合的适用条件。"
+    },
+    {
+      "id": 40,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：集合\n题目：LinkedHashSet 默认按什么次序迭代？\n我的错误答案：随机次序\n正确答案：按插入顺序\n解析：链表维护元素的插入次序。\n错误原因：混淆了集合的适用条件。"
+    },
+    {
+      "id": 41,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：浮点数\n题目：Java 中 NaN 和自身用双等号比较结果为真吗？\n我的错误答案：true\n正确答案：false\n解析：NaN 与自身做数值相等比较也不成立。\n错误原因：混淆了浮点数的适用条件。"
+    },
+    {
+      "id": 42,
+      "subject": "Java基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java基础\n知识点：并发\n题目：给计数变量加 volatile 就足以让自增原子化吗？\n我的错误答案：能保证\n正确答案：不能保证自增的原子性\n解析：读、改、写包含多个步骤。\n错误原因：混淆了并发的适用条件。"
+    },
+    {
+      "id": 43,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：继承\n题目：抽象类能不能有构造器？\n我的错误答案：完全不能\n正确答案：抽象类可以有构造器\n解析：子类构造时会调用它。\n错误原因：混淆了继承的适用条件。"
+    },
+    {
+      "id": 44,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：接口\n题目：Java 接口里声明的普通字段默认带哪三个修饰符？\n我的错误答案：仅 public\n正确答案：public、static、final\n解析：接口字段是公开的静态常量。\n错误原因：混淆了接口的适用条件。"
+    },
+    {
+      "id": 45,
+      "subject": "Java基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java基础\n知识点：运行时\n题目：同一线程在同一把 synchronized 锁上可以重入吗？\n我的错误答案：会自锁\n正确答案：允许重入\n解析：可重复获取已经持有的监视器。\n错误原因：混淆了运行时的适用条件。"
+    },
+    {
+      "id": 46,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：集合\n题目：Arrays.asList 返回的列表能否直接使用 add 扩容？\n我的错误答案：支持扩容\n正确答案：不能直接增加元素\n解析：底层是固定大小的列表。\n错误原因：混淆了集合的适用条件。"
+    },
+    {
+      "id": 47,
+      "subject": "Java基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：Java基础\n知识点：字符串\n题目：StringBuilder 的 append 会在原对象上修改吗？\n我的错误答案：每次新建\n正确答案：会修改原对象\n解析：内部缓冲区可变。\n错误原因：混淆了字符串的适用条件。"
+    },
+    {
+      "id": 48,
+      "subject": "Java基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：Java基础\n知识点：异常\n题目：Java checked 异常可以直接忽略不作处理也不声明吗？\n我的错误答案：可以\n正确答案：必须捕获或在方法签名中声明\n解析：编译器检查受检异常。\n错误原因：混淆了异常的适用条件。"
+    },
+    {
+      "id": 49,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：聚合\n题目：三行记录的年龄列是 20、NULL、30，COUNT(年龄) 为多少？\n我的错误答案：3\n正确答案：2\n解析：COUNT 指定列会跳过空值。\n错误原因：混淆了聚合的适用条件。"
+    },
+    {
+      "id": 50,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：聚合\n题目：三行记录有一行的年龄为空，COUNT(*) 为多少？\n我的错误答案：2\n正确答案：3\n解析：星号统计所有行。\n错误原因：混淆了聚合的适用条件。"
+    },
+    {
+      "id": 51,
+      "subject": "数据库",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：数据库\n知识点：聚合\n题目：三行金额为 12、NULL、24，AVG(金额) 为多少？\n我的错误答案：12\n正确答案：18\n解析：平均数只考虑两个非空值。\n错误原因：混淆了聚合的适用条件。"
+    },
+    {
+      "id": 52,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：分组\n题目：按组统计后，要对分组结果过滤用哪个 SQL 子句？\n我的错误答案：WHERE\n正确答案：HAVING\n解析：在聚合之后筛选组。\n错误原因：混淆了分组的适用条件。"
+    },
+    {
+      "id": 53,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：分组\n题目：希望在分组之前过滤原始记录应使用哪个子句？\n我的错误答案：HAVING\n正确答案：WHERE\n解析：该条件先对输入行生效。\n错误原因：混淆了分组的适用条件。"
+    },
+    {
+      "id": 54,
+      "subject": "数据库",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：数据库\n知识点：去重\n题目：SQL UNION 默认会保留重复行吗？\n我的错误答案：保留\n正确答案：默认去重\n解析：合并后相同的结果只保留一行。\n错误原因：混淆了去重的适用条件。"
+    },
+    {
+      "id": 55,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：去重\n题目：UNION ALL 会删除重复记录吗？\n我的错误答案：会\n正确答案：保留重复记录\n解析：合并输入，不执行去重。\n错误原因：混淆了去重的适用条件。"
+    },
+    {
+      "id": 56,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：空值\n题目：SQL 中判断邮箱为空值应该用什么谓词？\n我的错误答案：等于 NULL\n正确答案：IS NULL\n解析：等号比较空值不能得到真。\n错误原因：混淆了空值的适用条件。"
+    },
+    {
+      "id": 57,
+      "subject": "数据库",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：数据库\n知识点：逻辑\n题目：SQL 三值逻辑中 FALSE AND UNKNOWN 的值？\n我的错误答案：UNKNOWN\n正确答案：FALSE\n解析：假与任何逻辑值合取都为假。\n错误原因：混淆了逻辑的适用条件。"
+    },
+    {
+      "id": 58,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：事务\n题目：事务中的所有更新一起成功或一起回滚，体现哪个性质？\n我的错误答案：隔离性\n正确答案：原子性\n解析：事务被视为不可分割的工作单元。\n错误原因：混淆了事务的适用条件。"
+    },
+    {
+      "id": 59,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：事务\n题目：已经提交的事务在故障恢复后仍然保留，体现哪个性质？\n我的错误答案：一致性\n正确答案：持久性\n解析：提交结果能经受故障。\n错误原因：混淆了事务的适用条件。"
+    },
+    {
+      "id": 60,
+      "subject": "数据库",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：数据库\n知识点：范式\n题目：将不可再分的属性值作为基本要求的是第几范式？\n我的错误答案：第二范式\n正确答案：第一范式\n解析：关系的属性取值应是原子的。\n错误原因：混淆了范式的适用条件。"
+    },
+    {
+      "id": 61,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：范式\n题目：在第一范式基础上消除非主属性对候选键的部分依赖，到达哪一范式？\n我的错误答案：第三范式\n正确答案：第二范式\n解析：所有非主属性完全依赖候选键。\n错误原因：混淆了范式的适用条件。"
+    },
+    {
+      "id": 62,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：索引\n题目：MySQL 联合 B 树索引 (a,b,c) 中，固定 a 和 b 并范围查 c，按最左前缀能用几列定位？\n我的错误答案：两列\n正确答案：三列\n解析：相等条件之后可以用 c 确定范围。\n错误原因：混淆了索引的适用条件。"
+    },
+    {
+      "id": 63,
+      "subject": "数据库",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：数据库\n知识点：约束\n题目：关系表的主键列可以为 NULL 吗？\n我的错误答案：允许\n正确答案：主键列不能为 NULL\n解析：主键需要唯一标识记录。\n错误原因：混淆了约束的适用条件。"
+    },
+    {
+      "id": 64,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：关系运算\n题目：甲表 4 行，乙表 6 行，笛卡尔积有多少行？\n我的错误答案：10\n正确答案：24\n解析：两个集合的大小相乘。\n错误原因：混淆了关系运算的适用条件。"
+    },
+    {
+      "id": 65,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：排序\n题目：使用 ORDER BY 未指定方向时默认是升序还是降序？\n我的错误答案：降序\n正确答案：升序\n解析：默认方向是 ASC。\n错误原因：混淆了排序的适用条件。"
+    },
+    {
+      "id": 66,
+      "subject": "数据库",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：数据库\n知识点：聚合\n题目：空结果集执行 COUNT(*) 会返回 NULL 吗？\n我的错误答案：会\n正确答案：返回 0\n解析：没有输入行，计数为零。\n错误原因：混淆了聚合的适用条件。"
+    },
+    {
+      "id": 67,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：聚合\n题目：空结果集对某列使用 SUM 的值是 0 吗？\n我的错误答案：是 0\n正确答案：返回 NULL\n解析：没有可供求和的非空值。\n错误原因：混淆了聚合的适用条件。"
+    },
+    {
+      "id": 68,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：并发\n题目：读取了其他事务未提交且后来回滚的修改，称为什么现象？\n我的错误答案：幻读\n正确答案：脏读\n解析：读到了尚未提交的数据。\n错误原因：混淆了并发的适用条件。"
+    },
+    {
+      "id": 69,
+      "subject": "数据库",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：数据库\n知识点：并发\n题目：同一事务两次读取同一行，因其他事务更新并提交而值不同，属于什么？\n我的错误答案：脏读\n正确答案：不可重复读\n解析：读的是已经提交的两个不同版本。\n错误原因：混淆了并发的适用条件。"
+    },
+    {
+      "id": 70,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：约束\n题目：一张关系表可以有多个候选键吗？\n我的错误答案：只有一个\n正确答案：可以有多个候选键\n解析：每个都是最小的唯一标识属性集。\n错误原因：混淆了约束的适用条件。"
+    },
+    {
+      "id": 71,
+      "subject": "数据库",
+      "reviewStatus": "MASTERED",
+      "text": "科目：数据库\n知识点：事务\n题目：SQL 中手动撤销尚未提交的事务用哪个命令？\n我的错误答案：COMMIT\n正确答案：ROLLBACK\n解析：回滚撤销未提交的操作。\n错误原因：混淆了事务的适用条件。"
+    },
+    {
+      "id": 72,
+      "subject": "统计基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：统计基础\n知识点：方差\n题目：所有观测值都相同时，方差是多少？\n我的错误答案：1\n正确答案：0\n解析：每个观测值与均值之差为零。\n错误原因：混淆了方差的适用条件。"
+    },
+    {
+      "id": 73,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：方差\n题目：将一组数据中的每一项乘以 3，方差变为原来的多少倍？\n我的错误答案：3 倍\n正确答案：9 倍\n解析：平方离差会变为原来的九倍。\n错误原因：混淆了方差的适用条件。"
+    },
+    {
+      "id": 74,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：标准差\n题目：把全部观测值乘以负 3，标准差的倍数是多少？\n我的错误答案：负三倍\n正确答案：3 倍\n解析：按比例系数的绝对值缩放。\n错误原因：混淆了标准差的适用条件。"
+    },
+    {
+      "id": 75,
+      "subject": "统计基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：统计基础\n知识点：中位数\n题目：将所有样本值加 6，中位数发生什么变化？\n我的错误答案：不变\n正确答案：中位数也加 6\n解析：排序关系不变，中间位置的数整体平移。\n错误原因：混淆了中位数的适用条件。"
+    },
+    {
+      "id": 76,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：独立事件\n题目：两个独立事件概率分别为 0.4 与 0.5，同时发生概率多少？\n我的错误答案：0.9\n正确答案：0.2\n解析：独立事件的交集概率等于概率之积。\n错误原因：混淆了独立事件的适用条件。"
+    },
+    {
+      "id": 77,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：互斥事件\n题目：两个互斥事件的概率为 0.4 和 0.5，至少一个发生的概率是多少？\n我的错误答案：0.2\n正确答案：0.9\n解析：互不相交，可直接相加。\n错误原因：混淆了互斥事件的适用条件。"
+    },
+    {
+      "id": 78,
+      "subject": "统计基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：统计基础\n知识点：补事件\n题目：某产品合格率 92%，随机抽取一个不合格的概率是多少？\n我的错误答案：92%\n正确答案：8%\n解析：总概率减去合格概率。\n错误原因：混淆了补事件的适用条件。"
+    },
+    {
+      "id": 79,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：概率\n题目：概率为零的事件一定是空集吗？\n我的错误答案：一定是空集\n正确答案：不一定是空集\n解析：连续型分布取特定一点的概率也可为零。\n错误原因：混淆了概率的适用条件。"
+    },
+    {
+      "id": 80,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：正态分布\n题目：标准正态分布的均值是多少？\n我的错误答案：1\n正确答案：0\n解析：标准化后中心位置为零。\n错误原因：混淆了正态分布的适用条件。"
+    },
+    {
+      "id": 81,
+      "subject": "统计基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：统计基础\n知识点：正态分布\n题目：标准正态分布的方差是多少？\n我的错误答案：0\n正确答案：1\n解析：标准差为一，因此方差也为一。\n错误原因：混淆了正态分布的适用条件。"
+    },
+    {
+      "id": 82,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：样本统计量\n题目：样本量为 9，计算样本均值时分母是多少？\n我的错误答案：8\n正确答案：9\n解析：求和再除以样本个数。\n错误原因：混淆了样本统计量的适用条件。"
+    },
+    {
+      "id": 83,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：概率\n题目：概率空间中的必然事件概率是多少？\n我的错误答案：0\n正确答案：1\n解析：所有样本点构成全集。\n错误原因：混淆了概率的适用条件。"
+    },
+    {
+      "id": 84,
+      "subject": "统计基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：统计基础\n知识点：概率\n题目：两个概率都大于零的互斥事件还能独立吗？\n我的错误答案：可以\n正确答案：不能独立\n解析：交集概率为零，而两个概率的乘积大于零。\n错误原因：混淆了概率的适用条件。"
+    },
+    {
+      "id": 85,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：协方差\n题目：一个变量是常数时，它与另一有限方差随机变量的协方差是多少？\n我的错误答案：由常数决定\n正确答案：0\n解析：常数与自身均值之差为零。\n错误原因：混淆了协方差的适用条件。"
+    },
+    {
+      "id": 86,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：相关\n题目：两个有限二阶矩的变量相关系数为零就一定独立吗？\n我的错误答案：一定\n正确答案：不一定独立\n解析：线性不相关不能排除非线性依赖。\n错误原因：混淆了相关的适用条件。"
+    },
+    {
+      "id": 87,
+      "subject": "统计基础",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：统计基础\n知识点：参数估计\n题目：无偏估计要求估计量的期望等于什么？\n我的错误答案：样本量\n正确答案：被估计的参数\n解析：反复抽样时平均估计值等于目标。\n错误原因：混淆了参数估计的适用条件。"
+    },
+    {
+      "id": 88,
+      "subject": "统计基础",
+      "reviewStatus": "MASTERED",
+      "text": "科目：统计基础\n知识点：均值\n题目：三个数 4、8、12 的算术平均数是多少？\n我的错误答案：6\n正确答案：8\n解析：和为 24，除以 3。\n错误原因：混淆了均值的适用条件。"
+    },
+    {
+      "id": 89,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：过去式\n题目：teach 的一般过去式是什么？\n我的错误答案：teached\n正确答案：taught\n解析：不规则过去式。\n错误原因：混淆了过去式的适用条件。"
+    },
+    {
+      "id": 90,
+      "subject": "英语语法",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：英语语法\n知识点：过去分词\n题目：write 的过去分词怎么拼？\n我的错误答案：wrote\n正确答案：written\n解析：过去式与过去分词不同。\n错误原因：混淆了过去分词的适用条件。"
+    },
+    {
+      "id": 91,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：动词形式\n题目：She enjoys 后面接 read 应改为什么形式？\n我的错误答案：to read\n正确答案：reading\n解析：enjoy 后接动名词。\n错误原因：混淆了动词形式的适用条件。"
+    },
+    {
+      "id": 92,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：动词形式\n题目：They decided 后面接 leave 应改为什么形式？\n我的错误答案：leaving\n正确答案：to leave\n解析：decide 后面接不定式。\n错误原因：混淆了动词形式的适用条件。"
+    },
+    {
+      "id": 93,
+      "subject": "英语语法",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：英语语法\n知识点：量词\n题目：表示几乎没有水应使用 few 还是 little？\n我的错误答案：few\n正确答案：little\n解析：water 是不可数名词。\n错误原因：混淆了量词的适用条件。"
+    },
+    {
+      "id": 94,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：量词\n题目：表示几乎没有朋友，few 和 a few 选哪个？\n我的错误答案：a few\n正确答案：few\n解析：强调少且接近没有。\n错误原因：混淆了量词的适用条件。"
+    },
+    {
+      "id": 95,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：冠词\n题目：hour 前面用 a 还是 an 表示一小时？\n我的错误答案：a\n正确答案：an\n解析：开头的 h 不发音。\n错误原因：混淆了冠词的适用条件。"
+    },
+    {
+      "id": 96,
+      "subject": "英语语法",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：英语语法\n知识点：冠词\n题目：university 前面用 a 还是 an？\n我的错误答案：an\n正确答案：a\n解析：开头的读音是辅音。\n错误原因：混淆了冠词的适用条件。"
+    },
+    {
+      "id": 97,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：复数\n题目：mouse 表示老鼠时，复数形式是什么？\n我的错误答案：mouses\n正确答案：mice\n解析：不规则复数。\n错误原因：混淆了复数的适用条件。"
+    },
+    {
+      "id": 98,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：复数\n题目：analysis 的复数怎么写？\n我的错误答案：analysises\n正确答案：analyses\n解析：结尾 is 变成 es。\n错误原因：混淆了复数的适用条件。"
+    },
+    {
+      "id": 99,
+      "subject": "英语语法",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：英语语法\n知识点：介词\n题目：be interested 后接对象通常用哪个介词？\n我的错误答案：at\n正确答案：in\n解析：固定搭配 interested in。\n错误原因：混淆了介词的适用条件。"
+    },
+    {
+      "id": 100,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：介词\n题目：be good 后表示擅长某活动用哪个介词？\n我的错误答案：in\n正确答案：at\n解析：固定搭配 good at。\n错误原因：混淆了介词的适用条件。"
+    },
+    {
+      "id": 101,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：词义\n题目：hardly 能译为努力地吗？\n我的错误答案：努力地\n正确答案：几乎不\n解析：它表示接近否定的含义。\n错误原因：混淆了词义的适用条件。"
+    },
+    {
+      "id": 102,
+      "subject": "英语语法",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：英语语法\n知识点：时态\n题目：since 2020 表示起点还是一段时长？\n我的错误答案：时长\n正确答案：时间起点\n解析：since 引出起点。\n错误原因：混淆了时态的适用条件。"
+    },
+    {
+      "id": 103,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：时态\n题目：for three weeks 中 for 后表示时间点吗？\n我的错误答案：时间点\n正确答案：一段时长\n解析：three weeks 是持续的时间。\n错误原因：混淆了时态的适用条件。"
+    },
+    {
+      "id": 104,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：词义\n题目：eventually 是偶尔还是最终？\n我的错误答案：偶尔\n正确答案：最终\n解析：表示结果。\n错误原因：混淆了词义的适用条件。"
+    },
+    {
+      "id": 105,
+      "subject": "英语语法",
+      "reviewStatus": "ACTIVE",
+      "text": "科目：英语语法\n知识点：比较级\n题目：bad 的比较级是什么？\n我的错误答案：badder\n正确答案：worse\n解析：不规则比较级。\n错误原因：混淆了比较级的适用条件。"
+    },
+    {
+      "id": 106,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：比较级\n题目：far 表示距离时比较级能用 farther 吗？\n我的错误答案：不能\n正确答案：可以用 farther\n解析：farther 可以表示距离更远。\n错误原因：混淆了比较级的适用条件。"
+    },
+    {
+      "id": 107,
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "text": "科目：英语语法\n知识点：否定\n题目：Neither of the two plans worked 表明有一个方案成功吗？\n我的错误答案：成功一个\n正确答案：两个方案都没成功\n解析：neither 否定两者。\n错误原因：混淆了否定的适用条件。"
+    }
+  ],
+  "queries": [
+    {
+      "id": "D001",
+      "split": "development",
+      "category": "双问",
+      "question": "Java String 能在原处改内容吗？HashSet 遍历时一定按写入次序吗？",
+      "subject": "Java基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "D002",
+      "split": "development",
+      "category": "双问",
+      "question": "HashMap 允许的空键数量是多少；char 的宽度是多少位？",
+      "subject": "Java基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "D003",
+      "split": "development",
+      "category": "双问",
+      "question": "1、3、8、12 这组数的中位数是多少？2、6、11 这组的极差是多少？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "D004",
+      "split": "development",
+      "category": "双问",
+      "question": "相关系数能高于 1 吗？所有数据同时加五会影响标准差吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        11,
+        14
+      ]
+    },
+    {
+      "id": "D005",
+      "split": "development",
+      "category": "双问",
+      "question": "Everyone 应当搭配 is 还是 are？between you and 后面选哪个人称代词？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        17,
+        19
+      ]
+    },
+    {
+      "id": "D006",
+      "split": "development",
+      "category": "双问",
+      "question": "good 的比较级怎么拼，child 的复数又怎么写？",
+      "subject": "英语语法",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        21,
+        22
+      ]
+    },
+    {
+      "id": "D007",
+      "split": "development",
+      "category": "单问",
+      "question": "进入 sleep 后，线程一定会把之前获得的监视器让出去吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        6
+      ]
+    },
+    {
+      "id": "D008",
+      "split": "development",
+      "category": "单问",
+      "question": "已分配的 Java 数组长度能直接修改吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        8
+      ]
+    },
+    {
+      "id": "D009",
+      "split": "development",
+      "category": "单问",
+      "question": "1、7 和 100 的中位数是几？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        12
+      ]
+    },
+    {
+      "id": "D010",
+      "split": "development",
+      "category": "单问",
+      "question": "3、3、4、5 里哪个数是众数？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        15
+      ]
+    },
+    {
+      "id": "D011",
+      "split": "development",
+      "category": "单问",
+      "question": "If I 后填什么才能表达“假如我是你”？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        18
+      ]
+    },
+    {
+      "id": "D012",
+      "split": "development",
+      "category": "单问",
+      "question": "rarely 可以理解成“经常”吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        20
+      ]
+    },
+    {
+      "id": "D013",
+      "split": "development",
+      "category": "部分缺证",
+      "question": "正常 return 前会运行 finally 吗？关闭虚拟机时如何强制执行 finally？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "D014",
+      "split": "development",
+      "category": "部分缺证",
+      "question": "所有数乘二后均值怎么变？截尾均值的置信区间怎么求？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "D015",
+      "split": "development",
+      "category": "部分缺证",
+      "question": "Java 类能实现多个接口吗？类加载器如何解析接口冲突？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "D016",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "HashSet 扩容时树化和反树化阈值各是多少？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "D017",
+      "split": "development",
+      "category": "范围缺证",
+      "question": "每个个体简单随机抽样时被选中的概率一样吗？",
+      "subject": "英语语法",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "D018",
+      "split": "development",
+      "category": "无关",
+      "question": "滑雪双板转弯的重心如何调整？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H001",
+      "split": "holdout",
+      "category": "双问",
+      "question": "Java 的 Integer 空值拆箱会变成零吗？整数 17 除以 5 得多少？",
+      "subject": "Java基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        23,
+        24
+      ]
+    },
+    {
+      "id": "H002",
+      "split": "holdout",
+      "category": "双问",
+      "question": "ArrayList 按下标 get 是什么时间复杂度？在 ArrayList 最前面插入一个值通常要挪动几个旧元素？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "H003",
+      "split": "holdout",
+      "category": "双问",
+      "question": "调用 Thread.run 会启动新线程吗；同一个线程实例可以 start 两遍吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        27,
+        28
+      ]
+    },
+    {
+      "id": "H004",
+      "split": "holdout",
+      "category": "双问",
+      "question": "final 引用还能换成别的对象吗？用 final 声明的可变 List 一定不能添加元素吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        29,
+        30
+      ]
+    },
+    {
+      "id": "H005",
+      "split": "holdout",
+      "category": "双问",
+      "question": "Java 的 List<Integer> 算 List<Number> 的子类型吗？List<?> 可以直接写入非空字符串吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        31,
+        32
+      ]
+    },
+    {
+      "id": "H006",
+      "split": "holdout",
+      "category": "双问",
+      "question": "String 的 equals 看什么，两个对象引用用 == 又比较什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        33,
+        34
+      ]
+    },
+    {
+      "id": "H007",
+      "split": "holdout",
+      "category": "双问",
+      "question": "父异常和子异常都有 catch 时哪个放前面？依次打开 A 和 B 两个 try 资源后要先关闭谁？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        35,
+        36
+      ]
+    },
+    {
+      "id": "H008",
+      "split": "holdout",
+      "category": "双问",
+      "question": "TreeSet 的迭代次序由什么决定？LinkedHashSet 默认以什么顺序遍历？",
+      "subject": "Java基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        39,
+        40
+      ]
+    },
+    {
+      "id": "H009",
+      "split": "holdout",
+      "category": "三问",
+      "question": "三条年龄记录为 20、NULL、30 时 COUNT(年龄) 是几？三行里一行年龄为空时 COUNT(*) 是几？金额为 12、NULL、24 时 AVG(金额) 是几？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "id": "H010",
+      "split": "holdout",
+      "category": "双问",
+      "question": "要过滤分组聚合的结果用哪个 SQL 子句；在分组之前筛掉原始行又用什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        52,
+        53
+      ]
+    },
+    {
+      "id": "H011",
+      "split": "holdout",
+      "category": "双问",
+      "question": "UNION 默认留下重复行吗？UNION ALL 也会去重吗？",
+      "subject": "数据库",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        54,
+        55
+      ]
+    },
+    {
+      "id": "H012",
+      "split": "holdout",
+      "category": "双问",
+      "question": "查邮箱为空应当用哪个 SQL 谓词？SQL 里 FALSE AND UNKNOWN 的结果是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        56,
+        57
+      ]
+    },
+    {
+      "id": "H013",
+      "split": "holdout",
+      "category": "双问",
+      "question": "事务要么全成功要么全撤销是哪个性质？提交后即使故障也能恢复属于哪个性质？",
+      "subject": "数据库",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        58,
+        59
+      ]
+    },
+    {
+      "id": "H014",
+      "split": "holdout",
+      "category": "双问",
+      "question": "要求属性原子化对应第几范式？再消除非主属性对候选键的部分依赖达到第几范式？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        60,
+        61
+      ]
+    },
+    {
+      "id": "H015",
+      "split": "holdout",
+      "category": "双问",
+      "question": "空结果集上的 COUNT(*) 和 SUM(金额) 分别返回什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        66,
+        67
+      ]
+    },
+    {
+      "id": "H016",
+      "split": "holdout",
+      "category": "双问",
+      "question": "读到别的事务回滚前的未提交修改叫什么？同一事务两次读同一行却因别的事务提交更新而不同又叫什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        68,
+        69
+      ]
+    },
+    {
+      "id": "H017",
+      "split": "holdout",
+      "category": "三问",
+      "question": "所有观测值相同，方差是多少？数据全部乘 3 后方差变成多少倍？所有数据乘以负三时标准差变成多少倍？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        72,
+        73,
+        74
+      ]
+    },
+    {
+      "id": "H018",
+      "split": "holdout",
+      "category": "双问",
+      "question": "独立事件概率 0.4、0.5 时同时发生概率是多少？互斥事件概率 0.4、0.5 时至少发生一个的概率呢？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        76,
+        77
+      ]
+    },
+    {
+      "id": "H019",
+      "split": "holdout",
+      "category": "双问",
+      "question": "标准正态分布的均值是多少？标准正态分布的方差是多少？",
+      "subject": "统计基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        80,
+        81
+      ]
+    },
+    {
+      "id": "H020",
+      "split": "holdout",
+      "category": "双问",
+      "question": "两个正概率互斥事件能独立吗？相关系数为零就能保证独立吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        84,
+        86
+      ]
+    },
+    {
+      "id": "H021",
+      "split": "holdout",
+      "category": "三问",
+      "question": "teach 的过去式是什么？write 的过去分词是什么？老鼠 mouse 的复数是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        89,
+        90,
+        97
+      ]
+    },
+    {
+      "id": "H022",
+      "split": "holdout",
+      "category": "双问",
+      "question": "She enjoys 后面的 read 要变成什么形式；They decided 后面的 leave 该怎么填？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        91,
+        92
+      ]
+    },
+    {
+      "id": "H023",
+      "split": "holdout",
+      "category": "双问",
+      "question": "几乎没有水要用 few 还是 little？几乎没有朋友用 few 还是 a few？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        93,
+        94
+      ]
+    },
+    {
+      "id": "H024",
+      "split": "holdout",
+      "category": "三问",
+      "question": "hour 前用哪个不定冠词？university 前面用哪个不定冠词？analysis 的复数怎么写？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        95,
+        96,
+        98
+      ]
+    },
+    {
+      "id": "H025",
+      "split": "holdout",
+      "category": "单问",
+      "question": "ArrayDeque 里可以直接放 null 吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        37
+      ]
+    },
+    {
+      "id": "H026",
+      "split": "holdout",
+      "category": "单问",
+      "question": "ConcurrentHashMap 的值能否为 null？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        38
+      ]
+    },
+    {
+      "id": "H027",
+      "split": "holdout",
+      "category": "单问",
+      "question": "在 Java 里，NaN == NaN 会得到 true 吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        41
+      ]
+    },
+    {
+      "id": "H028",
+      "split": "holdout",
+      "category": "单问",
+      "question": "给计数器加 volatile 修饰就能保证自增是原子操作吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        42
+      ]
+    },
+    {
+      "id": "H029",
+      "split": "holdout",
+      "category": "单问",
+      "question": "Java 抽象类一定不能定义构造器吗？",
+      "subject": "Java基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        43
+      ]
+    },
+    {
+      "id": "H030",
+      "split": "holdout",
+      "category": "单问",
+      "question": "接口中的普通字段隐含了哪三个 Java 修饰符？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        44
+      ]
+    },
+    {
+      "id": "H031",
+      "split": "holdout",
+      "category": "单问",
+      "question": "同一个线程再次进入自己持有的 synchronized 监视器会把自己锁死吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        45
+      ]
+    },
+    {
+      "id": "H032",
+      "split": "holdout",
+      "category": "单问",
+      "question": "Arrays.asList 得到的列表支持 add 增长长度吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        46
+      ]
+    },
+    {
+      "id": "H033",
+      "split": "holdout",
+      "category": "单问",
+      "question": "关系表允许把主键列设成 NULL 吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        63
+      ]
+    },
+    {
+      "id": "H034",
+      "split": "holdout",
+      "category": "单问",
+      "question": "4 行和 6 行的两张表做笛卡尔积，得到几行？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        64
+      ]
+    },
+    {
+      "id": "H035",
+      "split": "holdout",
+      "category": "单问",
+      "question": "ORDER BY 没写 ASC 或 DESC 时是降序吗？",
+      "subject": "数据库",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        65
+      ]
+    },
+    {
+      "id": "H036",
+      "split": "holdout",
+      "category": "单问",
+      "question": "关系表是不是最多只能有一个候选键？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        70
+      ]
+    },
+    {
+      "id": "H037",
+      "split": "holdout",
+      "category": "单问",
+      "question": "合格率已经是 92%，那么不合格的概率等于多少？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        78
+      ]
+    },
+    {
+      "id": "H038",
+      "split": "holdout",
+      "category": "单问",
+      "question": "一个事件的概率等于零，就说明它肯定是空集吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        79
+      ]
+    },
+    {
+      "id": "H039",
+      "split": "holdout",
+      "category": "单问",
+      "question": "常数与另一有限方差随机变量的协方差等于几？",
+      "subject": "统计基础",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        85
+      ]
+    },
+    {
+      "id": "H040",
+      "split": "holdout",
+      "category": "单问",
+      "question": "hardly 就是努力地的意思吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        101
+      ]
+    },
+    {
+      "id": "H041",
+      "split": "holdout",
+      "category": "单问",
+      "question": "eventually 是表示偶尔吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        104
+      ]
+    },
+    {
+      "id": "H042",
+      "split": "holdout",
+      "category": "单问",
+      "question": "Neither of the two plans worked 是否表示至少有一个成功了？",
+      "subject": "英语语法",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": [
+        107
+      ]
+    },
+    {
+      "id": "H043",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "StringBuilder 做 append 时原对象会变化吗？StringBuilder 扩容时采用什么公式？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H044",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "Java 受检异常要捕获或声明吗？有哪些受检异常是文件系统特有的？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H045",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "索引 (a,b,c) 固定前两列对第三列做范围查询，能用几列定位？MySQL 选索引的成本模型公式是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H046",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "未提交事务的回滚命令是什么？事务日志检查点如何决定回滚边界？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H047",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "9 个样本求均值分母是多少？这组样本均值的双侧置信区间怎么求？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H048",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "无偏估计量的期望应等于什么？最小方差无偏估计怎么用充分统计量构造？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H049",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "be interested 后接什么介词？这个短语起源于哪个世纪？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H050",
+      "split": "holdout",
+      "category": "部分缺证",
+      "question": "since 2020 表示时间起点吗？since 引导原因状语从句时与 because 语气有何区别？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H051",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "HashMap 的红黑树退化成链表的条件是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H052",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "ConcurrentHashMap 如何实现无锁读取，请给出源码步骤。",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H053",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "ArrayDeque 扩容时的数组拷贝顺序是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H054",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "SQL 中 COUNT(DISTINCT a,b) 在不同数据库里是否都支持？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H055",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "SQL 的可重复读隔离级别如何处理幻读？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H056",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "第二范式如何继续分解成 BCNF，给出判定流程。",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H057",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "如何用最大似然法估计正态总体的方差？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H058",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "协方差矩阵奇异时如何计算马氏距离？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H059",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "英语里 neither 引起的倒装句的助动词是哪一个？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H060",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "比较级在古英语和中古英语里有什么音变规律？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H061",
+      "split": "holdout",
+      "category": "范围缺证",
+      "question": "算术平均数题里 4、8、12 三个数的均值是多少？",
+      "subject": "数据库",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H062",
+      "split": "holdout",
+      "category": "范围缺证",
+      "question": "SQL 默认的排序方向是什么？",
+      "subject": "英语语法",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H063",
+      "split": "holdout",
+      "category": "范围缺证",
+      "question": "bad 一词的比较级怎么写？",
+      "subject": "英语语法",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H064",
+      "split": "holdout",
+      "category": "范围缺证",
+      "question": "be good 表示擅长时后面加哪个介词？",
+      "subject": "英语语法",
+      "reviewStatus": "ACTIVE",
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H065",
+      "split": "holdout",
+      "category": "无关",
+      "question": "北半球冬至日正午影长如何计算？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    },
+    {
+      "id": "H066",
+      "split": "holdout",
+      "category": "无关",
+      "question": "羽毛球比赛决胜局何时交换场地？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "relevantQuestionIds": []
+    }
+  ]
+}

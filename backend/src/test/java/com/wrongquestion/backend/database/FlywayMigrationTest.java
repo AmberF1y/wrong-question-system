@@ -30,10 +30,10 @@ class FlywayMigrationTest {
     }
 
     @Test
-    void shouldApplyMigrationsThroughVersionSix() {
+    void shouldApplyMigrationsThroughVersionSeven() {
         assertNotNull(flyway.info().current());
         assertEquals(
-                "6",
+                "7",
                 flyway.info().current().getVersion().toString()
         );
 
@@ -48,7 +48,7 @@ class FlywayMigrationTest {
                 String.class
         );
 
-        assertEquals(List.of("1", "2", "3", "4", "5", "6"), successfulVersions);
+        assertEquals(List.of("1", "2", "3", "4", "5", "6", "7"), successfulVersions);
     }
 
     @Test

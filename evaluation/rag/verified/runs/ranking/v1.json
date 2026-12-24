@@ -1,0 +1,1261 @@
+{
+  "suite" : "v1",
+  "corpus" : "6eeeec18719eabaafdc5a3de7134bfca404dc67b4c57f747d210740eb74dc552",
+  "labels" : "368fb8dcca5f1d2d64f8905890b6cf413e47a1ec5586bf1f7b78376cfaca5e57",
+  "cache" : "616086967d2f6bd5a8832225f11319117c2eff5b1608ca992394384923065c24",
+  "embedding" : "sha256:06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+  "ranker" : "sha256:a43c7c9b11a4c1517e5bf95151960e1621d1b72f7a493364b01e386cf1aaa1d3",
+  "topK" : 6,
+  "threshold" : -1.0,
+  "rows" : [ {
+    "id" : "H01",
+    "before" : {
+      "parts" : [ {
+        "question" : "两个指针在有序数组上逐步逼近，循环结束时怎样检查下标才不会把不存在的值也当成找到了？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1347660393341123,
+          "cosineSimilarity" : 0.679636071405394,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ -1.4250152111053467 ],
+        "kept" : [ ],
+        "tokens" : 167,
+        "millis" : 82
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H02",
+    "before" : {
+      "parts" : [ {
+        "question" : "不给链表额外开一份数组，逐个把边调转需要多少额外空间？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.11608675154810251,
+          "cosineSimilarity" : 0.5824011854102269,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ -2.572514533996582 ],
+        "kept" : [ ],
+        "tokens" : 153,
+        "millis" : 52
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H03",
+    "before" : {
+      "parts" : [ {
+        "question" : "如果图中有条代价小于零的边，却没有能无限降低代价的环，Dijkstra 的前提满足吗？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 6,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1345591760205559,
+          "cosineSimilarity" : 0.8278429771050737,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 2.6710879802703857 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 6,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1345591760205559,
+          "cosineSimilarity" : 0.8278429771050737,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 135,
+        "millis" : 51
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 6,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1345591760205559,
+          "cosineSimilarity" : 0.8278429771050737,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H04",
+    "before" : {
+      "parts" : [ {
+        "question" : "无权图最短路时，是把点放进队列时标记，还是等取出来时再标记？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 5,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.23098448911411487,
+          "cosineSimilarity" : 0.7560065363908692,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 2.793581962585449 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 5,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.23098448911411487,
+          "cosineSimilarity" : 0.7560065363908692,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 142,
+        "millis" : 75
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 5,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.23098448911411487,
+          "cosineSimilarity" : 0.7560065363908692,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H05",
+    "before" : {
+      "parts" : [ {
+        "question" : "把容量状态改成一维后，为了每样东西只拿一次，遍历要从哪个方向开始？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.12304498733729183,
+          "cosineSimilarity" : 0.7368453204320518,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 3.8207955360412598 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.12304498733729183,
+          "cosineSimilarity" : 0.7368453204320518,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 124,
+        "millis" : 61
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.12304498733729183,
+          "cosineSimilarity" : 0.7368453204320518,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H06",
+    "before" : {
+      "parts" : [ {
+        "question" : "生产者应该先等空位还是先拿互斥量？等待次序写反会堵住谁？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 13,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.14633645061784234,
+          "cosineSimilarity" : 0.722701638291651,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 5.061314105987549 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 13,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.14633645061784234,
+          "cosineSimilarity" : 0.722701638291651,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 151,
+        "millis" : 66
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 13,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.14633645061784234,
+          "cosineSimilarity" : 0.722701638291651,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "生产者应该先等空位还是先拿互斥量？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 13,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1963535761340237,
+          "cosineSimilarity" : 0.7342694818951023,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 5.3666815757751465 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 13,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1963535761340237,
+          "cosineSimilarity" : 0.7342694818951023,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 141,
+        "millis" : 25
+      }, {
+        "question" : "等待次序写反会堵住谁？",
+        "pool" : [ ],
+        "scores" : [ ],
+        "kept" : [ ],
+        "tokens" : 0,
+        "millis" : 0
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 13,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1963535761340237,
+          "cosineSimilarity" : 0.7342694818951023,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0 ], [ ] ]
+    }
+  }, {
+    "id" : "H07",
+    "before" : {
+      "parts" : [ {
+        "question" : "所有线程统一按同一个次序拿锁，直接排除了形成僵局的哪一个必要条件？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.138288449058447,
+          "cosineSimilarity" : 0.6680521715344647,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 0.24190783500671387 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.138288449058447,
+          "cosineSimilarity" : 0.6680521715344647,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 118,
+        "millis" : 20
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.138288449058447,
+          "cosineSimilarity" : 0.6680521715344647,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H08",
+    "before" : {
+      "parts" : [ {
+        "question" : "TCP 建连用哪三个报文，同一协议的发送侧窗口又同时受哪两个量约束？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.15827785829839053,
+          "cosineSimilarity" : 0.635232721004193,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.06965442573045232,
+          "cosineSimilarity" : 0.6571104168536647,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "scores" : [ 1.0938119888305664, -1.4624741077423096 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.15827785829839053,
+          "cosineSimilarity" : 0.635232721004193,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "tokens" : 280,
+        "millis" : 38
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.15827785829839053,
+          "cosineSimilarity" : 0.635232721004193,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "TCP 建连用哪三个报文",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.06671521428402412,
+          "cosineSimilarity" : 0.6821143449603774,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 1.2474768161773682 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.06671521428402412,
+          "cosineSimilarity" : 0.6821143449603774,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 120,
+        "millis" : 17
+      }, {
+        "question" : "同一协议的发送侧窗口又同时受哪两个量约束？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.19763694968746096,
+          "cosineSimilarity" : 0.6584928435852273,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 2.3341057300567627 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.19763694968746096,
+          "cosineSimilarity" : 0.6584928435852273,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 135,
+        "millis" : 20
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.06671521428402412,
+          "cosineSimilarity" : 0.6821143449603774,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.19763694968746096,
+          "cosineSimilarity" : 0.6584928435852273,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0 ], [ 1 ] ]
+    }
+  }, {
+    "id" : "H09",
+    "before" : {
+      "parts" : [ {
+        "question" : "时间片特别大会趋近哪类调度？如果我担心死锁，光换调度算法是否替代破坏四个必要条件之一？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.098641707122189,
+          "cosineSimilarity" : 0.6639698152054203,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.15053597261613674,
+          "cosineSimilarity" : 0.5510846942337847,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "scores" : [ 1.82517671585083, 2.951047420501709 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.15053597261613674,
+          "cosineSimilarity" : 0.5510846942337847,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.098641707122189,
+          "cosineSimilarity" : 0.6639698152054203,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "tokens" : 257,
+        "millis" : 34
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.15053597261613674,
+          "cosineSimilarity" : 0.5510846942337847,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.098641707122189,
+          "cosineSimilarity" : 0.6639698152054203,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0, 1 ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "时间片特别大会趋近哪类调度？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.3032096423833126,
+          "cosineSimilarity" : 0.656986022522965,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 2.8478033542633057 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.3032096423833126,
+          "cosineSimilarity" : 0.656986022522965,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 114,
+        "millis" : 18
+      }, {
+        "question" : "如果我担心死锁，光换调度算法是否替代破坏四个必要条件之一？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.21718789848339987,
+          "cosineSimilarity" : 0.7157174324868378,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 1.954003095626831 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.21718789848339987,
+          "cosineSimilarity" : 0.7157174324868378,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 112,
+        "millis" : 18
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.3032096423833126,
+          "cosineSimilarity" : 0.656986022522965,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.21718789848339987,
+          "cosineSimilarity" : 0.7157174324868378,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0 ], [ 1 ] ]
+    }
+  }, {
+    "id" : "H10",
+    "before" : {
+      "parts" : [ {
+        "question" : "DNS 本地缓存靠什么决定期限，HTTP 强缓存又通常依据哪个头？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.13662528203023408,
+          "cosineSimilarity" : 0.6401197821578269,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.17812986611342116,
+          "cosineSimilarity" : 0.5792627251041125,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "scores" : [ 0.9101482629776001, -0.9962990283966064 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.13662528203023408,
+          "cosineSimilarity" : 0.6401197821578269,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.17812986611342116,
+          "cosineSimilarity" : 0.5792627251041125,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "tokens" : 283,
+        "millis" : 49
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.13662528203023408,
+          "cosineSimilarity" : 0.6401197821578269,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.17812986611342116,
+          "cosineSimilarity" : 0.5792627251041125,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0, 1 ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "DNS 本地缓存靠什么决定期限",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2200057666669182,
+          "cosineSimilarity" : 0.5925040006793684,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ -4.3524932861328125 ],
+        "kept" : [ ],
+        "tokens" : 122,
+        "millis" : 29
+      }, {
+        "question" : "HTTP 强缓存又通常依据哪个头？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2613381606760716,
+          "cosineSimilarity" : 0.7319012343594123,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.181947790879615,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "scores" : [ 1.9582135677337646, -4.150659561157227 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2613381606760716,
+          "cosineSimilarity" : 0.7319012343594123,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 261,
+        "millis" : 40
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2613381606760716,
+          "cosineSimilarity" : 0.7319012343594123,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ ], [ 0 ] ]
+    }
+  }, {
+    "id" : "H11",
+    "before" : {
+      "parts" : [ {
+        "question" : "对外连接完才加右表列的非空判断，会不会把没有匹配行的左表记录过滤掉？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 22,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.18209977036703287,
+          "cosineSimilarity" : 0.6484556473504459,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 2.714540958404541 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 22,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.18209977036703287,
+          "cosineSimilarity" : 0.6484556473504459,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 135,
+        "millis" : 21
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 22,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.18209977036703287,
+          "cosineSimilarity" : 0.6484556473504459,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H12",
+    "before" : {
+      "parts" : [ {
+        "question" : "已经掌握的 Java 错题里，为什么多路索引叶子串起来适合扫一个键区间？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 21,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.07986602273265325,
+          "cosineSimilarity" : 0.6671341075166723,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 0.9897941946983337 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 21,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.07986602273265325,
+          "cosineSimilarity" : 0.6671341075166723,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 142,
+        "millis" : 21
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 21,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.07986602273265325,
+          "cosineSimilarity" : 0.6671341075166723,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H13",
+    "before" : {
+      "parts" : [ {
+        "question" : "为什么同一个类里的方法互调时，加了事务注解也可能不起作用？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 23,
+          "chunkNumber" : 0,
+          "method" : "FOCUS",
+          "keywordCoverage" : 0.04665711106715253,
+          "cosineSimilarity" : 0.7129646822722812,
+          "rankScore" : 1.0327868852459017
+        } ],
+        "scores" : [ 0.16729585826396942 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 23,
+          "chunkNumber" : 0,
+          "method" : "FOCUS",
+          "keywordCoverage" : 0.04665711106715253,
+          "cosineSimilarity" : 0.7129646822722812,
+          "rankScore" : 1.0327868852459017
+        } ],
+        "tokens" : 132,
+        "millis" : 22
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 23,
+          "chunkNumber" : 0,
+          "method" : "FOCUS",
+          "keywordCoverage" : 0.04665711106715253,
+          "cosineSimilarity" : 0.7129646822722812,
+          "rankScore" : 1.0327868852459017
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H14",
+    "before" : {
+      "parts" : [ {
+        "question" : "只得到交错调和那样的收敛结果，能直接对绝对值级数作同样结论吗？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 28,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2309771591225871,
+          "cosineSimilarity" : 0.8269150407797728,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 4.196536064147949 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 28,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2309771591225871,
+          "cosineSimilarity" : 0.8269150407797728,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 130,
+        "millis" : 22
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 28,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2309771591225871,
+          "cosineSimilarity" : 0.8269150407797728,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H15",
+    "before" : {
+      "parts" : [ {
+        "question" : "把 x 换成 x 的平方放进正弦，求导除了余弦还要乘什么？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 26,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.058816430080374155,
+          "cosineSimilarity" : 0.6965649939890475,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ -1.492750883102417 ],
+        "kept" : [ ],
+        "tokens" : 126,
+        "millis" : 20
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H16",
+    "before" : {
+      "parts" : [ {
+        "question" : "发生 TCP RST 时 Linux 的 tcp_challenge_ack_limit 默认是多少？",
+        "pool" : [ ],
+        "scores" : [ ],
+        "kept" : [ ],
+        "tokens" : 0,
+        "millis" : 0
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H17",
+    "before" : {
+      "parts" : [ {
+        "question" : "Java 虚拟线程遇到 JNI native 调用时，carrier 线程何时发生 pinning？",
+        "pool" : [ ],
+        "scores" : [ ],
+        "kept" : [ ],
+        "tokens" : 0,
+        "millis" : 0
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H18",
+    "before" : {
+      "parts" : [ {
+        "question" : "HTTP 缓存里 stale-if-error 的秒数上限要按什么规范规则算？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10660702610407626,
+          "cosineSimilarity" : 0.6114326477171217,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ -4.301888465881348 ],
+        "kept" : [ ],
+        "tokens" : 148,
+        "millis" : 23
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H19",
+    "before" : {
+      "parts" : [ {
+        "question" : "MySQL 的 Read View 如何给 SERIALIZABLE 隔离级别做间隙锁升级？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 20,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.15224231597612184,
+          "cosineSimilarity" : 0.6528062558300876,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 19,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.15224231597612184,
+          "cosineSimilarity" : 0.5361619750494732,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "scores" : [ -4.598796844482422, -6.230747222900391 ],
+        "kept" : [ ],
+        "tokens" : 254,
+        "millis" : 35
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H20",
+    "before" : {
+      "parts" : [ {
+        "question" : "联合索引跳跃扫描 skip scan 在 MySQL 8 里有哪些优化器限制？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 21,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10350360015764369,
+          "cosineSimilarity" : 0.5333463423735911,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ -6.338982105255127 ],
+        "kept" : [ ],
+        "tokens" : 135,
+        "millis" : 23
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H21",
+    "before" : {
+      "parts" : [ {
+        "question" : "递归有尾调用时，HotSpot 哪个 JVM 参数可以强制打开尾递归优化？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 8,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2859617431062904,
+          "cosineSimilarity" : 0.5962337494422032,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 0.9590293169021606 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 8,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2859617431062904,
+          "cosineSimilarity" : 0.5962337494422032,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 135,
+        "millis" : 23
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 8,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2859617431062904,
+          "cosineSimilarity" : 0.5962337494422032,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H22",
+    "before" : {
+      "parts" : [ {
+        "question" : "LRU-K 文献里推荐 K 为多少，如何按历史第 K 次访问算回溯距离？",
+        "pool" : [ ],
+        "scores" : [ ],
+        "kept" : [ ],
+        "tokens" : 0,
+        "millis" : 0
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "LRU-K 文献里推荐 K 为多少",
+        "pool" : [ ],
+        "scores" : [ ],
+        "kept" : [ ],
+        "tokens" : 0,
+        "millis" : 0
+      }, {
+        "question" : "如何按历史第 K 次访问算回溯距离？",
+        "pool" : [ ],
+        "scores" : [ ],
+        "kept" : [ ],
+        "tokens" : 0,
+        "millis" : 0
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ], [ ] ]
+    }
+  }, {
+    "id" : "H23",
+    "before" : {
+      "parts" : [ {
+        "question" : "CPU 的 TLB shootdown 如何通过跨核 IPI 失效其他核的映射？",
+        "pool" : [ ],
+        "scores" : [ ],
+        "kept" : [ ],
+        "tokens" : 0,
+        "millis" : 0
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H24",
+    "before" : {
+      "parts" : [ {
+        "question" : "贝叶斯更新遇到连续分布时，共轭先验 Beta 对 Poisson 似然的参数如何更新？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 29,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1094379520724528,
+          "cosineSimilarity" : 0.613776767636414,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ -3.0915770530700684 ],
+        "kept" : [ ],
+        "tokens" : 166,
+        "millis" : 23
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H25",
+    "before" : {
+      "parts" : [ {
+        "question" : "矩阵相似时，使用 Jordan 标准形计算矩阵指数的逐步公式是什么？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 30,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.13821837894463224,
+          "cosineSimilarity" : 0.5451441612899653,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ -4.579229354858398 ],
+        "kept" : [ ],
+        "tokens" : 114,
+        "millis" : 18
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H26",
+    "before" : {
+      "parts" : [ {
+        "question" : "限定 408 科目求上面的复合函数 sin(x^2) 的导数。",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 4,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10899403822754142,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        } ],
+        "scores" : [ -1.8395676612854004 ],
+        "kept" : [ ],
+        "tokens" : 160,
+        "millis" : 23
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H27",
+    "before" : {
+      "parts" : [ {
+        "question" : "只看已掌握的 408 题，TCP 握手第一个包是什么？",
+        "pool" : [ ],
+        "scores" : [ ],
+        "kept" : [ ],
+        "tokens" : 0,
+        "millis" : 0
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "H28",
+    "before" : {
+      "parts" : [ {
+        "question" : "围棋行棋中的打劫规则如何判定重复局面？",
+        "pool" : [ ],
+        "scores" : [ ],
+        "kept" : [ ],
+        "tokens" : 0,
+        "millis" : 0
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  } ]
+}

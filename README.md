@@ -4,6 +4,22 @@
 
 ## RAG 评测结果与失败案例
 
+### 第三轮 · 多子问拆分与答案事实校验
+
+[中文对照报告](evaluation/rag/verified/2026-12-25-RAG多子问与事实校验报告.md) · [失败案例](evaluation/rag/verified/2026-12-25-RAG多子问与事实校验报告.md#失败案例) · [66 条逐题复核](evaluation/rag/verified/留出集逐题复核.md) · [旧题回归](evaluation/rag/verified/旧题逐题回归.md) · [原始结果与复现](evaluation/rag/verified/README.md)
+
+用 107 道新编模拟题、18 条开发查询和 66 条独立留出查询做四组对照。另用前两轮 28 和 100 条旧留出查询做回归。向量、重排、生成和校验都运行本地模型。以下只统计新留出集。
+
+| 指标 | 第二轮策略重跑 | 只加拆分 | 只加校验 | 拆分与校验 |
+| --- | ---: | ---: | ---: | ---: |
+| 可答题完整且有据 | 26/42 | **31/42** | 24/42 | 28/42 |
+| 其中多问完整且有据 | 18/24 | **23/24** | 17/24 | 21/24 |
+| 部分缺证仍发起生成 | 8/8 | 0/8 | 8/8 | 0/8 |
+| 应拒答却展示答案 | 4/24 | 0/24 | 4/24 | 0/24 |
+| 展示了不合格答案，含引用错误 | 12/66 | 5/66 | 10/66 | **3/66** |
+
+四组均召回 70/70 个证据点。分项生成和缺证时提前停止带来了主要收益。拆分后再校验，挡住 2 条不合格回答，也误拦了 3 条正确回答。旧题出现拆分丢失上下文的退步。两个开关默认关闭，建议先[单独试用拆分](docs/rag-usage.md#多子问拆分与事实校验)。
+
 ### 第二轮 · 四科错题库与候选重排
 
 [中文对照报告](evaluation/rag/expanded/2026-12-25-RAG二次评测报告.md) · [失败案例](evaluation/rag/expanded/2026-12-25-RAG二次评测报告.md#失败案例) · [100 条逐题复核](evaluation/rag/expanded/留出集逐题复核.md) · [原始结果与复现步骤](evaluation/rag/expanded/README.md)
@@ -82,7 +98,7 @@ F-001～F-008 与 R-001 均已完成。R-001 已完成版本号、产品边界�
 复习算法、用户系统、对象存储、多图片和部署。
 
 当前代码已包含 F-011～F-013；既有 `v1.0.0` 标签不包含这些功能。未配置真实
-模型时，学习助手仍可检索真实错题原文，不会生成模拟回答。代码提供至 V6 的
+模型时，学习助手仍可检索真实错题原文，不会生成模拟回答。代码提供至 V7 的
 数据库迁移，首次启动会顺序执行尚未应用的迁移；正式使用前按本地说明备份。
 上述三项功能已于 2026-10-13 通过 [PR #12](https://github.com/AmberF1y/wrong-question-system/pull/12)
 合并到 `main`，完整交付记录见 [项目状态](docs/project-status.md)。
@@ -103,7 +119,7 @@ F-011 / F-012 提供 AI 图片辅助录入和任务与调用中心：持久化�
 
 F-013 提供基于个人错题库的学习助手：默认使用中文关键词检索真实原文，
 配置模型后可生成带来源引用的回答，并可启用真实向量混合检索。会话和问答
-任务持久化，原题修改或删除后提示来源变化。向量、可选的候选重排和回答请求都纳入统一调用中心。
+任务持久化，原题修改或删除后提示来源变化。向量、重排、回答和校验请求都纳入统一调用中心。
 配置、演示步骤与效果验收见 [学习助手说明](docs/rag-usage.md)。
 
 ## 技术栈
@@ -148,6 +164,7 @@ backend/src/main/resources/db/migration/V3__add_mastered_spot_check.sql
 backend/src/main/resources/db/migration/V4__add_ai_image_tasks.sql
 backend/src/main/resources/db/migration/V5__add_rag_learning_assistant.sql
 backend/src/main/resources/db/migration/V6__add_rag_rerank_call.sql
+backend/src/main/resources/db/migration/V7__add_rag_verification_call.sql
 ```
 
 Hibernate 使用 `ddl-auto: validate` 校验 Entity 与迁移后的结构是否一致，不负责建表。
@@ -239,8 +256,8 @@ npm.cmd run test:unit -- --run
 npm.cmd run build
 ```
 
-后端 255 个常规回归测试通过，真实模型评测单独执行。前端 24 个测试文件共
-163 个测试通过，类型检查和生产构建通过。历次验证记录见
+后端 270 个常规回归测试通过，两个真实模型评测入口按开关单独运行。前端 24 个测试文件共
+165 个测试通过，类型检查和生产构建通过。历次验证记录见
 [项目状态](docs/project-status.md)。
 
 Windows PowerShell 因执行策略阻止 `npm.ps1` 时，使用 `npm.cmd` 即可，

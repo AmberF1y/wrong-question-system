@@ -34,7 +34,7 @@ import { normalizeApiError } from '../utils/api-error'
 import { formatDateTime } from '../utils/date-time'
 
 const props = defineProps<{ refreshKey: number }>()
-const purposes: Record<string, string> = { EMBEDDING: '向量检索', RERANK: '候选重排', GENERATION: '学习问答' }
+const purposes: Record<string, string> = { EMBEDDING: '向量检索', RERANK: '候选重排', GENERATION: '学习问答', VERIFICATION: '事实校验' }
 const emit = defineEmits<{ completed: [] }>()
 const router = useRouter()
 const page = ref(0)

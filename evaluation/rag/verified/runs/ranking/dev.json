@@ -1,0 +1,2127 @@
+{
+  "suite" : "dev",
+  "corpus" : "90ac771a888fc760ec001853b88329bc5278e150bf6ed3d91732df6f8e12e8fb",
+  "labels" : "3ddd05f0b9bc5dbfdc8dbe63796680839f5cd04f72861fc5c9eda1492ac35a16",
+  "cache" : "09bf057888221a6eb1b5e30890a8bd06333e8d6ca6216564ad5d32858f1086d5",
+  "embedding" : "sha256:06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+  "ranker" : "sha256:a43c7c9b11a4c1517e5bf95151960e1621d1b72f7a493364b01e386cf1aaa1d3",
+  "topK" : 6,
+  "threshold" : -1.0,
+  "rows" : [ {
+    "id" : "D001",
+    "before" : {
+      "parts" : [ {
+        "question" : "Java String 能在原处改内容吗？HashSet 遍历时一定按写入次序吗？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 40,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.0909944367728771,
+          "cosineSimilarity" : 0.6411176083879876,
+          "rankScore" : 0.032266458495966696
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.08261948154646098,
+          "cosineSimilarity" : 0.6877189740292097,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.083616021350513,
+          "cosineSimilarity" : 0.7022614959406457,
+          "rankScore" : 0.032018442622950824
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 47,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.04549721838643855,
+          "cosineSimilarity" : 0.6253311772825375,
+          "rankScore" : 0.03055037313432836
+        } ],
+        "scores" : [ 1.0032258033752441, 5.973395347595215, 3.018603801727295, 0.9909111261367798 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.08261948154646098,
+          "cosineSimilarity" : 0.6877189740292097,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.083616021350513,
+          "cosineSimilarity" : 0.7022614959406457,
+          "rankScore" : 0.032018442622950824
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 40,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.0909944367728771,
+          "cosineSimilarity" : 0.6411176083879876,
+          "rankScore" : 0.032266458495966696
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 47,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.04549721838643855,
+          "cosineSimilarity" : 0.6253311772825375,
+          "rankScore" : 0.03055037313432836
+        } ],
+        "tokens" : 396,
+        "millis" : 545
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.08261948154646098,
+          "cosineSimilarity" : 0.6877189740292097,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.083616021350513,
+          "cosineSimilarity" : 0.7022614959406457,
+          "rankScore" : 0.032018442622950824
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 40,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.0909944367728771,
+          "cosineSimilarity" : 0.6411176083879876,
+          "rankScore" : 0.032266458495966696
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 47,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.04549721838643855,
+          "cosineSimilarity" : 0.6253311772825375,
+          "rankScore" : 0.03055037313432836
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0, 1, 2, 3 ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "Java String 能在原处改内容吗？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.18995381164962846,
+          "cosineSimilarity" : 0.7942679773284244,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 47,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10460450598566794,
+          "cosineSimilarity" : 0.6907011652429558,
+          "rankScore" : 0.03200204813108039
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 33,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.18995381164962846,
+          "cosineSimilarity" : 0.4887442506405711,
+          "rankScore" : 0.03128054740957967
+        } ],
+        "scores" : [ 6.713513374328613, 2.2875680923461914, -5.639632225036621 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.18995381164962846,
+          "cosineSimilarity" : 0.7942679773284244,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 47,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10460450598566794,
+          "cosineSimilarity" : 0.6907011652429558,
+          "rankScore" : 0.03200204813108039
+        } ],
+        "tokens" : 251,
+        "millis" : 102
+      }, {
+        "question" : "HashSet 遍历时一定按写入次序吗？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 40,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.16103645578544534,
+          "cosineSimilarity" : 0.7760937014760014,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.14797858201788827,
+          "cosineSimilarity" : 0.7553488072374566,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 39,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.06746035412516559,
+          "cosineSimilarity" : 0.6708807068144772,
+          "rankScore" : 0.031024531024531024
+        } ],
+        "scores" : [ 3.1194605827331543, 5.478528022766113, -1.1302015781402588 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.14797858201788827,
+          "cosineSimilarity" : 0.7553488072374566,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 40,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.16103645578544534,
+          "cosineSimilarity" : 0.7760937014760014,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 251,
+        "millis" : 42
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.18995381164962846,
+          "cosineSimilarity" : 0.7942679773284244,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 2,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.14797858201788827,
+          "cosineSimilarity" : 0.7553488072374566,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 47,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10460450598566794,
+          "cosineSimilarity" : 0.6907011652429558,
+          "rankScore" : 0.03200204813108039
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 40,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.16103645578544534,
+          "cosineSimilarity" : 0.7760937014760014,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0, 2 ], [ 1, 3 ] ]
+    }
+  }, {
+    "id" : "D002",
+    "before" : {
+      "parts" : [ {
+        "question" : "HashMap 允许的空键数量是多少；char 的宽度是多少位？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 3,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.11592695350839671,
+          "cosineSimilarity" : 0.6606053825935643,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 5,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.15829863508756614,
+          "cosineSimilarity" : 0.5725385871876484,
+          "rankScore" : 0.032266458495966696
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 24,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10033515833336777,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        } ],
+        "scores" : [ 3.2749905586242676, -4.577874183654785, -6.961490631103516 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 3,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.11592695350839671,
+          "cosineSimilarity" : 0.6606053825935643,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "tokens" : 266,
+        "millis" : 67
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 3,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.11592695350839671,
+          "cosineSimilarity" : 0.6606053825935643,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "HashMap 允许的空键数量是多少",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 3,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1784772986429904,
+          "cosineSimilarity" : 0.744653893444647,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 24,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.15447268712154283,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "scores" : [ 4.422698974609375, -7.092153072357178 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 3,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1784772986429904,
+          "cosineSimilarity" : 0.744653893444647,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 161,
+        "millis" : 34
+      }, {
+        "question" : "char 的宽度是多少位？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 5,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.35114905029427257,
+          "cosineSimilarity" : 0.72594389728073,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 24,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.222570431769029,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "scores" : [ -1.0138986110687256, -6.091097831726074 ],
+        "kept" : [ ],
+        "tokens" : 155,
+        "millis" : 35
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 3,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1784772986429904,
+          "cosineSimilarity" : 0.744653893444647,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ], [ ] ]
+    }
+  }, {
+    "id" : "D003",
+    "before" : {
+      "parts" : [ {
+        "question" : "1、3、8、12 这组数的中位数是多少？2、6、11 这组的极差是多少？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 9,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.46782245489017305,
+          "cosineSimilarity" : 0.7124809536038725,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 12,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.3330224102174892,
+          "cosineSimilarity" : 0.6384868376970119,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.30644346606157014,
+          "cosineSimilarity" : 0.6271582657107792,
+          "rankScore" : 0.031746031746031744
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 88,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2807430334579327,
+          "cosineSimilarity" : 0.5618955730322984,
+          "rankScore" : 0.031009615384615385
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 75,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.18780551135815232,
+          "cosineSimilarity" : 0.5932937562075006,
+          "rankScore" : 0.031009615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.17297963106636513,
+          "cosineSimilarity" : 0.5155681428594174,
+          "rankScore" : 0.030303030303030304
+        } ],
+        "scores" : [ 6.765305519104004, -2.9030799865722656, 5.291877746582031, 1.0694516897201538, -3.8186848163604736, -4.924022674560547 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 9,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.46782245489017305,
+          "cosineSimilarity" : 0.7124809536038725,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.30644346606157014,
+          "cosineSimilarity" : 0.6271582657107792,
+          "rankScore" : 0.031746031746031744
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 88,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2807430334579327,
+          "cosineSimilarity" : 0.5618955730322984,
+          "rankScore" : 0.031009615384615385
+        } ],
+        "tokens" : 574,
+        "millis" : 100
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 9,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.46782245489017305,
+          "cosineSimilarity" : 0.7124809536038725,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.30644346606157014,
+          "cosineSimilarity" : 0.6271582657107792,
+          "rankScore" : 0.031746031746031744
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 88,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2807430334579327,
+          "cosineSimilarity" : 0.5618955730322984,
+          "rankScore" : 0.031009615384615385
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0, 1, 2 ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "1、3、8、12 这组数的中位数是多少？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 9,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.762902394863477,
+          "cosineSimilarity" : 0.7849566767694146,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 12,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.543076955033666,
+          "cosineSimilarity" : 0.6849474015246111,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 88,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.37975415974003657,
+          "cosineSimilarity" : 0.6225734252448303,
+          "rankScore" : 0.031746031746031744
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 75,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2281961115073048,
+          "cosineSimilarity" : 0.6030680058082887,
+          "rankScore" : 0.031009615384615385
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2820868759583407,
+          "cosineSimilarity" : 0.5374538081278036,
+          "rankScore" : 0.031009615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 74,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.2820868759583407,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "scores" : [ 7.68955659866333, -2.48948335647583, 1.676384687423706, -3.4209976196289062, -4.012081623077393, -4.583785057067871 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 9,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.762902394863477,
+          "cosineSimilarity" : 0.7849566767694146,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 88,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.37975415974003657,
+          "cosineSimilarity" : 0.6225734252448303,
+          "rankScore" : 0.031746031746031744
+        } ],
+        "tokens" : 508,
+        "millis" : 92
+      }, {
+        "question" : "2、6、11 这组的极差是多少？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.5882091173587748,
+          "cosineSimilarity" : 0.8130616370497254,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 88,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.19404563651284495,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 72,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.20131210248597048,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 81,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.20131210248597048,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 85,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.20131210248597048,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 77,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.18341329987967323,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "scores" : [ 6.382873058319092, -4.384853363037109, -3.920954465866089, -4.760012149810791, -4.59636116027832, -5.658818244934082 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.5882091173587748,
+          "cosineSimilarity" : 0.8130616370497254,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 493,
+        "millis" : 95
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 9,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.762902394863477,
+          "cosineSimilarity" : 0.7849566767694146,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 10,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.5882091173587748,
+          "cosineSimilarity" : 0.8130616370497254,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 88,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.37975415974003657,
+          "cosineSimilarity" : 0.6225734252448303,
+          "rankScore" : 0.031746031746031744
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0, 2 ], [ 1 ] ]
+    }
+  }, {
+    "id" : "D004",
+    "before" : {
+      "parts" : [ {
+        "question" : "相关系数能高于 1 吗？所有数据同时加五会影响标准差吗？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.16355110051849467,
+          "cosineSimilarity" : 0.7847237788881557,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1456692290734718,
+          "cosineSimilarity" : 0.5412841592637524,
+          "rankScore" : 0.03200204813108039
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 86,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10601579543009489,
+          "cosineSimilarity" : 0.5824358700071752,
+          "rankScore" : 0.031754032258064516
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 74,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1078899988443412,
+          "cosineSimilarity" : 0.5401677335365322,
+          "rankScore" : 0.03149801587301587
+        } ],
+        "scores" : [ 5.235729694366455, 2.017672538757324, -4.536904811859131, -4.708552360534668 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.16355110051849467,
+          "cosineSimilarity" : 0.7847237788881557,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1456692290734718,
+          "cosineSimilarity" : 0.5412841592637524,
+          "rankScore" : 0.03200204813108039
+        } ],
+        "tokens" : 366,
+        "millis" : 63
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.16355110051849467,
+          "cosineSimilarity" : 0.7847237788881557,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1456692290734718,
+          "cosineSimilarity" : 0.5412841592637524,
+          "rankScore" : 0.03200204813108039
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0, 1 ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "相关系数能高于 1 吗？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.4854661011336304,
+          "cosineSimilarity" : 0.8829387135795331,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 86,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.3146849804303746,
+          "cosineSimilarity" : 0.5997897664841213,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 63,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.1747747544622336,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 74,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10942231495943962,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        } ],
+        "scores" : [ 7.064617156982422, -2.9298501014709473, -4.48755407333374, -6.217565536499023 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.4854661011336304,
+          "cosineSimilarity" : 0.8829387135795331,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 318,
+        "millis" : 62
+      }, {
+        "question" : "所有数据同时加五会影响标准差吗？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2196774693888404,
+          "cosineSimilarity" : 0.8330884057008862,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 74,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10711149524405016,
+          "cosineSimilarity" : 0.6209365889636767,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 81,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10711149524405016,
+          "cosineSimilarity" : 0.5160351657467925,
+          "rankScore" : 0.031024531024531024
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 72,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1042850900671964,
+          "cosineSimilarity" : 0.5226677160807348,
+          "rankScore" : 0.031009615384615385
+        } ],
+        "scores" : [ 3.9781951904296875, -3.384101390838623, -5.363006591796875, -3.353090763092041 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2196774693888404,
+          "cosineSimilarity" : 0.8330884057008862,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 325,
+        "millis" : 63
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.4854661011336304,
+          "cosineSimilarity" : 0.8829387135795331,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2196774693888404,
+          "cosineSimilarity" : 0.8330884057008862,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0 ], [ 1 ] ]
+    }
+  }, {
+    "id" : "D005",
+    "before" : {
+      "parts" : [ {
+        "question" : "Everyone 应当搭配 is 还是 are？between you and 后面选哪个人称代词？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 19,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.23442386702129922,
+          "cosineSimilarity" : 0.7407345650841685,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.23670662178520885,
+          "cosineSimilarity" : 0.6892809777906899,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "scores" : [ -0.4977042078971863, 4.051892280578613 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.23670662178520885,
+          "cosineSimilarity" : 0.6892809777906899,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 19,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.23442386702129922,
+          "cosineSimilarity" : 0.7407345650841685,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "tokens" : 178,
+        "millis" : 32
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.23670662178520885,
+          "cosineSimilarity" : 0.6892809777906899,
+          "rankScore" : 0.03252247488101534
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 19,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.23442386702129922,
+          "cosineSimilarity" : 0.7407345650841685,
+          "rankScore" : 0.03252247488101534
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0, 1 ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "Everyone 应当搭配 is 还是 are？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.4964803698699835,
+          "cosineSimilarity" : 0.7249434984177971,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 99,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.13062294815463232,
+          "cosineSimilarity" : 0.5438284850160453,
+          "rankScore" : 0.03200204813108039
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 100,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.13062294815463232,
+          "cosineSimilarity" : 0.5320546185457299,
+          "rankScore" : 0.031024531024531024
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 98,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.11895198238348982,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 56,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.11895198238348982,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        } ],
+        "scores" : [ 3.1553258895874023, -7.58686637878418, -7.006326675415039, -7.630809783935547, -7.7147955894470215 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.4964803698699835,
+          "cosineSimilarity" : 0.7249434984177971,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 371,
+        "millis" : 77
+      }, {
+        "question" : "between you and 后面选哪个人称代词？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 19,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.3275421804034844,
+          "cosineSimilarity" : 0.7335038212325983,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 94,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.14106616973300906,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "scores" : [ 4.81999397277832, -6.244652271270752 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 19,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.3275421804034844,
+          "cosineSimilarity" : 0.7335038212325983,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 157,
+        "millis" : 33
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 17,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.4964803698699835,
+          "cosineSimilarity" : 0.7249434984177971,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 19,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.3275421804034844,
+          "cosineSimilarity" : 0.7335038212325983,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0 ], [ 1 ] ]
+    }
+  }, {
+    "id" : "D006",
+    "before" : {
+      "parts" : [ {
+        "question" : "good 的比较级怎么拼，child 的复数又怎么写？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 22,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.28964584675451266,
+          "cosineSimilarity" : 0.6842220324236681,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 21,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2639251177584965,
+          "cosineSimilarity" : 0.6649945327927125,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 105,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.192836831906238,
+          "cosineSimilarity" : 0.5752655113676854,
+          "rankScore" : 0.031746031746031744
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 98,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.20305084473150672,
+          "cosineSimilarity" : 0.45517894349168725,
+          "rankScore" : 0.030776515151515152
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 106,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.12174854605397953,
+          "cosineSimilarity" : 0.4695666886632565,
+          "rankScore" : 0.03076923076923077
+        } ],
+        "scores" : [ 1.8769614696502686, 1.7206578254699707, -3.2746505737304688, -6.117297172546387, -6.7347493171691895 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 22,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.28964584675451266,
+          "cosineSimilarity" : 0.6842220324236681,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 21,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2639251177584965,
+          "cosineSimilarity" : 0.6649945327927125,
+          "rankScore" : 0.03225806451612903
+        } ],
+        "tokens" : 402,
+        "millis" : 76
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 22,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.28964584675451266,
+          "cosineSimilarity" : 0.6842220324236681,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 21,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2639251177584965,
+          "cosineSimilarity" : 0.6649945327927125,
+          "rankScore" : 0.03225806451612903
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0, 1 ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "good 的比较级怎么拼",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 21,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.5609880252534934,
+          "cosineSimilarity" : 0.7687923516187612,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 105,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.40988578292957006,
+          "cosineSimilarity" : 0.6627480406849369,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 106,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.25878354060564673,
+          "cosineSimilarity" : 0.49734002300163205,
+          "rankScore" : 0.03149801587301587
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 100,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.15110224232392333,
+          "cosineSimilarity" : 0.5427350526912214,
+          "rankScore" : 0.03149801587301587
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 90,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.1840626598721844,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        } ],
+        "scores" : [ 3.488297462463379, -1.7053842544555664, -4.526179790496826, -2.8402233123779297, -7.408159255981445 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 21,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.5609880252534934,
+          "cosineSimilarity" : 0.7687923516187612,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 353,
+        "millis" : 76
+      }, {
+        "question" : "child 的复数又怎么写？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 22,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.5469812874447362,
+          "cosineSimilarity" : 0.8670243738658387,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 98,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.3834510790072304,
+          "cosineSimilarity" : 0.5527082068587422,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 97,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1149579343382954,
+          "cosineSimilarity" : 0.5026424829207855,
+          "rankScore" : 0.031746031746031744
+        } ],
+        "scores" : [ 5.292105674743652, -3.7122857570648193, -4.566885948181152 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 22,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.5469812874447362,
+          "cosineSimilarity" : 0.8670243738658387,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 215,
+        "millis" : 46
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 21,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.5609880252534934,
+          "cosineSimilarity" : 0.7687923516187612,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 22,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.5469812874447362,
+          "cosineSimilarity" : 0.8670243738658387,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 2,
+        "evidenceChecksFound" : 2
+      },
+      "refs" : [ [ 0 ], [ 1 ] ]
+    }
+  }, {
+    "id" : "D007",
+    "before" : {
+      "parts" : [ {
+        "question" : "进入 sleep 后，线程一定会把之前获得的监视器让出去吗？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 6,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.19689814724790022,
+          "cosineSimilarity" : 0.8320318498409834,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 45,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1519932414452622,
+          "cosineSimilarity" : 0.5872821140933615,
+          "rankScore" : 0.03225806451612903
+        } ],
+        "scores" : [ 5.517133712768555, -0.7343727350234985 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 6,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.19689814724790022,
+          "cosineSimilarity" : 0.8320318498409834,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 45,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1519932414452622,
+          "cosineSimilarity" : 0.5872821140933615,
+          "rankScore" : 0.03225806451612903
+        } ],
+        "tokens" : 191,
+        "millis" : 33
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 6,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.19689814724790022,
+          "cosineSimilarity" : 0.8320318498409834,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 45,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1519932414452622,
+          "cosineSimilarity" : 0.5872821140933615,
+          "rankScore" : 0.03225806451612903
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0, 1 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "D008",
+    "before" : {
+      "parts" : [ {
+        "question" : "已分配的 Java 数组长度能直接修改吗？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 8,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2862997961982036,
+          "cosineSimilarity" : 0.831943193338079,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 46,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10937092986376025,
+          "cosineSimilarity" : 0.6292513365937351,
+          "rankScore" : 0.03200204813108039
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 47,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.13511587294136626,
+          "cosineSimilarity" : 0.5373189627028194,
+          "rankScore" : 0.031754032258064516
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10624308760197769,
+          "cosineSimilarity" : 0.5268296443178289,
+          "rankScore" : 0.030536130536130537
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 25,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10937092986376025,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 32,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10937092986376025,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        } ],
+        "scores" : [ 6.2613372802734375, -1.7126376628875732, -3.0734946727752686, -0.48995041847229004, -5.813556671142578, -3.064655303955078 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 8,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2862997961982036,
+          "cosineSimilarity" : 0.831943193338079,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10624308760197769,
+          "cosineSimilarity" : 0.5268296443178289,
+          "rankScore" : 0.030536130536130537
+        } ],
+        "tokens" : 525,
+        "millis" : 89
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 8,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2862997961982036,
+          "cosineSimilarity" : 0.831943193338079,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 1,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10624308760197769,
+          "cosineSimilarity" : 0.5268296443178289,
+          "rankScore" : 0.030536130536130537
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0, 1 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "D009",
+    "before" : {
+      "parts" : [ {
+        "question" : "1、7 和 100 的中位数是几？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 12,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.7371904487864798,
+          "cosineSimilarity" : 0.814048041957012,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 9,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.48188237203447176,
+          "cosineSimilarity" : 0.6711051285587402,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 75,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2047261558932157,
+          "cosineSimilarity" : 0.6153395298127917,
+          "rankScore" : 0.031746031746031744
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 94,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10236307794660784,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 62,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10236307794660784,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.014705882352941176
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 77,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10236307794660784,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.014492753623188406
+        } ],
+        "scores" : [ 6.59610652923584, -3.016045093536377, -4.3586931228637695, -5.6699042320251465, -4.644672870635986, -5.357732772827148 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 12,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.7371904487864798,
+          "cosineSimilarity" : 0.814048041957012,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 524,
+        "millis" : 112
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 12,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.7371904487864798,
+          "cosineSimilarity" : 0.814048041957012,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "D010",
+    "before" : {
+      "parts" : [ {
+        "question" : "3、3、4、5 里哪个数是众数？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.47635545840857635,
+          "cosineSimilarity" : 0.7991598367477961,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 88,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.37373669267204274,
+          "cosineSimilarity" : 0.5511944725499826,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 9,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2573777929767429,
+          "cosineSimilarity" : 0.5301781826909651,
+          "rankScore" : 0.031746031746031744
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 24,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.25221606891925047,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 74,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.17054278324170424,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 77,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.17367001947007724,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "scores" : [ 5.715522766113281, -2.836120128631592, -3.4548304080963135, -5.41082763671875, -5.600697040557861, -5.972719669342041 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.47635545840857635,
+          "cosineSimilarity" : 0.7991598367477961,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 495,
+        "millis" : 90
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 15,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.47635545840857635,
+          "cosineSimilarity" : 0.7991598367477961,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "D011",
+    "before" : {
+      "parts" : [ {
+        "question" : "If I 后填什么才能表达“假如我是你”？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2029628812898436,
+          "cosineSimilarity" : 0.5776532824712503,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 0.5964885950088501 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2029628812898436,
+          "cosineSimilarity" : 0.5776532824712503,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 85,
+        "millis" : 19
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 18,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2029628812898436,
+          "cosineSimilarity" : 0.5776532824712503,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "D012",
+    "before" : {
+      "parts" : [ {
+        "question" : "rarely 可以理解成“经常”吗？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 20,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.3111491050595952,
+          "cosineSimilarity" : 0.8773513559697158,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 66,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10223283096751727,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 11,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10223283096751727,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015873015873015872
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 67,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10223283096751727,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015625
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 106,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10223283096751727,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015384615384615385
+        }, {
+          "referenceNumber" : 6,
+          "questionId" : 63,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.10223283096751727,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.015151515151515152
+        } ],
+        "scores" : [ 3.8865082263946533, -9.1010103225708, -7.790340423583984, -9.982049942016602, -7.491551876068115, -8.489981651306152 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 20,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.3111491050595952,
+          "cosineSimilarity" : 0.8773513559697158,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 469,
+        "millis" : 85
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 20,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.3111491050595952,
+          "cosineSimilarity" : 0.8773513559697158,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 1,
+        "evidenceChecksFound" : 1
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "D013",
+    "before" : {
+      "parts" : [ {
+        "question" : "正常 return 前会运行 finally 吗？关闭虚拟机时如何强制执行 finally？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 4,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2013210108859871,
+          "cosineSimilarity" : 0.7802778855005807,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 5.71833610534668 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 4,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2013210108859871,
+          "cosineSimilarity" : 0.7802778855005807,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 82,
+        "millis" : 21
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 4,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.2013210108859871,
+          "cosineSimilarity" : 0.7802778855005807,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "正常 return 前会运行 finally 吗？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 4,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.4254440254062907,
+          "cosineSimilarity" : 0.8362761325528749,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 27,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.12487564649274198,
+          "cosineSimilarity" : 0.45839980425581583,
+          "rankScore" : 0.03057889822595705
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 45,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.12487564649274198,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.016129032258064516
+        } ],
+        "scores" : [ 6.520210266113281, -7.847569465637207, -8.3961763381958 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 4,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.4254440254062907,
+          "cosineSimilarity" : 0.8362761325528749,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 248,
+        "millis" : 48
+      }, {
+        "question" : "关闭虚拟机时如何强制执行 finally？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 4,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.13898983508249899,
+          "cosineSimilarity" : 0.6068258729583272,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ -3.5190577507019043 ],
+        "kept" : [ ],
+        "tokens" : 73,
+        "millis" : 19
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 4,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.4254440254062907,
+          "cosineSimilarity" : 0.8362761325528749,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ 0 ], [ ] ]
+    }
+  }, {
+    "id" : "D014",
+    "before" : {
+      "parts" : [ {
+        "question" : "所有数乘二后均值怎么变？截尾均值的置信区间怎么求？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.12194261528024825,
+          "cosineSimilarity" : 0.6714061897285521,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 5.166471481323242 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.12194261528024825,
+          "cosineSimilarity" : 0.6714061897285521,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 98,
+        "millis" : 18
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.12194261528024825,
+          "cosineSimilarity" : 0.6714061897285521,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "所有数乘二后均值怎么变？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.17802642750239414,
+          "cosineSimilarity" : 0.8002991535101587,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 88,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.07059590545354875,
+          "cosineSimilarity" : 0.6316475341360019,
+          "rankScore" : 0.0315136476426799
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 14,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.17443171192018153,
+          "cosineSimilarity" : 0.5169368618259572,
+          "rankScore" : 0.03128054740957967
+        }, {
+          "referenceNumber" : 4,
+          "questionId" : 75,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.17443171192018153,
+          "cosineSimilarity" : 0.5135719057054545,
+          "rankScore" : 0.030798389007344232
+        }, {
+          "referenceNumber" : 5,
+          "questionId" : 72,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.1375970953248849,
+          "cosineSimilarity" : 0.4705715346484397,
+          "rankScore" : 0.030117753623188408
+        } ],
+        "scores" : [ 6.864105224609375, -3.8473477363586426, -1.759833574295044, -3.1168406009674072, -3.406174421310425 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.17802642750239414,
+          "cosineSimilarity" : 0.8002991535101587,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 413,
+        "millis" : 75
+      }, {
+        "question" : "截尾均值的置信区间怎么求？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 88,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.12671513884353286,
+          "cosineSimilarity" : 0.45991914186968,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "KEYWORD",
+          "keywordCoverage" : 0.12671513884353286,
+          "cosineSimilarity" : null,
+          "rankScore" : 0.01639344262295082
+        } ],
+        "scores" : [ -5.475834369659424, -6.3328962326049805 ],
+        "kept" : [ ],
+        "tokens" : 169,
+        "millis" : 33
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 16,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.17802642750239414,
+          "cosineSimilarity" : 0.8002991535101587,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ 0 ], [ ] ]
+    }
+  }, {
+    "id" : "D015",
+    "before" : {
+      "parts" : [ {
+        "question" : "Java 类能实现多个接口吗？类加载器如何解析接口冲突？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.38452280688036067,
+          "cosineSimilarity" : 0.7244684180386032,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "scores" : [ 6.270678520202637 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.38452280688036067,
+          "cosineSimilarity" : 0.7244684180386032,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 88,
+        "millis" : 19
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.38452280688036067,
+          "cosineSimilarity" : 0.7244684180386032,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ 0 ] ]
+    },
+    "split" : {
+      "parts" : [ {
+        "question" : "Java 类能实现多个接口吗？",
+        "pool" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.8490064662443664,
+          "cosineSimilarity" : 0.8096345776239015,
+          "rankScore" : 0.03278688524590164
+        }, {
+          "referenceNumber" : 2,
+          "questionId" : 44,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.16635797112177633,
+          "cosineSimilarity" : 0.542528896375424,
+          "rankScore" : 0.03225806451612903
+        }, {
+          "referenceNumber" : 3,
+          "questionId" : 43,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.10578383495913664,
+          "cosineSimilarity" : 0.45918441760284534,
+          "rankScore" : 0.03125
+        } ],
+        "scores" : [ 7.9704084396362305, -5.4010419845581055, -5.533257007598877 ],
+        "kept" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.8490064662443664,
+          "cosineSimilarity" : 0.8096345776239015,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "tokens" : 245,
+        "millis" : 44
+      }, {
+        "question" : "类加载器如何解析接口冲突？",
+        "pool" : [ ],
+        "scores" : [ ],
+        "kept" : [ ],
+        "tokens" : 0,
+        "millis" : 0
+      } ],
+      "hits" : {
+        "candidates" : [ {
+          "referenceNumber" : 1,
+          "questionId" : 7,
+          "chunkNumber" : 0,
+          "method" : "HYBRID",
+          "keywordCoverage" : 0.8490064662443664,
+          "cosineSimilarity" : 0.8096345776239015,
+          "rankScore" : 0.03278688524590164
+        } ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ 0 ], [ ] ]
+    }
+  }, {
+    "id" : "D016",
+    "before" : {
+      "parts" : [ {
+        "question" : "HashSet 扩容时树化和反树化阈值各是多少？",
+        "pool" : [ ],
+        "scores" : [ ],
+        "kept" : [ ],
+        "tokens" : 0,
+        "millis" : 0
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "D017",
+    "before" : {
+      "parts" : [ {
+        "question" : "每个个体简单随机抽样时被选中的概率一样吗？",
+        "pool" : [ ],
+        "scores" : [ ],
+        "kept" : [ ],
+        "tokens" : 0,
+        "millis" : 0
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  }, {
+    "id" : "D018",
+    "before" : {
+      "parts" : [ {
+        "question" : "滑雪双板转弯的重心如何调整？",
+        "pool" : [ ],
+        "scores" : [ ],
+        "kept" : [ ],
+        "tokens" : 0,
+        "millis" : 0
+      } ],
+      "hits" : {
+        "candidates" : [ ],
+        "relevantQuestionsFound" : 0,
+        "evidenceChecksFound" : 0
+      },
+      "refs" : [ [ ] ]
+    },
+    "split" : null
+  } ]
+}

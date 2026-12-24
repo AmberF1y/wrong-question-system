@@ -47,6 +47,8 @@ app:
     local-rerank-url: ${RAG_LOCAL_RERANK_URL:}
     grounded-answer-enabled: ${RAG_GROUNDED_ANSWER_ENABLED:false}
     max-answer-tokens: ${RAG_MAX_ANSWER_TOKENS:4096}
+    decomposition-enabled: ${RAG_DECOMPOSITION_ENABLED:false}
+    fact-check-enabled: ${RAG_FACT_CHECK_ENABLED:false}
     input-price-per-million: ${RAG_INPUT_PRICE_PER_MILLION:}
     output-price-per-million: ${RAG_OUTPUT_PRICE_PER_MILLION:}
     embedding-price-per-million: ${RAG_EMBEDDING_PRICE_PER_MILLION:}
