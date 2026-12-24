@@ -22,6 +22,8 @@
           <template #header><strong>错题资料索引</strong></template>
           <p v-if="indexState" class="rag-note">当前科目 {{ indexState.questionCount }} 道题，已索引 {{ indexState.indexedQuestionCount }} 道，待更新 {{ indexState.staleQuestionCount }} 道。向量片段 {{ indexState.embeddedChunkCount }} / {{ indexState.chunkCount }}。</p>
           <p class="rag-note">提问时自动刷新文本索引。启用语义检索后，更新向量会占用 AI 调用额度。</p>
+          <p v-if="configuration?.rerankEnabled" class="rag-note">已启用 {{ configuration.rerankModel }} 重排。有候选片段时会额外使用一次调用额度。关键词预览不调用重排模型。</p>
+          <p v-if="configuration?.groundedAnswerEnabled" class="rag-note">已启用严格回答提示。请对照原文核对结论和引用。</p>
           <el-button :disabled="busy || !!pendingId || (indexRequest && isRagActive(indexRequest))" data-testid="rag-build" @click="buildIndex">更新索引</el-button>
           <div v-if="indexRequest" class="rag-note"><p>{{ ragStatus[indexRequest.status] }} · {{ ragPhase[indexRequest.phase] }}</p><p>{{ indexRequest.answer ?? indexRequest.errorMessage }}</p><p v-for="warning in indexRequest.warnings" :key="warning">{{ warning }}</p>
             <el-button v-if="isRagActive(indexRequest)" link @click="mutate(indexRequest, 'cancel')">取消索引任务</el-button>

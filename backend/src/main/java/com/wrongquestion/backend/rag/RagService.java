@@ -66,6 +66,9 @@ public class RagService {
                 config.model(),
                 client.embeddingEnabled(),
                 config.embeddingModel(),
+                client.rerankEnabled(),
+                client.rerankEnabled() ? config.rerankModel() : "",
+                client.generationEnabled() && config.groundedAnswerEnabled(),
                 config.topK(),
                 count,
                 ai.dailyCallLimit(),
@@ -461,19 +464,39 @@ public class RagService {
         }
         check(task, "RETRIEVING");
         questions = index.questions(task.rootId(), task.reviewStatus());
-        var hits =
-                retriever.retrieve(
-                        query,
-                        index.documents(questions),
-                        queryVector,
-                        config.topK(),
-                        config.minimumSimilarity(),
-                        task.focusQuestionId(),
-                        config.evidenceGateEnabled());
+        var candidates =
+                retriever
+                        .explain(
+                                query,
+                                index.documents(questions),
+                                queryVector,
+                                config.topK(),
+                                config.minimumSimilarity(),
+                                task.focusQuestionId(),
+                                RagRetriever.Channels.HYBRID,
+                                config.evidenceGateEnabled())
+                        .results();
+        var selected = candidates;
+        boolean reranked = false;
+        boolean rerankFailed = false;
+        if (client.rerankEnabled() && !candidates.isEmpty()) {
+            String input = query;
+            try {
+                var ranks = call(task, "RERANK", () -> client.rerank(input, candidates));
+                selected = RagReranker.select(candidates, ranks, config.rerankMinimumScore());
+                reranked = true;
+            } catch (AiException e) {
+                if ("RAG_CANCELLED".equals(e.getCode()) || "AI_DAILY_LIMIT".equals(e.getCode()))
+                    throw e;
+                warnings.add("重排未完成（" + e.getCode() + "），仅展示初筛原文，本次未请求生成回答。");
+                rerankFailed = true;
+            }
+        }
         Map<Long, RagIndexService.Question> byId = new HashMap<>();
         questions.forEach(q -> byId.put(q.id(), q));
         List<Source> sources = new ArrayList<>();
-        for (var hit : hits) {
+        for (var evidence : selected) {
+            var hit = evidence.hit();
             var d = hit.document();
             var q = byId.get(d.questionId());
             String preview = q.text().substring(q.text().indexOf("题目：") + 3);
@@ -494,10 +517,9 @@ public class RagService {
                             true,
                             false));
         }
-        String method =
-                sources.stream().anyMatch(s -> Set.of("HYBRID", "SEMANTIC").contains(s.method()))
-                        ? "HYBRID"
-                        : "KEYWORD";
+        boolean usedVector =
+                sources.stream().anyMatch(s -> Set.of("HYBRID", "SEMANTIC").contains(s.method()));
+        String method = reranked ? "RERANK" : (usedVector ? "HYBRID" : "KEYWORD");
         persistSources(task, sources, warnings, method);
         if (sources.isEmpty()) {
             finish(
@@ -505,9 +527,12 @@ public class RagService {
                     new Result(NO_EVIDENCE, "NO_EVIDENCE", List.of(), sources, warnings, method));
             return;
         }
-        if (!client.generationEnabled()) {
-            warnings.add(
-                    "demo".equals(ai.mode()) ? "演示模式：未调用模型，以下为真实错题检索结果。" : "尚未配置回答模型，以下为真实错题检索结果。");
+        if (!client.generationEnabled() || rerankFailed) {
+            if (!rerankFailed)
+                warnings.add(
+                        "demo".equals(ai.mode())
+                                ? "演示模式：未调用模型，以下为真实错题检索结果。"
+                                : "尚未配置回答模型，以下为真实错题检索结果。");
             finish(
                     task,
                     new Result(
@@ -541,7 +566,13 @@ public class RagService {
         int attempt =
                 tx.execute(
                         s -> {
-                            check(task, purpose.equals("GENERATION") ? "GENERATING" : "EMBEDDING");
+                            check(
+                                    task,
+                                    switch (purpose) {
+                                        case "GENERATION" -> "GENERATING";
+                                        case "RERANK" -> "RERANKING";
+                                        default -> "EMBEDDING";
+                                    });
                             usage.reserve();
                             int n =
                                     (int)
@@ -559,9 +590,11 @@ public class RagService {
                                     task.retryCount(),
                                     purpose,
                                     ai.mode(),
-                                    purpose.equals("EMBEDDING")
-                                            ? config.embeddingModel()
-                                            : config.model(),
+                                    switch (purpose) {
+                                        case "EMBEDDING" -> config.embeddingModel();
+                                        case "RERANK" -> config.rerankModel();
+                                        default -> config.model();
+                                    },
                                     now());
                             return n;
                         });
@@ -582,6 +615,9 @@ public class RagService {
         } else if (result instanceof RagModelClient.Vectors v) {
             input = v.input();
             output = v.output();
+        } else if (result instanceof RagReranker.Scores scores) {
+            input = scores.input();
+            output = 0L;
         } else if (failure != null) {
             input = failure.getInputTokens();
             output = failure.getOutputTokens();
@@ -592,12 +628,14 @@ public class RagService {
                 AiUsageService.estimate(
                         in,
                         out,
-                        purpose.equals("EMBEDDING")
-                                ? config.embeddingPricePerMillion()
-                                : config.inputPricePerMillion(),
-                        purpose.equals("EMBEDDING")
-                                ? BigDecimal.ZERO
-                                : config.outputPricePerMillion());
+                        switch (purpose) {
+                            case "EMBEDDING" -> config.embeddingPricePerMillion();
+                            case "RERANK" -> config.rerankPricePerMillion();
+                            default -> config.inputPricePerMillion();
+                        },
+                        purpose.equals("GENERATION")
+                                ? config.outputPricePerMillion()
+                                : BigDecimal.ZERO);
         boolean active =
                 Boolean.TRUE.equals(
                         tx.execute(

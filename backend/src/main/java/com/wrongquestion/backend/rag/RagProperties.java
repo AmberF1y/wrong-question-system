@@ -3,6 +3,7 @@ package com.wrongquestion.backend.rag;
 import jakarta.validation.constraints.*;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
+import org.springframework.boot.context.properties.bind.DefaultValue;
 import org.springframework.validation.annotation.Validated;
 
 import java.math.BigDecimal;
@@ -25,4 +26,31 @@ public record RagProperties(
         @DecimalMin("0") BigDecimal inputPricePerMillion,
         @DecimalMin("0") BigDecimal outputPricePerMillion,
         @DecimalMin("0") BigDecimal embeddingPricePerMillion,
-        boolean evidenceGateEnabled) {}
+        boolean evidenceGateEnabled,
+        boolean rerankEnabled,
+        @Size(max = 100) String rerankModel,
+        @DecimalMin("-1000") @DecimalMax("1000") double rerankMinimumScore,
+        @DecimalMin("0") BigDecimal rerankPricePerMillion,
+        String localEmbeddingUrl,
+        String localRerankUrl,
+        boolean groundedAnswerEnabled,
+        @Min(64) @Max(4096) @DefaultValue("4096") int maxAnswerTokens) {
+    @AssertTrue(message = "启用重排须配置模型名和有效分数门槛")
+    public boolean isRerankConfigured() {
+        return !rerankEnabled
+                || (rerankModel != null
+                        && !rerankModel.isBlank()
+                        && Double.isFinite(rerankMinimumScore));
+    }
+
+    @AssertTrue(message = "本机推理地址须使用 http://127.0.0.1:端口/v1")
+    public boolean isLocalEndpointValid() {
+        return local(localEmbeddingUrl) && local(localRerankUrl);
+    }
+
+    private static boolean local(String url) {
+        if (url == null || url.isBlank()) return true;
+        if (!url.matches("http://127[.]0[.]0[.]1:[1-9][0-9]{0,4}/v1/?")) return false;
+        return java.net.URI.create(url).getPort() <= 65535;
+    }
+}

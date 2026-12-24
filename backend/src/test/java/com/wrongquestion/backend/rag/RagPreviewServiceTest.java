@@ -17,7 +17,7 @@ class RagPreviewServiceTest {
         var config =
                 new RagProperties(
                         "unused", false, "", 1, 100, 100, 900, 100, 6, 16, 3, .45, null, null, null,
-                        false);
+                        false, false, "", -1, null, "", "", false, 4096);
         var question =
                 new RagIndexService.Question(
                         1,

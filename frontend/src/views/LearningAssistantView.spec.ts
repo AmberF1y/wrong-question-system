@@ -27,6 +27,17 @@ describe('personal question RAG assistant', () => {
     vi.mocked(api.askRag).mockResolvedValue(request)
     vi.mocked(api.getRagRequest).mockResolvedValue(request)
   })
+  it('explains the extra call and marks reranked source lists', async () => {
+    vi.mocked(api.getRagConfiguration).mockResolvedValue({ generationEnabled: true, demo: false, model: 'model', embeddingEnabled: true, embeddingModel: 'emb', topK: 6, callsToday: 0, dailyCallLimit: 20, maxManualRetries: 2, rerankEnabled: true, rerankModel: 'test-rank', groundedAnswerEnabled: true })
+    localStorage.setItem('wrongquestion.rag.session', session)
+    vi.mocked(api.getRagHistory).mockResolvedValue({ ...empty, items: [{ ...request, retrievalMethod: 'RERANK', answerType: 'GENERATED', citations: ['S1'], warnings: [] }], totalElements: 1, totalPages: 1 })
+    const wrapper = view()
+    await flushPromises()
+    expect(wrapper.text()).toContain('test-rank')
+    expect(wrapper.text()).toContain('额外使用一次调用额度')
+    expect(wrapper.text()).toContain('模型重排')
+    wrapper.unmount()
+  })
   it('allows real local retrieval while clearly identifying unconfigured generation', async () => {
     const wrapper = view(); await flushPromises()
     expect(wrapper.text()).toContain('尚未配置回答模型')

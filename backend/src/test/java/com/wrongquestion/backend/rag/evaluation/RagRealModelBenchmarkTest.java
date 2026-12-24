@@ -11,6 +11,7 @@ import com.wrongquestion.backend.rag.RagChunker;
 import com.wrongquestion.backend.rag.RagDtos;
 import com.wrongquestion.backend.rag.RagModelClient;
 import com.wrongquestion.backend.rag.RagProperties;
+import com.wrongquestion.backend.rag.RagReranker;
 import com.wrongquestion.backend.rag.RagRetriever;
 
 import org.junit.jupiter.api.Test;
@@ -92,10 +93,13 @@ class RagRealModelBenchmarkTest {
             Long outputTokens,
             long millis) {}
 
+    record Rerank(List<Candidate> pool, List<Double> scores, Long inputTokens, long millis) {}
+
     record Result(
             Query query,
             Map<RagRetriever.Channels, Scores> retrieval,
             List<RagRetriever.Diagnostic> diagnostics,
+            Rerank rerank,
             Generation generation) {}
 
     record Report(
@@ -117,6 +121,11 @@ class RagRealModelBenchmarkTest {
             int dimensions,
             boolean generatesAnswers,
             boolean evidenceGateEnabled,
+            String rerankModel,
+            String rerankArtifact,
+            Double rerankMinimumScore,
+            boolean groundedAnswerEnabled,
+            int maxAnswerTokens,
             long embeddingMillis,
             Long embeddingInputTokens,
             int embeddingCalls,
@@ -153,6 +162,10 @@ class RagRealModelBenchmarkTest {
         String runtime = requiredProperty("runtime");
         boolean generate = Boolean.parseBoolean(property("generate", "true"));
         boolean gate = Boolean.getBoolean("rag.real.evidenceGate");
+        boolean rerank = Boolean.getBoolean("rag.real.rerank");
+        double minimumScore = Double.parseDouble(property("rerankMinimumScore", "-1"));
+        assertTrue(Double.isFinite(minimumScore));
+        boolean grounded = Boolean.getBoolean("rag.real.groundedAnswer");
         Files.createDirectories(output);
 
         Path inputPath = Path.of(requiredProperty("vectors"));
@@ -174,6 +187,8 @@ class RagRealModelBenchmarkTest {
         var vectors = loadOrCreateVectors(inputPath, expectedInput, chunks, queries);
         var vectorSha = RagEvaluation.sha(inputPath);
         var chat = model(chatUrl, chatModel, embeddingModel);
+        var rankClient =
+                rerank ? model(requiredProperty("rerankUrl"), chatModel, embeddingModel) : null;
         List<Result> results = new ArrayList<>();
         for (int i = 0; i < queries.size(); i++) {
             var query = queries.get(i);
@@ -222,14 +237,29 @@ class RagRealModelBenchmarkTest {
                     appHits,
                     hybrid.results().stream().map(RagRetriever.Evidence::hit).toList(),
                     "评测混合排序必须与应用入口一致");
-            var generation = generate ? generate(chat, query, hybrid.results(), byId) : null;
+            var selected = hybrid.results();
+            Rerank rank = null;
+            if (rerank && !selected.isEmpty()) {
+                long start = System.nanoTime();
+                var scores = rankClient.rerank(query.question(), selected);
+                rank =
+                        new Rerank(
+                                retrieval.get(RagRetriever.Channels.HYBRID).candidates(),
+                                scores.values(),
+                                scores.input(),
+                                elapsed(start));
+                selected = RagReranker.select(selected, scores, minimumScore);
+                retrieval.put(RagRetriever.Channels.HYBRID, score(query, selected));
+            }
+            var generation = generate ? generate(chat, query, selected, byId) : null;
             results.add(
                     new Result(
                             query,
                             retrieval,
-                            split.equals("development")
+                            split.equals("development") && !Boolean.getBoolean("rag.real.compact")
                                     ? retriever.diagnostics(query.question(), scope, queryVector)
                                     : List.of(),
+                            rank,
                             generation));
             System.out.printf(
                     Locale.ROOT,
@@ -260,6 +290,11 @@ class RagRealModelBenchmarkTest {
                         vectors.dimensions(),
                         generate,
                         gate,
+                        rerank ? requiredProperty("rerankModel") : null,
+                        rerank ? requiredProperty("rerankArtifact") : null,
+                        rerank ? minimumScore : null,
+                        grounded,
+                        Integer.getInteger("rag.real.maxAnswerTokens", 4096),
                         vectors.embeddingMillis(),
                         vectors.embeddingInputTokens(),
                         vectors.embeddingCalls(),
@@ -271,13 +306,11 @@ class RagRealModelBenchmarkTest {
     }
 
     private RagModelClient model(String url, String chatModel, String embeddingModel) {
-        String key = System.getenv("RAG_EVAL_API_KEY");
+        String host = java.net.URI.create(url).getHost();
+        boolean loopback = Set.of("127.0.0.1", "localhost", "[::1]").contains(host);
+        String key = loopback ? "local-eval" : System.getenv("RAG_EVAL_API_KEY");
         if (key == null || key.isBlank()) {
-            String host = java.net.URI.create(url).getHost();
-            assertTrue(
-                    Set.of("127.0.0.1", "localhost", "[::1]").contains(host),
-                    "远程评测端点需显式设置 RAG_EVAL_API_KEY");
-            key = "local-eval";
+            fail("远程评测端点需显式设置 RAG_EVAL_API_KEY");
         }
         var ai =
                 new AiProperties(
@@ -312,7 +345,15 @@ class RagRealModelBenchmarkTest {
                         null,
                         null,
                         null,
-                        false);
+                        false,
+                        Boolean.getBoolean("rag.real.rerank"),
+                        property("rerankModel", ""),
+                        Double.parseDouble(property("rerankMinimumScore", "-1")),
+                        null,
+                        "",
+                        "",
+                        Boolean.getBoolean("rag.real.groundedAnswer"),
+                        Integer.getInteger("rag.real.maxAnswerTokens", 4096));
         var client = new RagModelClient(ai, rag, json, new AiVisionClient(ai, json));
         assertTrue(client.generationEnabled(), "兼容模型配置无效");
         return client;
@@ -482,7 +523,7 @@ class RagRealModelBenchmarkTest {
         }
     }
 
-    private static List<Chunk> chunks(List<RagEvaluation.Document> documents) {
+    static List<Chunk> chunks(List<RagEvaluation.Document> documents) {
         List<Chunk> chunks = new ArrayList<>();
         for (var doc : documents) {
             List<String> parts = RagChunker.split(doc.text(), CHUNK_SIZE, OVERLAP);
@@ -491,7 +532,7 @@ class RagRealModelBenchmarkTest {
         return List.copyOf(chunks);
     }
 
-    private static void validate(
+    static void validate(
             Questions questions, List<RagEvaluation.Document> documents, List<Chunk> chunks) {
         assertEquals(1, questions.version());
         assertFalse(questions.labelProvenance().isBlank());
