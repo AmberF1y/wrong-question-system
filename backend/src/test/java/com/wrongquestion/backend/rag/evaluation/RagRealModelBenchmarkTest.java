@@ -305,7 +305,7 @@ class RagRealModelBenchmarkTest {
                 UTF_8);
     }
 
-    private RagModelClient model(String url, String chatModel, String embeddingModel) {
+    RagModelClient model(String url, String chatModel, String embeddingModel) {
         String host = java.net.URI.create(url).getHost();
         boolean loopback = Set.of("127.0.0.1", "localhost", "[::1]").contains(host);
         String key = loopback ? "local-eval" : System.getenv("RAG_EVAL_API_KEY");
@@ -353,14 +353,16 @@ class RagRealModelBenchmarkTest {
                         "",
                         "",
                         Boolean.getBoolean("rag.real.groundedAnswer"),
-                        Integer.getInteger("rag.real.maxAnswerTokens", 4096));
+                        Integer.getInteger("rag.real.maxAnswerTokens", 4096),
+                        false,
+                        false);
         var client = new RagModelClient(ai, rag, json, new AiVisionClient(ai, json));
         assertTrue(client.generationEnabled(), "兼容模型配置无效");
         return client;
     }
 
-    private Input loadOrCreateVectors(
-            Path path, Input expected, List<Chunk> chunks, List<Query> queries) throws Exception {
+    Input loadOrCreateVectors(Path path, Input expected, List<Chunk> chunks, List<Query> queries)
+            throws Exception {
         Input result;
         if (Files.isRegularFile(path)) {
             result = json.readValue(Files.readString(path, UTF_8), Input.class);
@@ -442,7 +444,7 @@ class RagRealModelBenchmarkTest {
         assertTrue(nonzero, "向量范数为零");
     }
 
-    private Scores score(Query query, List<RagRetriever.Evidence> hits) {
+    Scores score(Query query, List<RagRetriever.Evidence> hits) {
         Set<Long> relevant = new HashSet<>(query.checks().stream().map(Check::questionId).toList());
         List<Candidate> candidates = new ArrayList<>();
         Set<Long> recovered = new HashSet<>();
@@ -571,7 +573,7 @@ class RagRealModelBenchmarkTest {
         assertEquals(Set.of("development", "holdout"), splits);
     }
 
-    private static boolean inScope(RagEvaluation.Document doc, Query q) {
+    static boolean inScope(RagEvaluation.Document doc, Query q) {
         return (q.subject() == null || q.subject().equals(doc.subject()))
                 && (q.reviewStatus() == null || q.reviewStatus().equals(doc.reviewStatus()));
     }

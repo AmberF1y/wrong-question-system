@@ -791,7 +791,7 @@ retry 仅接受 FAILED/CANCELLED，要求轮数一致、未超人工上限、当
 
 | 方法与路径 | 请求 | 响应 |
 | --- | --- | --- |
-| GET `/configuration` | 无 | generationEnabled、demo、model、embeddingEnabled、embeddingModel、rerankEnabled、rerankModel、groundedAnswerEnabled、topK、callsToday、dailyCallLimit、maxManualRetries |
+| GET `/configuration` | 无 | generationEnabled、demo、model、embeddingEnabled、embeddingModel、rerankEnabled、rerankModel、groundedAnswerEnabled、decompositionEnabled、factCheckEnabled、topK、callsToday、dailyCallLimit、maxManualRetries |
 | POST `/sessions` | UUID Idempotency-Key | 200 Session，重复返回同一会话 |
 | GET `/sessions` | page、size | SessionPage：items / page / size / totalElements / totalPages |
 | DELETE `/sessions/{id}` | 无 | 200 message；请求及调用均结束后可删除 |
@@ -806,7 +806,11 @@ retry 仅接受 FAILED/CANCELLED，要求轮数一致、未超人工上限、当
 
 Ask：`{question:string, rootId?:number, reviewStatus?:'ACTIVE'|'MASTERED', focusQuestionId?:number, followUp:boolean}`。问题 1～2000 字，focus 必须是范围内的现存题目。followUp 仅关联相同科目与掌握范围中上一条成功请求的问题；不会传旧回答作为依据。
 
-Session 包含 id、title、createdAt、updatedAt。Request 包含 id、sessionId（INDEX 为空）、kind、question、rootId、reviewStatus、focusQuestionId、followUp、status、phase、retryCount、answer、answerType、citations、sources、warnings、retrievalMethod、errorCode、errorMessage、createdAt、updatedAt、completedAt。status 为 QUEUED / RUNNING / SUCCEEDED / FAILED / CANCELLED。answerType 为 GENERATED / RETRIEVAL_ONLY / NO_EVIDENCE / INDEX。phase 为 QUEUED / INDEXING / EMBEDDING / RETRIEVING / RERANKING / GENERATING / DONE。
+Session 包含 id、title、createdAt、updatedAt。Request 包含 id、sessionId（INDEX 为空）、kind、question、rootId、reviewStatus、focusQuestionId、followUp、status、phase、retryCount、answer、answerType、citations、sources、warnings、retrievalMethod、errorCode、errorMessage、createdAt、updatedAt、completedAt。status 为 QUEUED / RUNNING / SUCCEEDED / FAILED / CANCELLED。answerType 为 GENERATED / RETRIEVAL_ONLY / NO_EVIDENCE / INDEX。phase 为 QUEUED / INDEXING / EMBEDDING / RETRIEVING / RERANKING / GENERATING / VERIFYING / DONE。
+
+`decompositionEnabled` 开启时，独立子问最多三个，共用总来源上限和科目、状态范围。指定题和追问保留整句。拆分、缺证位置等说明沿用 warnings。任一子问缺少可用候选时返回 NO_EVIDENCE，sources 可能含其他子问的片段。每个分项须引用本组允许的一个编号，引用越界按 RAG_INVALID_OUTPUT 处理。只读关键词预览不拆分。
+
+`factCheckEnabled` 开启时，有效草稿进入 VERIFYING。本地检查或模型判定未通过时，返回 RETRIEVAL_ONLY、空 citations、原始 sources 与原因提示。校验调用失败时另附错误码，原草稿不回传。额度不足仍为 FAILED，取消后的迟到响应不能发布答案。
 
 重排成功时 retrievalMethod 为 RERANK，sources 按新顺序重新编号。Source.method 与 Source.score 仍反映初筛方法和融合分。重排后无候选返回 NO_EVIDENCE，重排服务失败返回 RETRIEVAL_ONLY 与 warnings，额度耗尽时返回 FAILED。
 
@@ -814,7 +818,7 @@ Source：reference（S1～S8）、questionId、chunkNumber（从零起）、ques
 
 会话、请求与调用的时间为 UTC ISO-8601；Source.updatedAt 读取原题 updated_time 的数据库原始 DATETIME 值（无 Z），不将本地时间误标为 UTC。新索引更新时间在库内按 UTC 保存。来源变化依据内容哈希，不依赖时间精度或数据库时区。
 
-`/api/ai/calls` 的 CallEntry 扩展为 `{taskId,fileName,call,kind,targetPath,purpose}`，kind 为 IMAGE 或 RAG，targetPath 指向实际页面，purpose 为 RECOGNITION / EMBEDDING / RERANK / GENERATION。两类账本的自增 call.id 只在各自表内唯一。全局列表以 createdAt、kind、id 排序。`/api/ai/statistics` 的调用汇总涵盖四种用途，taskCount 等任务数字仍指图片任务。每日额度由两者共享。
+`/api/ai/calls` 的 CallEntry 扩展为 `{taskId,fileName,call,kind,targetPath,purpose}`，kind 为 IMAGE 或 RAG，targetPath 指向实际页面，purpose 为 RECOGNITION / EMBEDDING / RERANK / GENERATION / VERIFICATION。两类账本的自增 call.id 只在各自表内唯一。全局列表以 createdAt、kind、id 排序。`/api/ai/statistics` 的调用汇总涵盖五种用途，taskCount 等任务数字仍指图片任务。每日额度由两者共享。
 
 新增错误包括 RAG_INVALID_QUESTION / SUBJECT / STATUS、RAG_FOCUS_NOT_FOUND（400），会话或请求不存在（404），RAG_SESSION_BUSY / INDEX_BUSY / IDEMPOTENCY_CONFLICT / RETRY_NOT_ALLOWED / SOURCE_CHANGED（409），CORPUS_LIMIT / CHUNK_LIMIT（413），QUEUE_FULL / AI_DAILY_LIMIT（429）。处理期间错误记录在异步 Request 中，轮询通常返回 HTTP 200 与 status=FAILED。RAG_INVALID_OUTPUT 表示模型格式或引用未通过核验。取消和重启恢复不自动重发 HTTP；详情见 `docs/rag-usage.md`。
 

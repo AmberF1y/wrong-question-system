@@ -57,6 +57,8 @@ public final class RagDtos {
             boolean rerankEnabled,
             String rerankModel,
             boolean groundedAnswerEnabled,
+            boolean decompositionEnabled,
+            boolean factCheckEnabled,
             int topK,
             int callsToday,
             int dailyCallLimit,

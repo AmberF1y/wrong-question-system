@@ -69,6 +69,6 @@ class RagRerankerTest {
     private static RagProperties properties(String local) {
         return new RagProperties(
                 "chat", true, "emb", 1, 100, 100, 900, 100, 6, 4, 3, .45, null, null, null, true,
-                true, "rank", -1, null, local, local, true, 256);
+                true, "rank", -1, null, local, local, true, 256, false, false);
     }
 }
