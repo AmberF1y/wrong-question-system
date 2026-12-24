@@ -1,0 +1,2314 @@
+{
+  "version": 1,
+  "name": "四科备考问答 v2",
+  "corpusSha256": "589bdef696088ab744128a84da4d308c34779fb7d5fc8cb75e1a912991319811",
+  "labelProvenance": "由编程助手对照自编错题逐条编写问题、标注来源和必答要点，运行模型前固定。可答题的标注来源跨划分不重复。无独立人工盲评。",
+  "queries": [
+    {
+      "id": "D001",
+      "split": "development",
+      "category": "改写",
+      "question": "把单向链表的箭头翻过来之前，得给 cur 留下什么才能继续往后走？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 4,
+          "anchor": "正确答案：改写前要先保存 cur 原来的后继",
+          "expected": "改写前要先保存 cur 原来的后继"
+        }
+      ]
+    },
+    {
+      "id": "D002",
+      "split": "development",
+      "category": "数值",
+      "question": "数组有二十格，循环队列采用牺牲一格判满，实际能装几个？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 9,
+          "anchor": "正确答案：19 个",
+          "expected": "19 个"
+        }
+      ]
+    },
+    {
+      "id": "D003",
+      "split": "development",
+      "category": "辨析",
+      "question": "只给前后序的二叉树能否确定唯一树形？用题中的两个字母说明。",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 16,
+          "anchor": "既可能是左孩子，也可能是右孩子",
+          "expected": "不唯一，AB 和 BA 中 B 可为 A 的左或右孩子。"
+        }
+      ]
+    },
+    {
+      "id": "D004",
+      "split": "development",
+      "category": "多来源",
+      "question": "无权图想求从起点到其他点的最短路用哪个遍历，防止重复进队该在什么时候标记？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 22,
+          "anchor": "正确答案：首次入队时",
+          "expected": "首次入队时"
+        },
+        {
+          "questionId": 24,
+          "anchor": "正确答案：广度优先遍历",
+          "expected": "广度优先遍历"
+        }
+      ]
+    },
+    {
+      "id": "D005",
+      "split": "development",
+      "category": "改写",
+      "question": "二分找最左边的匹配项，区间不包含右端，命中后 right 能不能移到 mid 的前一格？",
+      "subject": "408",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 29,
+          "anchor": "正确答案：right = mid",
+          "expected": "right 应取 mid，不能再减一。"
+        }
+      ]
+    },
+    {
+      "id": "D006",
+      "split": "development",
+      "category": "多来源",
+      "question": "已排好序还用第一个数做快排枢轴最坏要多久？换成归并排序，遇到相同元素哪边先拿才能稳定？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 36,
+          "anchor": "正确答案：$\\Theta(n^2)$",
+          "expected": "$\\Theta(n^2)$"
+        },
+        {
+          "questionId": 38,
+          "anchor": "正确答案：先取左段",
+          "expected": "先取左段"
+        }
+      ]
+    },
+    {
+      "id": "D007",
+      "split": "development",
+      "category": "数值",
+      "question": "负数 11110100 从一个字节扩到两个字节，高位补什么？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 43,
+          "anchor": "正确答案：全部补 1",
+          "expected": "全部补 1"
+        }
+      ]
+    },
+    {
+      "id": "D008",
+      "split": "development",
+      "category": "数值",
+      "question": "耗时占六成的部分提速到三倍，总体快了多少倍？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 50,
+          "anchor": "正确答案：约 1.67 倍",
+          "expected": "约 1.67 倍"
+        }
+      ]
+    },
+    {
+      "id": "D009",
+      "split": "development",
+      "category": "辨析",
+      "question": "直接映射的 8 行缓存，块 5、13、21 来回访问产生哪种失效，为什么？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 56,
+          "anchor": "相互替换，属于冲突失效",
+          "expected": "均映射到第 5 行，互相替换导致冲突失效。"
+        }
+      ]
+    },
+    {
+      "id": "D010",
+      "split": "development",
+      "category": "改写",
+      "question": "DMA 传送磁盘的一整块内容，处理器寄存器需要逐字中转吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 64,
+          "anchor": "正确答案：无需逐字经过通用寄存器",
+          "expected": "无需逐字经过通用寄存器"
+        }
+      ]
+    },
+    {
+      "id": "D011",
+      "split": "development",
+      "category": "多来源",
+      "question": "线程间的堆和调用栈如何分配？执行一次系统调用就必定改由另一个进程运行吗？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 68,
+          "anchor": "正确答案：堆共享，各线程有独立的调用栈",
+          "expected": "堆共享，各线程有独立的调用栈"
+        },
+        {
+          "questionId": 70,
+          "anchor": "正确答案：不一定",
+          "expected": "不一定"
+        }
+      ]
+    },
+    {
+      "id": "D012",
+      "split": "development",
+      "category": "改写",
+      "question": "时间片大到所有进程都能一次跑完时，轮转法相当于哪个算法？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 75,
+          "anchor": "正确答案：先来先服务",
+          "expected": "先来先服务"
+        }
+      ]
+    },
+    {
+      "id": "D013",
+      "split": "development",
+      "category": "指定",
+      "question": "这道题按编号从小到大拿资源，切断了死锁条件中的哪一项？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": 81,
+      "checks": [
+        {
+          "questionId": 81,
+          "anchor": "正确答案：循环等待",
+          "expected": "循环等待"
+        }
+      ]
+    },
+    {
+      "id": "D014",
+      "split": "development",
+      "category": "辨析",
+      "question": "快表查不到映射就一定要从磁盘调页吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 87,
+          "anchor": "正确答案：不一定，页表项可能表明页面已在内存",
+          "expected": "不一定，页表可能表明页面已驻留。"
+        }
+      ]
+    },
+    {
+      "id": "D015",
+      "split": "development",
+      "category": "改写",
+      "question": "两个硬链接删掉其中一个，另一个还能访问文件数据吗？",
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 96,
+          "anchor": "正确答案：不会，另一目录项仍引用同一索引结点",
+          "expected": "可以，另一个目录项仍指向同一索引结点。"
+        }
+      ]
+    },
+    {
+      "id": "D016",
+      "split": "development",
+      "category": "多来源",
+      "question": "帮我对比 GBN 的三位序号与 SR 的四位序号等宽窗口例题，各自上限是多少？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 104,
+          "anchor": "正确答案：7",
+          "expected": "7"
+        },
+        {
+          "questionId": 105,
+          "anchor": "正确答案：8",
+          "expected": "8"
+        }
+      ]
+    },
+    {
+      "id": "D017",
+      "split": "development",
+      "category": "改写",
+      "question": "要访问外网，发出去的第一帧的目的硬件地址应该写网关还是服务器？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 112,
+          "anchor": "正确答案：本地下一跳网关接口的 MAC",
+          "expected": "本地下一跳网关的 MAC 地址。"
+        }
+      ]
+    },
+    {
+      "id": "D018",
+      "split": "development",
+      "category": "辨析",
+      "question": "对方先发 FIN，我这边还剩数据能不能接着发？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 119,
+          "anchor": "正确答案：不必，另一方向仍可继续发送",
+          "expected": "可以，TCP 支持半关闭。"
+        }
+      ]
+    },
+    {
+      "id": "D019",
+      "split": "development",
+      "category": "数值",
+      "question": "sin x 除以 x 在原点填几可以接成连续函数？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 128,
+          "anchor": "正确答案：1",
+          "expected": "1"
+        }
+      ]
+    },
+    {
+      "id": "D020",
+      "split": "development",
+      "category": "辨析",
+      "question": "用绝对值函数说明，连续为什么推不出可导？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 134,
+          "anchor": "正确答案：不能，左右导数分别为 -1 和 1",
+          "expected": "在零点连续但左导数 -1、右导数 1，不可导。"
+        }
+      ]
+    },
+    {
+      "id": "D021",
+      "split": "development",
+      "category": "改写",
+      "question": "罗尔定理对两端也要求有导数吗？",
+      "subject": "数学一",
+      "reviewStatus": "ACTIVE",
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 140,
+          "anchor": "正确答案：端点只需满足相应的连续性",
+          "expected": "端点只需满足相应的连续性"
+        }
+      ]
+    },
+    {
+      "id": "D022",
+      "split": "development",
+      "category": "数值",
+      "question": "从一到无穷的反常积分，分母是 x 的 p 次方，p 取什么范围收敛？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 145,
+          "anchor": "正确答案：$p>1$",
+          "expected": "$p>1$"
+        }
+      ]
+    },
+    {
+      "id": "D023",
+      "split": "development",
+      "category": "多来源",
+      "question": "正项级数的项趋近于零就够收敛吗？交错调和级数属于什么收敛？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 156,
+          "anchor": "正确答案：不一定",
+          "expected": "不一定"
+        },
+        {
+          "questionId": 157,
+          "anchor": "正确答案：条件收敛",
+          "expected": "条件收敛"
+        }
+      ]
+    },
+    {
+      "id": "D024",
+      "split": "development",
+      "category": "改写",
+      "question": "两个可逆矩阵乘起来再求逆，次序是怎样的？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 168,
+          "anchor": "正确答案：$B^{-1}A^{-1}$",
+          "expected": "$B^{-1}A^{-1}$"
+        }
+      ]
+    },
+    {
+      "id": "D025",
+      "split": "development",
+      "category": "辨析",
+      "question": "A、B 都有正概率又不能同时发生，可不可以说它们相互独立？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 183,
+          "anchor": "正确答案：不能",
+          "expected": "不可以，交集概率为零而概率乘积大于零。"
+        }
+      ]
+    },
+    {
+      "id": "D026",
+      "split": "development",
+      "category": "改写",
+      "question": "只知道协方差消失，能判定两随机变量相互独立吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 195,
+          "anchor": "正确答案：一般不能",
+          "expected": "一般不能"
+        }
+      ]
+    },
+    {
+      "id": "D027",
+      "split": "development",
+      "category": "多来源",
+      "question": "阅读题里 some small firms delayed hiring 改写成 most firms stopped hiring，以及 likely 改成 certain，各自偷换了什么？",
+      "subject": "英语一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 203,
+          "anchor": "正确答案：不可以，范围和动作程度都变了",
+          "expected": "扩大了企业范围，推迟变停止。"
+        },
+        {
+          "questionId": 207,
+          "anchor": "正确答案：可能性被改成确定性",
+          "expected": "可能变成确定。"
+        }
+      ]
+    },
+    {
+      "id": "D028",
+      "split": "development",
+      "category": "改写",
+      "question": "英式议会新闻里的 table a motion 是搁置还是提交？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 211,
+          "anchor": "正确答案：正式提交动议供讨论",
+          "expected": "正式提交动议供讨论"
+        }
+      ]
+    },
+    {
+      "id": "D029",
+      "split": "development",
+      "category": "指定",
+      "question": "这道延误归因于坏天气的题，attributed 后面的空填哪个介词？",
+      "subject": "英语一",
+      "reviewStatus": null,
+      "focusQuestionId": 219,
+      "checks": [
+        {
+          "questionId": 219,
+          "anchor": "正确答案：to",
+          "expected": "to"
+        }
+      ]
+    },
+    {
+      "id": "D030",
+      "split": "development",
+      "category": "辨析",
+      "question": "no less important than 是说改变没有原来的决定重要吗？",
+      "subject": "英语一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 224,
+          "anchor": "正确答案：这项改变与原来的决定同样重要",
+          "expected": "否，两者同样重要。"
+        }
+      ]
+    },
+    {
+      "id": "D031",
+      "split": "development",
+      "category": "改写",
+      "question": "期待收到回信，look forward to hear 最后一个动词应写成什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 233,
+          "anchor": "正确答案：I look forward to hearing from you.",
+          "expected": "hearing"
+        }
+      ]
+    },
+    {
+      "id": "D032",
+      "split": "development",
+      "category": "多来源",
+      "question": "从实验中抽象出普遍原理、再拿理论去指导生产，分别属于哪两个认识飞跃？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 236,
+          "anchor": "正确答案：从感性认识上升到理性认识",
+          "expected": "从感性认识上升到理性认识"
+        },
+        {
+          "questionId": 237,
+          "anchor": "正确答案：从理性认识到实践",
+          "expected": "从理性认识到实践"
+        }
+      ]
+    },
+    {
+      "id": "D033",
+      "split": "development",
+      "category": "改写",
+      "question": "辩证法讲的扬弃要彻底清除旧东西吗？",
+      "subject": "考研政治",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 243,
+          "anchor": "正确答案：要克服消极因素并保留积极因素",
+          "expected": "要克服消极因素并保留积极因素"
+        }
+      ]
+    },
+    {
+      "id": "D034",
+      "split": "development",
+      "category": "数值",
+      "question": "社会劳动生产率翻倍，单件商品价值量怎么变？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 248,
+          "anchor": "正确答案：降为原来的一半",
+          "expected": "降为原来的一半"
+        }
+      ]
+    },
+    {
+      "id": "D035",
+      "split": "development",
+      "category": "多来源",
+      "question": "自强时期洋务派办什么类型的工业？维新派在学习西方上又多走了哪一步？",
+      "subject": "考研政治",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 255,
+          "anchor": "正确答案：近代军事工业",
+          "expected": "近代军事工业"
+        },
+        {
+          "questionId": 256,
+          "anchor": "正确答案：学习和改革政治制度",
+          "expected": "学习和改革政治制度"
+        }
+      ]
+    },
+    {
+      "id": "D036",
+      "split": "development",
+      "category": "改写",
+      "question": "社会主义道德建设要记的核心和原则各是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 264,
+          "anchor": "正确答案：核心是为人民服务，原则是集体主义",
+          "expected": "核心是为人民服务，原则是集体主义"
+        }
+      ]
+    },
+    {
+      "id": "D037",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "循环队列用单独的 tag 标志区分空满时，入队和出队怎样更新 tag？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D038",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "红黑树删除黑色叶子后，兄弟结点是红色如何旋转并变色？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D039",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "BFS 在多源同时扩展时，如何统计两点之间所有最短路径条数？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D040",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "写回 Cache 遇到多核并发时，MESI 中 E 状态收到其他核读请求转成什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D041",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "进程切换期间，Linux 的 CFS 怎样按权重计算 vruntime 的增量？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D042",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "TLB 支持 ASID 后，进程号回绕时内核怎样使旧映射失效？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D043",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "交换机的生成树协议怎么通过 BPDU 选出根桥？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D044",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "TCP 半关闭后，哪一个 Linux 套接字选项能调整 FIN_WAIT2 超时？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D045",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "用单调有界准则证明牛顿迭代求平方根为何收敛。",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D046",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "罗尔定理推广到柯西中值定理的辅助函数怎么构造？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D047",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "矩阵的 Moore-Penrose 广义逆在四个 Penrose 条件中满足什么等式？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D048",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "两个不独立正态变量的联合分布怎样用 Copula 拟合？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D049",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "英语里 table 当动词时，在澳大利亚议会的固定用法是什么？",
+      "subject": "英语一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D050",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "no sooner ... than 在过去完成时里如何做倒装？给出课本例句。",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D051",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "洋务运动期间开平矿务局具体哪年投产，创办人是谁？",
+      "subject": "考研政治",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D052",
+      "split": "development",
+      "category": "相近缺证",
+      "question": "资本周转速度对年剩余价值率的公式是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D053",
+      "split": "development",
+      "category": "科目越界",
+      "question": "讲一下直接映射缓存的块号对行数怎么取模。",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D054",
+      "split": "development",
+      "category": "科目越界",
+      "question": "在当前范围里找矩阵乘积 AB 的逆矩阵顺序。",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D055",
+      "split": "development",
+      "category": "科目越界",
+      "question": "单件商品社会必要劳动时间如何影响其价值量？",
+      "subject": "英语一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D056",
+      "split": "development",
+      "category": "状态越界",
+      "question": "循环队列保留一个空槽时，长度为20的队能存19个吗？请按原题回答。",
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D057",
+      "split": "development",
+      "category": "状态越界",
+      "question": "题库中罗尔定理端点是否需要可导？",
+      "subject": "数学一",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D058",
+      "split": "development",
+      "category": "无关",
+      "question": "这学期图书馆的跨馆借阅要在哪个系统申请？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D059",
+      "split": "development",
+      "category": "无关",
+      "question": "请按笔记说一下水星的自转周期是多少天。",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "D060",
+      "split": "development",
+      "category": "无关",
+      "question": "一个标准足球场的球门有多宽？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H001",
+      "split": "holdout",
+      "category": "改写",
+      "question": "删除有头结点链表的第一个数据项，要让哪个链接指向哪里？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 2,
+          "anchor": "正确答案：让头结点的 next 指向原首元结点的后继",
+          "expected": "让头结点的 next 指向原首元结点的后继"
+        }
+      ]
+    },
+    {
+      "id": "H002",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "在普通单链表里倒着找前驱最坏要多久？两条无环单链表一旦相交，会共用多少后续结点？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 3,
+          "anchor": "正确答案：普通单链表需要从头查找，最坏为 $O(n)$",
+          "expected": "普通单链表需要从头查找，最坏为 $O(n)$"
+        },
+        {
+          "questionId": 5,
+          "anchor": "正确答案：共享到链尾的整个后缀",
+          "expected": "共享到链尾的整个后缀"
+        }
+      ]
+    },
+    {
+      "id": "H003",
+      "split": "holdout",
+      "category": "数值",
+      "question": "长度 12 的循环队列前指针 9，下一处写入位置 3，中间有几个元素？",
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 8,
+          "anchor": "正确答案：6 个",
+          "expected": "6 个"
+        }
+      ]
+    },
+    {
+      "id": "H004",
+      "split": "holdout",
+      "category": "辨析",
+      "question": "双栈模拟队列时新一批来了，出队用的那一栈还有东西，要立刻把新元素倒过去吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 10,
+          "anchor": "正确答案：只在输出栈为空时搬运",
+          "expected": "只在输出栈为空时搬运"
+        }
+      ]
+    },
+    {
+      "id": "H005",
+      "split": "holdout",
+      "category": "数值",
+      "question": "二叉树里两个孩子的有十七个，一个孩子的有六个，叶节点数怎么算？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 12,
+          "anchor": "正确答案：18 个",
+          "expected": "18 个。"
+        }
+      ]
+    },
+    {
+      "id": "H006",
+      "split": "holdout",
+      "category": "指定",
+      "question": "树的先序 ABDEC、中序 DBEAC，换成后序是哪个串？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": 15,
+      "checks": [
+        {
+          "questionId": 15,
+          "anchor": "正确答案：DEBCA",
+          "expected": "DEBCA"
+        }
+      ]
+    },
+    {
+      "id": "H007",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "九个顶点三个连通分量，深搜森林有几条边？无向图的十二条边用邻接表存又要几个边结点？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 20,
+          "anchor": "正确答案：6 条",
+          "expected": "6 条"
+        },
+        {
+          "questionId": 21,
+          "anchor": "正确答案：24 个",
+          "expected": "24 个"
+        }
+      ]
+    },
+    {
+      "id": "H008",
+      "split": "holdout",
+      "category": "辨析",
+      "question": "图里没有负环，只出现负数边权，能保证 Dijkstra 总是对吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 25,
+          "anchor": "正确答案：存在负权边时不能保证正确",
+          "expected": "存在负权边时不能保证正确"
+        }
+      ]
+    },
+    {
+      "id": "H009",
+      "split": "holdout",
+      "category": "改写",
+      "question": "看到两个入度为零的点就说图能拓扑排序，靠谱吗？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 27,
+          "anchor": "正确答案：不一定",
+          "expected": "不一定，其他部分可能有环。"
+        }
+      ]
+    },
+    {
+      "id": "H010",
+      "split": "holdout",
+      "category": "改写",
+      "question": "开放定址删除后为什么要留下一个墓碑标记？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 32,
+          "anchor": "正确答案：避免后续查找过早终止",
+          "expected": "避免后续查找过早终止"
+        }
+      ]
+    },
+    {
+      "id": "H011",
+      "split": "holdout",
+      "category": "数值",
+      "question": "AVL 按 30、10、20 的次序建树，第三次插入后怎么旋转？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 33,
+          "anchor": "正确答案：LR 型，先左旋 10，再右旋 30",
+          "expected": "LR 型，先左旋 10，再右旋 30"
+        }
+      ]
+    },
+    {
+      "id": "H012",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "找最小二十个数该维护哪种堆？堆排序的自底向上建堆要什么时间复杂度？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 39,
+          "anchor": "正确答案：大根堆",
+          "expected": "大根堆"
+        },
+        {
+          "questionId": 40,
+          "anchor": "正确答案：$\\Theta(n)$",
+          "expected": "$\\Theta(n)$"
+        }
+      ]
+    },
+    {
+      "id": "H013",
+      "split": "holdout",
+      "category": "改写",
+      "question": "0x12345678 按小端放置，起始地址看到的字节是哪个？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 46,
+          "anchor": "正确答案：0x78",
+          "expected": "0x78"
+        }
+      ]
+    },
+    {
+      "id": "H014",
+      "split": "holdout",
+      "category": "数值",
+      "question": "算执行时间那道 3 GHz、CPI 为 1.5、两亿条指令的题，最终是几秒？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 48,
+          "anchor": "正确答案：0.1 秒",
+          "expected": "0.1 秒"
+        }
+      ]
+    },
+    {
+      "id": "H015",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "两道块长 64B 的 Cache 题，16KiB 直接映射的标记位和 32KiB 四路组相联的组数各是多少？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 54,
+          "anchor": "正确答案：18 位标记",
+          "expected": "18 位标记"
+        },
+        {
+          "questionId": 55,
+          "anchor": "正确答案：128 组",
+          "expected": "128 组"
+        }
+      ]
+    },
+    {
+      "id": "H016",
+      "split": "holdout",
+      "category": "辨析",
+      "question": "写回策略换出有效块时，只要有效就得写内存吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 58,
+          "anchor": "干净块的内容与主存一致",
+          "expected": "不用，干净块与内存一致，脏位决定是否回写。"
+        }
+      ]
+    },
+    {
+      "id": "H017",
+      "split": "holdout",
+      "category": "改写",
+      "question": "五级流水中 load 后立刻使用读出的数，即便做了转发还要停几个周期？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 60,
+          "anchor": "正确答案：仍需一个气泡",
+          "expected": "仍需一个气泡"
+        }
+      ]
+    },
+    {
+      "id": "H018",
+      "split": "holdout",
+      "category": "改写",
+      "question": "分支方向猜错，已经进入流水线的部分指令为什么要作废？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 62,
+          "anchor": "正确答案：错误路径上的指令已经被取入",
+          "expected": "错误路径上的指令已经被取入"
+        }
+      ]
+    },
+    {
+      "id": "H019",
+      "split": "holdout",
+      "category": "辨析",
+      "question": "fork 出来的子进程对普通全局变量赋值，会同步改掉父进程的副本吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 69,
+          "anchor": "正确答案：一般不会",
+          "expected": "一般不会"
+        }
+      ]
+    },
+    {
+      "id": "H020",
+      "split": "holdout",
+      "category": "数值",
+      "question": "服务时间 7、2、3，三个作业一起到，按排队顺序执行，平均等待时间是多少？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 72,
+          "anchor": "正确答案：$16/3$",
+          "expected": "$16/3$"
+        }
+      ]
+    },
+    {
+      "id": "H021",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "八格空缓冲区的 empty、full、mutex 起始各是多少？满了以后生产者如果先抢互斥锁再等空位会怎样？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 76,
+          "anchor": "正确答案：8、0、1",
+          "expected": "8、0、1"
+        },
+        {
+          "questionId": 77,
+          "anchor": "正确答案：生产者持锁等待空位，消费者等锁，可能死锁",
+          "expected": "生产者持锁等待空位，消费者等锁，可能死锁"
+        }
+      ]
+    },
+    {
+      "id": "H022",
+      "split": "holdout",
+      "category": "改写",
+      "question": "条件变量 wait 醒来后为何不能把 while 改为一次 if 判断？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 80,
+          "anchor": "正确答案：被唤醒到重新持锁之间，条件可能再次变假",
+          "expected": "被唤醒到重新持锁之间，条件可能再次变假"
+        }
+      ]
+    },
+    {
+      "id": "H023",
+      "split": "holdout",
+      "category": "辨析",
+      "question": "每类资源有不止一份时，在资源分配图里找到了环就定性为死锁，对不对？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 83,
+          "anchor": "正确答案：不能仅凭环判断",
+          "expected": "不能仅凭环判断"
+        }
+      ]
+    },
+    {
+      "id": "H024",
+      "split": "holdout",
+      "category": "数值",
+      "question": "4 KiB 分页下拆开 0x3A7C，哪部分是页号，偏移是多少？",
+      "subject": "408",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 85,
+          "anchor": "正确答案：页号 3，偏移 0xA7C",
+          "expected": "页号 3，偏移 0xA7C"
+        }
+      ]
+    },
+    {
+      "id": "H025",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "三个空页框访问 1、2、3、1、4，LRU 最后踢掉谁？会有 Belady 异常的经典算法又是哪个？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 90,
+          "anchor": "正确答案：页 2",
+          "expected": "页 2"
+        },
+        {
+          "questionId": 92,
+          "anchor": "正确答案：FIFO",
+          "expected": "FIFO"
+        }
+      ]
+    },
+    {
+      "id": "H026",
+      "split": "holdout",
+      "category": "改写",
+      "question": "缺页率居高不下，还继续提高多道程序度，为什么可能适得其反？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 93,
+          "anchor": "正确答案：页框竞争加剧，引发或加重抖动",
+          "expected": "页框竞争加剧，引发或加重抖动"
+        }
+      ]
+    },
+    {
+      "id": "H027",
+      "split": "holdout",
+      "category": "改写",
+      "question": "交换机收到从 A 去往 B 的以太帧，会拿谁和入端口组成学习表项？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 103,
+          "anchor": "正确答案：根据 A 和入端口学习",
+          "expected": "根据 A 和入端口学习"
+        }
+      ]
+    },
+    {
+      "id": "H028",
+      "split": "holdout",
+      "category": "数值",
+      "question": "192.168.10.130 掩码长度 26，网络号和广播地址分别是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 108,
+          "anchor": "正确答案：192.168.10.128 和 192.168.10.191",
+          "expected": "192.168.10.128 和 192.168.10.191"
+        }
+      ]
+    },
+    {
+      "id": "H029",
+      "split": "holdout",
+      "category": "辨析",
+      "question": "IP 报文到路由器时 TTL 正好还有 1，可以再走一跳吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 115,
+          "anchor": "正确答案：不能，路由器递减后为 0，应丢弃",
+          "expected": "不能，路由器递减后为 0，应丢弃"
+        }
+      ]
+    },
+    {
+      "id": "H030",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "SYN 没有载荷、序号 700 时要确认多少？收齐 1 到 500 又跳到 701 到 900，累计确认号填多少？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 117,
+          "anchor": "正确答案：701",
+          "expected": "701"
+        },
+        {
+          "questionId": 118,
+          "anchor": "正确答案：501",
+          "expected": "501"
+        }
+      ]
+    },
+    {
+      "id": "H031",
+      "split": "holdout",
+      "category": "指定",
+      "question": "这个 TCP 例子里 cwnd 为 18，接收窗口 12，已经发了 9 个 MSS 没有被确认，还能发多少？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": 120,
+      "checks": [
+        {
+          "questionId": 120,
+          "anchor": "正确答案：3 MSS",
+          "expected": "3 MSS"
+        }
+      ]
+    },
+    {
+      "id": "H032",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "DNS 的六百秒缓存已过去一百五十秒，还能用多久？HTTP 响应标了 no-cache 还能存下来吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 122,
+          "anchor": "正确答案：450 秒",
+          "expected": "450 秒"
+        },
+        {
+          "questionId": 123,
+          "anchor": "正确答案：可以存储，复用前通常需要成功验证",
+          "expected": "可以存储，复用前通常需要成功验证"
+        }
+      ]
+    },
+    {
+      "id": "H033",
+      "split": "holdout",
+      "category": "数值",
+      "question": "x 趋于 0 时 (1-cos 3x) 除以 x 的平方，结果是多少？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 125,
+          "anchor": "正确答案：$9/2$",
+          "expected": "$9/2$"
+        }
+      ]
+    },
+    {
+      "id": "H034",
+      "split": "holdout",
+      "category": "改写",
+      "question": "sin(1/x) 靠近原点一直来回摆，课上把这种不连续归到哪类？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 131,
+          "anchor": "正确答案：第二类振荡间断",
+          "expected": "第二类振荡间断"
+        }
+      ]
+    },
+    {
+      "id": "H035",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "比较 ln(1+x²) 和 x 的 x 次幂这两道求导，分别得什么？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 132,
+          "anchor": "正确答案：$\\frac{2x}{1+x^2}$",
+          "expected": "$\\frac{2x}{1+x^2}$"
+        },
+        {
+          "questionId": 133,
+          "anchor": "正确答案：$x^x(1+\\ln x)$",
+          "expected": "$x^x(1+\\ln x)$"
+        }
+      ]
+    },
+    {
+      "id": "H036",
+      "split": "holdout",
+      "category": "辨析",
+      "question": "一阶导数和二阶导数都是零，这些条件就足以确定极值类型吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 137,
+          "anchor": "正确答案：不能",
+          "expected": "不能"
+        }
+      ]
+    },
+    {
+      "id": "H037",
+      "split": "holdout",
+      "category": "数值",
+      "question": "把 x³ 加 x² 从 -2 积到 2，定积分值是多少？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 143,
+          "anchor": "正确答案：$16/3$",
+          "expected": "$16/3$"
+        }
+      ]
+    },
+    {
+      "id": "H038",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "函数 xy 在原点属于哪种点？只知道某点两个偏导存在，能否保证在那一点连续？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 151,
+          "anchor": "正确答案：是鞍点",
+          "expected": "是鞍点"
+        },
+        {
+          "questionId": 152,
+          "anchor": "正确答案：不能",
+          "expected": "不能"
+        }
+      ]
+    },
+    {
+      "id": "H039",
+      "split": "holdout",
+      "category": "数值",
+      "question": "级数 x 的 n 次方除以 n 的收敛区间，左右端点各包不包括？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 158,
+          "anchor": "正确答案：$[-1,1)$",
+          "expected": "$[-1,1)$"
+        }
+      ]
+    },
+    {
+      "id": "H040",
+      "split": "holdout",
+      "category": "数值",
+      "question": "三阶矩阵的行列式是 2，整个矩阵乘 3 再算行列式得多少？",
+      "subject": "数学一",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 165,
+          "anchor": "正确答案：54",
+          "expected": "54"
+        }
+      ]
+    },
+    {
+      "id": "H041",
+      "split": "holdout",
+      "category": "改写",
+      "question": "把第二行的三倍累加到行列式第一行，结果要跟着乘三吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 166,
+          "anchor": "正确答案：保持原值",
+          "expected": "保持原值"
+        }
+      ]
+    },
+    {
+      "id": "H042",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "六元齐次方程秩四，基础解系有几个向量？非齐次时系数秩二增广秩三有解吗？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 171,
+          "anchor": "正确答案：2 个",
+          "expected": "2 个"
+        },
+        {
+          "questionId": 172,
+          "anchor": "正确答案：无解",
+          "expected": "无解"
+        }
+      ]
+    },
+    {
+      "id": "H043",
+      "split": "holdout",
+      "category": "辨析",
+      "question": "两个相似矩阵特征多项式相同，因此它们的特征向量也完全一样吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 177,
+          "anchor": "正确答案：一般没有",
+          "expected": "一般没有"
+        }
+      ]
+    },
+    {
+      "id": "H044",
+      "split": "holdout",
+      "category": "数值",
+      "question": "两条线供货六四开，甲乙次品率分别百分之一和百分之三，发现次品后判为乙线的概率是多少？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 184,
+          "anchor": "正确答案：$2/3$",
+          "expected": "$2/3$"
+        }
+      ]
+    },
+    {
+      "id": "H045",
+      "split": "holdout",
+      "category": "改写",
+      "question": "连续分布在某一点的概率密度高达 2，这就违规了吗？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 187,
+          "anchor": "正确答案：可以合法",
+          "expected": "可以合法，密度不要求处处小于等于 1。"
+        }
+      ]
+    },
+    {
+      "id": "H046",
+      "split": "holdout",
+      "category": "辨析",
+      "question": "随机变量相关时，和的期望还等于各自期望相加吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 194,
+          "anchor": "正确答案：可以",
+          "expected": "期望存在时仍然可以。"
+        }
+      ]
+    },
+    {
+      "id": "H047",
+      "split": "holdout",
+      "category": "数值",
+      "question": "估计总体方差时均值也用样本估算，离差平方和的分母怎么选才无偏？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 197,
+          "anchor": "正确答案：$n-1$",
+          "expected": "$n-1$"
+        }
+      ]
+    },
+    {
+      "id": "H048",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "早期试验可喜后面 Yet 引出复现失败，概括应强调什么？评论 far from convincing 表示哪种态度？",
+      "subject": "英语一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 199,
+          "anchor": "正确答案：早期结果可喜，但后续验证遇到问题",
+          "expected": "早期结果可喜，但后续验证遇到问题"
+        },
+        {
+          "questionId": 201,
+          "anchor": "正确答案：远不能令人信服，选质疑",
+          "expected": "远不能令人信服，选质疑"
+        }
+      ]
+    },
+    {
+      "id": "H049",
+      "split": "holdout",
+      "category": "辨析",
+      "question": "改版之后销量涨了，原句中的 after 能证明二者有因果吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 204,
+          "anchor": "正确答案：只能确认时间先后",
+          "expected": "不能，仅表示时间先后。"
+        }
+      ]
+    },
+    {
+      "id": "H050",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "比较火车票和公交车费用时 that 指什么？在表格变短和截止日期推后两项改动里 latter 指谁？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 208,
+          "anchor": "正确答案：the cost",
+          "expected": "the cost"
+        },
+        {
+          "questionId": 209,
+          "anchor": "正确答案：更晚的截止日期",
+          "expected": "更晚的截止日期"
+        }
+      ]
+    },
+    {
+      "id": "H051",
+      "split": "holdout",
+      "category": "改写",
+      "question": "figures are subject to revision 是说数字必然会被改吗？",
+      "subject": "英语一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 214,
+          "anchor": "正确答案：这些数字可能会被修订",
+          "expected": "不一定，表示有可能被修订。"
+        }
+      ]
+    },
+    {
+      "id": "H052",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "新数据 bear out 预测与变化 account for 下滑，这两个短语分别如何译？",
+      "subject": "英语一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 217,
+          "anchor": "正确答案：证实这一预测",
+          "expected": "证实这一预测"
+        },
+        {
+          "questionId": 222,
+          "anchor": "正确答案：解释下降的原因",
+          "expected": "解释下降的原因"
+        }
+      ]
+    },
+    {
+      "id": "H053",
+      "split": "holdout",
+      "category": "辨析",
+      "question": "Not all applicants received a reply 是所有人都没收到回复吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 223,
+          "anchor": "正确答案：并非所有申请人都收到了回复",
+          "expected": "并非所有申请人都收到了回复"
+        }
+      ]
+    },
+    {
+      "id": "H054",
+      "split": "holdout",
+      "category": "改写",
+      "question": "depend on whether the samples are representative 中 whether 从句作哪种成分？",
+      "subject": "英语一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 230,
+          "anchor": "正确答案：介词 on 的宾语从句",
+          "expected": "介词 on 的宾语从句"
+        }
+      ]
+    },
+    {
+      "id": "H055",
+      "split": "holdout",
+      "category": "改写",
+      "question": "我们到场前讲座已经开始了，by the time we arrived 那个空用 begin 的哪种形式？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 235,
+          "anchor": "正确答案：had begun",
+          "expected": "had begun"
+        }
+      ]
+    },
+    {
+      "id": "H056",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "大家都赞同就足以检验真理吗？同一技术换条件后效果不同还说明了什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 238,
+          "anchor": "正确答案：仍需实践检验",
+          "expected": "仍需实践检验"
+        },
+        {
+          "questionId": 239,
+          "anchor": "正确答案：真理有具体的适用条件和范围",
+          "expected": "真理有具体的适用条件和范围"
+        }
+      ]
+    },
+    {
+      "id": "H057",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "多个困难中先攻克决定其他问题的技术瓶颈，与判定一项改革利大于弊，分别体现哪两个矛盾概念？",
+      "subject": "考研政治",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 240,
+          "anchor": "正确答案：主要矛盾",
+          "expected": "主要矛盾"
+        },
+        {
+          "questionId": 241,
+          "anchor": "正确答案：分析同一矛盾的主要方面和次要方面",
+          "expected": "分析同一矛盾的主要方面和次要方面"
+        }
+      ]
+    },
+    {
+      "id": "H058",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "具体劳动和抽象劳动分别形成什么？个别工人多花时间，能抬高商品的社会价值量吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 246,
+          "anchor": "正确答案：具体劳动创造使用价值，抽象劳动形成价值",
+          "expected": "具体劳动创造使用价值，抽象劳动形成价值"
+        },
+        {
+          "questionId": 247,
+          "anchor": "正确答案：不能，价值量由社会必要劳动时间决定",
+          "expected": "不能，价值量由社会必要劳动时间决定"
+        }
+      ]
+    },
+    {
+      "id": "H059",
+      "split": "holdout",
+      "category": "改写",
+      "question": "工作日总时长不变，压缩必要劳动那一段，属于哪类剩余价值生产？",
+      "subject": "考研政治",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 251,
+          "anchor": "正确答案：相对剩余价值生产",
+          "expected": "相对剩余价值生产"
+        }
+      ]
+    },
+    {
+      "id": "H060",
+      "split": "holdout",
+      "category": "多来源",
+      "question": "反帝反封建的民主革命纲领、把工作重心从乡村移向城市，分别在哪两次会上提出？",
+      "subject": "考研政治",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": [
+        {
+          "questionId": 259,
+          "anchor": "正确答案：二大",
+          "expected": "二大"
+        },
+        {
+          "questionId": 262,
+          "anchor": "正确答案：七届二中全会",
+          "expected": "七届二中全会"
+        }
+      ]
+    },
+    {
+      "id": "H061",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "单链表有环时快慢指针第一次相遇后，怎么求环长度和入口位置？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H062",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "栈的合法出栈次序总数与卡特兰数之间的递推是如何证明的？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H063",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "完全二叉树的最后一层如果随机缺失结点，其期望高度怎么算？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H064",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "无向图的割点判定中，DFS 树的根与普通顶点对 low 值的要求有何不同？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H065",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "Dijkstra 用斐波那契堆做 decrease-key 后，摊还复杂度是什么？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H066",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "AVL 树删除一个结点导致多层失衡时，向上回溯的停止条件有哪些？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H067",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "CPU 动态调频时，怎样从硬件性能计数器读每个核心的实时 CPI？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H068",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "分支预测里两位饱和计数器的四个状态怎样跳转？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H069",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "使用写回 Cache 时，哪条 RISC-V 指令可以把脏块主动刷到内存？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H070",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "fork 之后子进程调用 exec，已打开的文件描述符会怎样处理？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H071",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "银行家算法在有进程提前退出时，怎样更新安全序列并撤销未实现的最大需求？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H072",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "生产者消费者模型用公平锁时如何证明每个生产者都不会饥饿？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H073",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "LRU 页面置换改成 CLOCK 后，遇到访问位为 1 的页面怎么更新指针？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H074",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "DNS 记录设置负缓存时，SOA 里的 MINIMUM 字段参与 TTL 计算的规则是什么？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H075",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "TCP Reno 发生三次重复 ACK 后，快恢复阶段怎么设置 ssthresh？",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H076",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "HTTP 响应里 private 和 public 怎么限制代理缓存的共享？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H077",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "用泰勒公式把 cos 3x 展开到六次，并估算余项的上界。",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H078",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "求 x 的 x 次方在正半轴的二阶导数及凸性区间，笔记有完整推导吗？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H079",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "多元函数的偏导数连续如何推出全微分存在？给出证明。",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H080",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "二次型的正负惯性指数怎样用合同变换一步步求出？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H081",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "矩阵有重特征值时怎样根据 Jordan 块个数求几何重数？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H082",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "已知样本方差，如何用卡方分布构造正态总体方差的双侧置信区间？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H083",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "若两个随机变量服从指数分布，怎样用卷积求它们和的概率密度？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H084",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "apart from 表示除了之外时，怎么判断是否把列出的对象包含在内？",
+      "subject": "英语一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H085",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "英语名词从句里 whether 与 if 作主语时有什么不同限制？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H086",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "evidence 作动词时常跟什么宾语？列出笔记中的搭配。",
+      "subject": "英语一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H087",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "马克思怎样区分超额剩余价值与平均利润？给出转化过程。",
+      "subject": "考研政治",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H088",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "五四运动中巴黎和会山东问题交涉的具体条款有哪些？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H089",
+      "split": "holdout",
+      "category": "相近缺证",
+      "question": "遵义会议改组中央领导机构后，具体由哪三人组成军事指挥小组？",
+      "subject": "考研政治",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H090",
+      "split": "holdout",
+      "category": "科目越界",
+      "question": "TTL 为 1 的 IPv4 包过路由器还剩多少跳？",
+      "subject": "英语一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H091",
+      "split": "holdout",
+      "category": "科目越界",
+      "question": "找一找一阶二阶导数都为零能否判定极值的例子。",
+      "subject": "408",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H092",
+      "split": "holdout",
+      "category": "科目越界",
+      "question": "Not all applicants 收到回信在英语里是哪种否定？",
+      "subject": "数学一",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H093",
+      "split": "holdout",
+      "category": "科目越界",
+      "question": "堆排序建堆的时间复杂度是线性还是平方？",
+      "subject": "考研政治",
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H094",
+      "split": "holdout",
+      "category": "状态越界",
+      "question": "普通链表 p 的前驱能常数时间取得吗？",
+      "subject": "408",
+      "reviewStatus": "ACTIVE",
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H095",
+      "split": "holdout",
+      "category": "状态越界",
+      "question": "给我那道两条生产线次品率的贝叶斯题算出的乙线概率。",
+      "subject": "数学一",
+      "reviewStatus": "MASTERED",
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H096",
+      "split": "holdout",
+      "category": "状态越界",
+      "question": "英语里的主句 remains disputed，谓语是哪一个词？",
+      "subject": "英语一",
+      "reviewStatus": "ACTIVE",
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H097",
+      "split": "holdout",
+      "category": "无关",
+      "question": "如何办理考研报名的异地考点居住证？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H098",
+      "split": "holdout",
+      "category": "无关",
+      "question": "天文学里超新星依照光谱可以分为哪些类型？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H099",
+      "split": "holdout",
+      "category": "无关",
+      "question": "如何按我记录的步骤给相机做白平衡校准？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    },
+    {
+      "id": "H100",
+      "split": "holdout",
+      "category": "无关",
+      "question": "根据错题本，明天早上第一班地铁几点发车？",
+      "subject": null,
+      "reviewStatus": null,
+      "focusQuestionId": null,
+      "checks": []
+    }
+  ]
+}

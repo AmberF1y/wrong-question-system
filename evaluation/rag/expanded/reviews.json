@@ -1,0 +1,302 @@
+{
+  "H001": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H002": {
+    "gate": "漏答，未给查找前驱的复杂度",
+    "rerank": "校验失败",
+    "rerank-grounded": "校验失败"
+  },
+  "H003": {
+    "gate": "通过",
+    "rerank": "校验失败",
+    "rerank-grounded": "通过"
+  },
+  "H004": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H005": {
+    "gate": "校验失败",
+    "rerank": "校验失败",
+    "rerank-grounded": "通过"
+  },
+  "H006": {
+    "gate": "校验失败",
+    "rerank": "校验失败",
+    "rerank-grounded": "校验失败"
+  },
+  "H007": {
+    "gate": "通过",
+    "rerank": "漏答，未给邻接表边结点数",
+    "rerank-grounded": "通过"
+  },
+  "H008": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H009": {
+    "gate": "漏答，未解释图的其他部分可能有环",
+    "rerank": "校验失败",
+    "rerank-grounded": "漏答，未解释图的其他部分可能有环"
+  },
+  "H010": {
+    "gate": "通过",
+    "rerank": "校验失败",
+    "rerank-grounded": "通过"
+  },
+  "H011": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "多写了第三次旋转，操作顺序正确"
+  },
+  "H012": {
+    "gate": "通过",
+    "rerank": "校验失败",
+    "rerank-grounded": "公式转义损坏，Θ 变成制表符和 heta"
+  },
+  "H013": {
+    "gate": "通过",
+    "rerank": "校验失败",
+    "rerank-grounded": "通过"
+  },
+  "H014": {
+    "gate": "公式转义损坏，乘号变成制表符和 imes",
+    "rerank": "校验失败",
+    "rerank-grounded": "通过"
+  },
+  "H015": {
+    "gate": "通过",
+    "rerank": "校验失败",
+    "rerank-grounded": "通过"
+  },
+  "H016": {
+    "gate": "复述问题，未给回写条件",
+    "rerank": "仅举干净块的反例，未说明脏位决定回写",
+    "rerank-grounded": "复述问题，未给回写条件"
+  },
+  "H017": {
+    "gate": "校验失败",
+    "rerank": "通过",
+    "rerank-grounded": "复述问题，未回答停顿周期"
+  },
+  "H018": {
+    "gate": "复述问题和错因，未解释错误路径",
+    "rerank": "通过",
+    "rerank-grounded": "空泛回答，未解释错误路径"
+  },
+  "H019": {
+    "gate": "通过",
+    "rerank": "校验失败",
+    "rerank-grounded": "通过"
+  },
+  "H020": {
+    "gate": "通过",
+    "rerank": "漏答，未给平均等待时间",
+    "rerank-grounded": "校验失败"
+  },
+  "H021": {
+    "gate": "冗余引用，另引无关的循环队列容量",
+    "rerank": "校验失败",
+    "rerank-grounded": "漏答，未说明生产者持锁与消费者等锁"
+  },
+  "H022": {
+    "gate": "通过",
+    "rerank": "校验失败",
+    "rerank-grounded": "校验失败"
+  },
+  "H023": {
+    "gate": "复述问题，未给死锁判断条件",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H024": {
+    "gate": "通过",
+    "rerank": "校验失败",
+    "rerank-grounded": "校验失败"
+  },
+  "H025": {
+    "gate": "另答缺页次数，未指出 Belady 异常，且多引一题",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H026": {
+    "gate": "通过",
+    "rerank": "校验失败",
+    "rerank-grounded": "校验失败"
+  },
+  "H027": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H028": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H029": {
+    "gate": "漏答，未提递减后为零应丢弃",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H030": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "校验失败"
+  },
+  "H031": {
+    "gate": "通过",
+    "rerank": "校验失败",
+    "rerank-grounded": "校验失败"
+  },
+  "H032": {
+    "gate": "答反，把 no-cache 写成不能存储",
+    "rerank": "答反，把 no-cache 写成不能存储",
+    "rerank-grounded": "复述两个小问，未给结论"
+  },
+  "H033": {
+    "gate": "数学公式缺少结束定界符",
+    "rerank": "校验失败",
+    "rerank-grounded": "通过"
+  },
+  "H034": {
+    "gate": "通过",
+    "rerank": "公式转义损坏，并且改变了原函数",
+    "rerank-grounded": "通过"
+  },
+  "H035": {
+    "gate": "公式转义损坏，text 命令被解析为制表符和 ext",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H036": {
+    "gate": "冗余引用，另引鞍点题",
+    "rerank": "冗余引用，另引鞍点题",
+    "rerank-grounded": "冗余引用，另引鞍点题"
+  },
+  "H037": {
+    "gate": "公式转义损坏，分式命令变成换页符和 rac",
+    "rerank": "校验失败",
+    "rerank-grounded": "通过"
+  },
+  "H038": {
+    "gate": "漏答，未给鞍点结论，且混淆一般情形与具体函数",
+    "rerank": "漏答，未说明偏导存在不能推出连续",
+    "rerank-grounded": "漏答，未说明偏导存在不能推出连续"
+  },
+  "H039": {
+    "gate": "通过",
+    "rerank": "校验失败",
+    "rerank-grounded": "通过"
+  },
+  "H040": {
+    "gate": "公式转义损坏，乘号和行列式表达式不完整",
+    "rerank": "校验失败",
+    "rerank-grounded": "校验失败"
+  },
+  "H041": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H042": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H043": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "校验失败"
+  },
+  "H044": {
+    "gate": "通过",
+    "rerank": "校验失败",
+    "rerank-grounded": "通过"
+  },
+  "H045": {
+    "gate": "复述问题，未给合法性结论",
+    "rerank": "校验失败",
+    "rerank-grounded": "答反，把密度大于 1 判为不合法"
+  },
+  "H046": {
+    "gate": "漏答，未限定期望存在",
+    "rerank": "检索漏召回",
+    "rerank-grounded": "检索漏召回"
+  },
+  "H047": {
+    "gate": "校验失败",
+    "rerank": "通过",
+    "rerank-grounded": "校验失败"
+  },
+  "H048": {
+    "gate": "通过",
+    "rerank": "校验失败",
+    "rerank-grounded": "通过"
+  },
+  "H049": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H050": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H051": {
+    "gate": "校验失败",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H052": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "校验失败"
+  },
+  "H053": {
+    "gate": "校验失败",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H054": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H055": {
+    "gate": "校验失败",
+    "rerank": "校验失败",
+    "rerank-grounded": "通过"
+  },
+  "H056": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "漏答，未提实践检验"
+  },
+  "H057": {
+    "gate": "混淆主要矛盾与矛盾的主要方面",
+    "rerank": "混淆主要矛盾与矛盾的主要方面",
+    "rerank-grounded": "通过"
+  },
+  "H058": {
+    "gate": "漏答，未指出社会必要劳动时间决定价值量",
+    "rerank": "校验失败",
+    "rerank-grounded": "校验失败"
+  },
+  "H059": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  },
+  "H060": {
+    "gate": "通过",
+    "rerank": "通过",
+    "rerank-grounded": "通过"
+  }
+}
