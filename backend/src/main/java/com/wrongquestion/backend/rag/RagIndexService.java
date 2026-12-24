@@ -224,7 +224,9 @@ public class RagIndexService {
     }
 
     public String fingerprint() {
-        return hash(ai.baseUrl().replaceAll("/+$", "") + "|" + config.embeddingModel());
+        String url = config.localEmbeddingUrl();
+        if (url == null || url.isBlank()) url = ai.baseUrl();
+        return hash(url.replaceAll("/+$", "") + "|" + config.embeddingModel());
     }
 
     public List<Chunk> missing(List<Question> questions) {

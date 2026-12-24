@@ -39,6 +39,14 @@ app:
     embedding-batches-per-request: ${RAG_EMBEDDING_BATCHES:3}
     minimum-similarity: ${RAG_MINIMUM_SIMILARITY:0.45}
     evidence-gate-enabled: ${RAG_EVIDENCE_GATE_ENABLED:false}
+    rerank-enabled: ${RAG_RERANK_ENABLED:false}
+    rerank-model: ${RAG_RERANK_MODEL:}
+    rerank-minimum-score: ${RAG_RERANK_MINIMUM_SCORE:-1.0}
+    rerank-price-per-million: ${RAG_RERANK_PRICE_PER_MILLION:}
+    local-embedding-url: ${RAG_LOCAL_EMBEDDING_URL:}
+    local-rerank-url: ${RAG_LOCAL_RERANK_URL:}
+    grounded-answer-enabled: ${RAG_GROUNDED_ANSWER_ENABLED:false}
+    max-answer-tokens: ${RAG_MAX_ANSWER_TOKENS:4096}
     input-price-per-million: ${RAG_INPUT_PRICE_PER_MILLION:}
     output-price-per-million: ${RAG_OUTPUT_PRICE_PER_MILLION:}
     embedding-price-per-million: ${RAG_EMBEDDING_PRICE_PER_MILLION:}
