@@ -1,0 +1,454 @@
+{
+  "suite" : "dev",
+  "rankSha" : "a557942850c1d557b275c1a616db4bc6bb61f3e7be576953339b7a547fee0533",
+  "chat" : "sha256:626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+  "maxTokens" : 256,
+  "rows" : [ {
+    "id" : "D001",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 530,
+        "outputTokens" : 54,
+        "millis" : 6395
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "REFUSED",
+        "answer" : "",
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : 480,
+        "outputTokens" : 70,
+        "millis" : 5884
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "D002",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "HashMap 允许一个空键，因为同一个键再次写入会覆盖原值。char 的宽度是 8 位。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 329,
+        "outputTokens" : 49,
+        "millis" : 4424
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 306,
+        "output" : 7,
+        "millis" : 1285
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "D003",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "1、3、8、12 这组数的中位数是 7.5[S1]，2、6、11 这组的极差是 9[S2]。",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 493,
+        "outputTokens" : 64,
+        "millis" : 5667
+      },
+      "audit" : {
+        "result" : "UNSUPPORTED",
+        "source" : "LOCAL",
+        "input" : 0,
+        "output" : 0,
+        "millis" : 0
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 5.5 [S1]\n第2问 9 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 440,
+        "outputTokens" : 39,
+        "millis" : 3990
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 366,
+        "output" : 7,
+        "millis" : 1075
+      }
+    }
+  }, {
+    "id" : "D004",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "相关系数不能高于 1 [S1]。所有数据同时加五不影响标准差 [S2]。",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 406,
+        "outputTokens" : 44,
+        "millis" : 4058
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 357,
+        "output" : 8,
+        "millis" : 1278
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 相关系数不能高于 1 [S1]\n第2问 标准差保持不变 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 350,
+        "outputTokens" : 45,
+        "millis" : 4463
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 363,
+        "output" : 7,
+        "millis" : 1315
+      }
+    }
+  }, {
+    "id" : "D005",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "Everyone 应该搭配 is。在 between you and 后面应当使用 me。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 404,
+        "outputTokens" : 45,
+        "millis" : 4309
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 353,
+        "output" : 7,
+        "millis" : 1158
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 Everyone 应当搭配 is。 [S1]\n第2问 between you and 后面选 me。 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 348,
+        "outputTokens" : 50,
+        "millis" : 6376
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 360,
+        "output" : 7,
+        "millis" : 1871
+      }
+    }
+  }, {
+    "id" : "D006",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "good 的比较级是 better。child 的复数是 children。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 379,
+        "outputTokens" : 41,
+        "millis" : 6023
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 325,
+        "output" : 7,
+        "millis" : 1444
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 good 的比较级是 better [S1]\n第2问 child 的复数是 children [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 322,
+        "outputTokens" : 47,
+        "millis" : 5959
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 331,
+        "output" : 7,
+        "millis" : 1391
+      }
+    }
+  }, {
+    "id" : "D007",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 410,
+        "outputTokens" : 41,
+        "millis" : 6048
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "D008",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 389,
+        "outputTokens" : 35,
+        "millis" : 4484
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "D009",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 331,
+        "outputTokens" : 21,
+        "millis" : 2418
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "D010",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 329,
+        "outputTokens" : 21,
+        "millis" : 2796
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "D011",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "If I were you 中填 were 才能表达“假如我是你”。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 330,
+        "outputTokens" : 37,
+        "millis" : 3421
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 293,
+        "output" : 7,
+        "millis" : 895
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "D012",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "rarely 不能理解成“经常”。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 320,
+        "outputTokens" : 31,
+        "millis" : 2866
+      },
+      "audit" : {
+        "result" : "CONTRADICTED",
+        "source" : "MODEL",
+        "input" : 277,
+        "output" : 10,
+        "millis" : 980
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "D013",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "正常 return 前会运行 finally [S1]。关闭虚拟机时可以通过抛出异常强制执行 finally [S1]。",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 332,
+        "outputTokens" : 46,
+        "millis" : 4716
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 306,
+        "output" : 7,
+        "millis" : 1043
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "D014",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答字段不完整或超出限制",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 346,
+        "outputTokens" : 66,
+        "millis" : 5734
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "D015",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "一个类可以实现多个 Java 接口。[S1]\n类加载器在解析接口冲突时，会使用默认的实现。如果存在多个实现，则会抛出异常。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 326,
+        "outputTokens" : 61,
+        "millis" : 7800
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 315,
+        "output" : 7,
+        "millis" : 2398
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "D016",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "D017",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "D018",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  } ]
+}

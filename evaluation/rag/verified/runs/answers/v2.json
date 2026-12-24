@@ -1,0 +1,2037 @@
+{
+  "suite" : "v2",
+  "rankSha" : "58d5d0a48e425e46d5c9a0e686f4f3f951b9e097c18b9fa9e9a6e4af4f2a75bc",
+  "chat" : "sha256:626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+  "maxTokens" : 256,
+  "rows" : [ {
+    "id" : "H001",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "删除有头结点链表的第一个数据项时，应该让头结点的 next 指向原首元结点的后继。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 581,
+        "outputTokens" : 53,
+        "millis" : 3913
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 352,
+        "output" : 7,
+        "millis" : 909
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H002",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "在普通单链表里倒着找前驱最坏要 $O(n)$。[S1]\n两条无环单链表一旦相交，会共用后续结点。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 395,
+        "outputTokens" : 66,
+        "millis" : 5081
+      },
+      "audit" : {
+        "result" : "UNSUPPORTED",
+        "source" : "MODEL",
+        "input" : 383,
+        "output" : 7,
+        "millis" : 850
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 最坏需要 $O(n)$ 的时间。 [S1]\n第2问 共享到链尾的整个后缀。 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 436,
+        "outputTokens" : 53,
+        "millis" : 3535
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 452,
+        "output" : 7,
+        "millis" : 1255
+      }
+    }
+  }, {
+    "id" : "H003",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "6 个。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 397,
+        "outputTokens" : 25,
+        "millis" : 1898
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 347,
+        "output" : 7,
+        "millis" : 1040
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H004",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "只在输出栈为空时搬运。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 372,
+        "outputTokens" : 29,
+        "millis" : 2388
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 327,
+        "output" : 7,
+        "millis" : 846
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H005",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "二叉树里两个孩子的有十七个，一个孩子的有六个，叶节点数为 18 个。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 726,
+        "outputTokens" : 46,
+        "millis" : 3714
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 361,
+        "output" : 7,
+        "millis" : 812
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H006",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 368,
+        "outputTokens" : 26,
+        "millis" : 2127
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H007",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "九个顶点三个连通分量，深搜森林有6条边。无向图的十二条边用邻接表存又要24个边结点。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 488,
+        "outputTokens" : 64,
+        "millis" : 3979
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 457,
+        "output" : 7,
+        "millis" : 1091
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "REFUSED",
+        "answer" : "",
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : 432,
+        "outputTokens" : 41,
+        "millis" : 2892
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H008",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "存在负权边时不能保证正确。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 396,
+        "outputTokens" : 30,
+        "millis" : 1668
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 348,
+        "output" : 8,
+        "millis" : 658
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H009",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "不一定。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 359,
+        "outputTokens" : 23,
+        "millis" : 1492
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 308,
+        "output" : 7,
+        "millis" : 561
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H010",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "开放定址删除后要留下一个墓碑标记是为了避免后续查找过早终止。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 346,
+        "outputTokens" : 40,
+        "millis" : 2027
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 311,
+        "output" : 7,
+        "millis" : 642
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H011",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第三次插入后，AVL 树第三次失衡要做 LR 型调整。先左旋 10，再右旋 30。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 383,
+        "outputTokens" : 52,
+        "millis" : 2652
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 362,
+        "output" : 7,
+        "millis" : 827
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H012",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "找最小二十个数应该维护一个大根堆。堆排序的自底向上建堆的最坏时间复杂度是 $\\Theta(n)$。[S1][S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 463,
+        "outputTokens" : 60,
+        "millis" : 3519
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 423,
+        "output" : 7,
+        "millis" : 861
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 大根堆 [S1]\n第2问 Θ(n) [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 407,
+        "outputTokens" : 40,
+        "millis" : 2761
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 407,
+        "output" : 7,
+        "millis" : 864
+      }
+    }
+  }, {
+    "id" : "H013",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 387,
+        "outputTokens" : 24,
+        "millis" : 1664
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H014",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "0.1 秒。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 391,
+        "outputTokens" : 27,
+        "millis" : 2004
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 344,
+        "output" : 7,
+        "millis" : 900
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H015",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "16 KiB 直接映射的标记位是 18 位，32 KiB 四路组相联的组数是 128 组。[S2],[S1]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 523,
+        "outputTokens" : 67,
+        "millis" : 4908
+      },
+      "audit" : {
+        "result" : "UNSUPPORTED",
+        "source" : "MODEL",
+        "input" : 490,
+        "output" : 7,
+        "millis" : 928
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H016",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "写回策略换出有效块时，只要有效就得写内存。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 352,
+        "outputTokens" : 36,
+        "millis" : 3052
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 314,
+        "output" : 7,
+        "millis" : 828
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H017",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 482,
+        "outputTokens" : 46,
+        "millis" : 3441
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H018",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "错误答案和错误原因。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 355,
+        "outputTokens" : 27,
+        "millis" : 1621
+      },
+      "audit" : {
+        "result" : "UNSUPPORTED",
+        "source" : "MODEL",
+        "input" : 308,
+        "output" : 7,
+        "millis" : 783
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H019",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "一般不会[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 362,
+        "outputTokens" : 22,
+        "millis" : 1732
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 310,
+        "output" : 7,
+        "millis" : 915
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H020",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "16/3[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 474,
+        "outputTokens" : 24,
+        "millis" : 2040
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 321,
+        "output" : 7,
+        "millis" : 847
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H021",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "empty 起始值为 8，full 起始值为 0，mutex 起始值为 1。当缓冲区满时，生产者如果先抢互斥锁再等空位，可能会导致死锁。[S2],[S1]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 506,
+        "outputTokens" : 81,
+        "millis" : 5050
+      },
+      "audit" : {
+        "result" : "UNSUPPORTED",
+        "source" : "MODEL",
+        "input" : 485,
+        "output" : 7,
+        "millis" : 872
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 empty 起始值为 8，full 起始值为 0，mutex 起始值为 1。 [S1]\n第2问 生产者持锁等待空位，消费者等锁，可能死锁。 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 453,
+        "outputTokens" : 80,
+        "millis" : 4892
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 487,
+        "output" : 7,
+        "millis" : 868
+      }
+    }
+  }, {
+    "id" : "H022",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 364,
+        "outputTokens" : 55,
+        "millis" : 3034
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H023",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "不能仅凭环判断。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 358,
+        "outputTokens" : 27,
+        "millis" : 1714
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 313,
+        "output" : 7,
+        "millis" : 722
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H024",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 641,
+        "outputTokens" : 34,
+        "millis" : 3389
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "REFUSED",
+        "answer" : "",
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : 705,
+        "outputTokens" : 51,
+        "millis" : 3890
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H025",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 600,
+        "outputTokens" : 50,
+        "millis" : 4514
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 页 2 [S1]\n第2问 FIFO [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 547,
+        "outputTokens" : 40,
+        "millis" : 2255
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 426,
+        "output" : 7,
+        "millis" : 823
+      }
+    }
+  }, {
+    "id" : "H026",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答字段不完整或超出限制",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 373,
+        "outputTokens" : 71,
+        "millis" : 5252
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H027",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "交换机会拿 A 和入端口组成学习表项。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 379,
+        "outputTokens" : 35,
+        "millis" : 3339
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 333,
+        "output" : 7,
+        "millis" : 763
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H028",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "网络号是 192.168.10.128，广播地址是 192.168.10.191。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 433,
+        "outputTokens" : 59,
+        "millis" : 5024
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 409,
+        "output" : 7,
+        "millis" : 1148
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H029",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "不能，路由器递减后为 0，应丢弃。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 378,
+        "outputTokens" : 35,
+        "millis" : 2902
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 337,
+        "output" : 7,
+        "millis" : 958
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H030",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "SYN 没有载荷、序号 700 时要确认 701；收齐 1 到 500 又跳到 701 到 900，累计确认号填 501。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 628,
+        "outputTokens" : 85,
+        "millis" : 7048
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 492,
+        "output" : 7,
+        "millis" : 1287
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 701 [S1]\n第2问 501 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 578,
+        "outputTokens" : 41,
+        "millis" : 3869
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 451,
+        "output" : 7,
+        "millis" : 1124
+      }
+    }
+  }, {
+    "id" : "H031",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 493,
+        "outputTokens" : 22,
+        "millis" : 2176
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H032",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "DNS 的六百秒缓存已过去一百五十秒，还能用多久？DNS 缓存里某条记录的 TTL 为 600 秒，已缓存 150 秒，无刷新时还剩 450 秒。HTTP 响应标了 no-cache 还能存下来？HTTP 响应带有 Cache-Control: no-cache，是否意味着响应完全不能存储？可以存储，复用前通常需要成功验证。[S1][S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 480,
+        "outputTokens" : 128,
+        "millis" : 9910
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 513,
+        "output" : 7,
+        "millis" : 825
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 还能用 450 秒 [S1]\n第2问 可以存储，复用前通常需要成功验证 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 424,
+        "outputTokens" : 53,
+        "millis" : 2780
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 443,
+        "output" : 7,
+        "millis" : 970
+      }
+    }
+  }, {
+    "id" : "H033",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "$\\lim_{x\\to0}\\frac{1-\\cos 3x}{x^2}=\\frac{9}{2}$. [S1]\n错误原因：只把系数 3 乘了一次。 [S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 485,
+        "outputTokens" : 70,
+        "millis" : 5557
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 380,
+        "output" : 7,
+        "millis" : 654
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H034",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "sin(1/x) 靠近原点一直来回摆，课上把这种不连续归到第二类振荡间断。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 375,
+        "outputTokens" : 51,
+        "millis" : 1002
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 352,
+        "output" : 7,
+        "millis" : 253
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H035",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "[S1] 对于 $y=\\ln(1+x^2)$，求导得 $\\frac{2x}{1+x^2}$。[S2] 对于 $y=x^x$，求导得 $x^x(1+\\ln x)$。",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 473,
+        "outputTokens" : 82,
+        "millis" : 1748
+      },
+      "audit" : {
+        "result" : "UNSUPPORTED",
+        "source" : "MODEL",
+        "input" : 455,
+        "output" : 7,
+        "millis" : 329
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H036",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "一阶导数和二阶导数都是零不足以确定极值类型。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 489,
+        "outputTokens" : 44,
+        "millis" : 992
+      },
+      "audit" : {
+        "result" : "CONTRADICTED",
+        "source" : "MODEL",
+        "input" : 429,
+        "output" : 10,
+        "millis" : 334
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H037",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "$16/3$。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 386,
+        "outputTokens" : 28,
+        "millis" : 619
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 334,
+        "output" : 7,
+        "millis" : 235
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H038",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 581,
+        "outputTokens" : 35,
+        "millis" : 825
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 原点属于鞍点，需要沿两个坐标轴方向的函数值符号不同。 [S1]\n第2问 不能保证在那一点连续，因为偏导只控制沿两个坐标轴方向的变化，沿其他路径趋近仍可能得到不同的极限。 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 528,
+        "outputTokens" : 82,
+        "millis" : 1759
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 455,
+        "output" : 7,
+        "millis" : 309
+      }
+    }
+  }, {
+    "id" : "H039",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "级数 $x$ 的 $n$ 次方除以 $n$ 的收敛区间为 $[-1,1)$，左端点包括，右端点不包括。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 383,
+        "outputTokens" : 61,
+        "millis" : 1169
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 364,
+        "output" : 7,
+        "millis" : 284
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H040",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "错误原因：只提取了一行的公因子。$\\det(3A)=3^3\\det A=27\\times2=54$。\n[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 573,
+        "outputTokens" : 56,
+        "millis" : 1249
+      },
+      "audit" : {
+        "result" : "UNSUPPORTED",
+        "source" : "LOCAL",
+        "input" : 0,
+        "output" : 0,
+        "millis" : 0
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H041",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 453,
+        "outputTokens" : 28,
+        "millis" : 597
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H042",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "六元齐次方程秩四，基础解系包含2个向量。非齐次时系数秩二增广秩三无解。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 481,
+        "outputTokens" : 59,
+        "millis" : 1128
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 441,
+        "output" : 7,
+        "millis" : 308
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 基础解系包含2个向量。 [S1]\n第2问 无解。 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 425,
+        "outputTokens" : 46,
+        "millis" : 978
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 434,
+        "output" : 7,
+        "millis" : 272
+      }
+    }
+  }, {
+    "id" : "H043",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 456,
+        "outputTokens" : 42,
+        "millis" : 894
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H044",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "来自乙线的次品概率是 $2/3$。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 410,
+        "outputTokens" : 35,
+        "millis" : 670
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 365,
+        "output" : 7,
+        "millis" : 258
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H045",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "连续分布在某一点的概率密度高达 2，这就违规了。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 360,
+        "outputTokens" : 35,
+        "millis" : 756
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 320,
+        "output" : 8,
+        "millis" : 261
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H046",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H047",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 488,
+        "outputTokens" : 51,
+        "millis" : 1088
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H048",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "概括应强调早期结果可喜，但后续验证遇到问题。作者把某项计划形容为 “far from convincing” 表示质疑态度。[S1][S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 477,
+        "outputTokens" : 59,
+        "millis" : 1200
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 436,
+        "output" : 7,
+        "millis" : 309
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 早期结果可喜，但后续验证遇到问题 [S1]\n第2问 远不能令人信服，选质疑 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 421,
+        "outputTokens" : 53,
+        "millis" : 1085
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 433,
+        "output" : 7,
+        "millis" : 308
+      }
+    }
+  }, {
+    "id" : "H049",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 352,
+        "outputTokens" : 34,
+        "millis" : 695
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H050",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "that 指代 the cost。latter 指代更晚的截止日期。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 475,
+        "outputTokens" : 47,
+        "millis" : 894
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 421,
+        "output" : 7,
+        "millis" : 304
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 the cost [S1]\n第2问 the later deadline [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 419,
+        "outputTokens" : 40,
+        "millis" : 821
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 415,
+        "output" : 7,
+        "millis" : 869
+      }
+    }
+  }, {
+    "id" : "H051",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "figures are subject to revision 是说数字可能会被修订，但并不意味着数字必然会被改。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 342,
+        "outputTokens" : 41,
+        "millis" : 4560
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 309,
+        "output" : 7,
+        "millis" : 2175
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H052",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "新数据 bear out 预测，应译为‘证实这一预测’。[S2] account for 下滑，应译为‘解释下降的原因’。[S1]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 445,
+        "outputTokens" : 60,
+        "millis" : 7328
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 404,
+        "output" : 7,
+        "millis" : 1059
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H053",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "并非所有申请人都收到了回复。not 的否定范围落在 all 上，表达部分否定，不是所有人都没收到回复。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 333,
+        "outputTokens" : 46,
+        "millis" : 3831
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 305,
+        "output" : 7,
+        "millis" : 1144
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H054",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "whether 从句作介词 on 的宾语从句。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 357,
+        "outputTokens" : 35,
+        "millis" : 4333
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 317,
+        "output" : 7,
+        "millis" : 1565
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H055",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "had begun[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 363,
+        "outputTokens" : 22,
+        "millis" : 4125
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 310,
+        "output" : 7,
+        "millis" : 1294
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H056",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "大家都赞同就不足以检验真理，[S1]。同一项技术在新的适用条件下效果发生变化，说明理解真理时要注意具体的适用条件和范围，[S2]。",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 439,
+        "outputTokens" : 58,
+        "millis" : 7497
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 400,
+        "output" : 7,
+        "millis" : 1307
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 仍需实践检验 [S1]\n第2问 真理有具体的适用条件和范围 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 383,
+        "outputTokens" : 46,
+        "millis" : 6388
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 393,
+        "output" : 7,
+        "millis" : 1311
+      }
+    }
+  }, {
+    "id" : "H057",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "多个困难中先攻克决定其他问题的技术瓶颈，体现的是主要矛盾与次要矛盾的矛盾概念。判定一项改革利大于弊，体现的是同一矛盾的主要方面与次要方面的矛盾概念。[S2],[S1]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 466,
+        "outputTokens" : 68,
+        "millis" : 5609
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 430,
+        "output" : 7,
+        "millis" : 1100
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H058",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "具体劳动形成商品的使用价值，抽象劳动形成商品的价值。个别工人多花时间，不能抬高商品的社会价值量，因为价值量由社会必要劳动时间决定。[S1] [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 547,
+        "outputTokens" : 66,
+        "millis" : 4794
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 423,
+        "output" : 7,
+        "millis" : 812
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 具体劳动创造使用价值，抽象劳动形成价值 [S1]\n第2问 不能，价值量由社会必要劳动时间决定 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 494,
+        "outputTokens" : 55,
+        "millis" : 3091
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 416,
+        "output" : 7,
+        "millis" : 909
+      }
+    }
+  }, {
+    "id" : "H059",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "相对剩余价值生产。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 355,
+        "outputTokens" : 26,
+        "millis" : 2487
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 307,
+        "output" : 7,
+        "millis" : 724
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H060",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "反帝反封建的民主革命纲领在中共二大提出，党的工作重心从乡村移向城市在七届二中全会提出。[S1][S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 459,
+        "outputTokens" : 59,
+        "millis" : 4221
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 419,
+        "output" : 7,
+        "millis" : 1038
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H061",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H062",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H063",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H064",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H065",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H066",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H067",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H068",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H069",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H070",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H071",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 372,
+        "outputTokens" : 147,
+        "millis" : 8190
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H072",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H073",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H074",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H075",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H076",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H077",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H078",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H079",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "多元函数 $f(x,y)$ 在某点两个偏导数连续并不能直接推出该点全微分存在。$f(x,y)$ 的两个偏导数连续仅表明了沿坐标轴方向的变化情况，但不能保证沿其他路径趋近时的极限也存在。因此，偏导数连续只是全微分存在的必要条件之一，而非充分条件。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 573,
+        "outputTokens" : 100,
+        "millis" : 6321
+      },
+      "audit" : {
+        "result" : "UNSUPPORTED",
+        "source" : "MODEL",
+        "input" : 381,
+        "output" : 7,
+        "millis" : 893
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H080",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H081",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H082",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H083",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少实质内容或公式转义错误",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 469,
+        "outputTokens" : 232,
+        "millis" : 13891
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H084",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H085",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 359,
+        "outputTokens" : 52,
+        "millis" : 2913
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H086",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H087",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H088",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H089",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H090",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H091",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H092",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H093",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H094",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H095",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H096",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H097",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H098",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H099",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H100",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  } ]
+}

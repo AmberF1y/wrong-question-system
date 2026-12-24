@@ -1,0 +1,1704 @@
+{
+  "suite" : "test",
+  "rankSha" : "6c807a13b657b6bd6c260513480284f4d53325cbe240283d71dc5896d9f0d79f",
+  "chat" : "sha256:626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+  "maxTokens" : 256,
+  "rows" : [ {
+    "id" : "H001",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "整数 17 除以 5 得 3。Integer 空值拆箱会抛出 NullPointerException。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 421,
+        "outputTokens" : 54,
+        "millis" : 3816
+      },
+      "audit" : {
+        "result" : "CONTRADICTED",
+        "source" : "MODEL",
+        "input" : 379,
+        "output" : 10,
+        "millis" : 809
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 不会，会抛出 NullPointerException [S1]\n第2问 3 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 365,
+        "outputTokens" : 42,
+        "millis" : 2593
+      },
+      "audit" : {
+        "result" : "UNSUPPORTED",
+        "source" : "MODEL",
+        "input" : 370,
+        "output" : 7,
+        "millis" : 567
+      }
+    }
+  }, {
+    "id" : "H002",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "ArrayList 按下标访问的时间复杂度是 O(1)。在 ArrayList 的最前面插入一个值通常要移动全部原有元素。[S1][S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 413,
+        "outputTokens" : 58,
+        "millis" : 3046
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 378,
+        "output" : 7,
+        "millis" : 762
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 O(1) [S1]\n第2问 全部原有元素 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 357,
+        "outputTokens" : 41,
+        "millis" : 2417
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 365,
+        "output" : 7,
+        "millis" : 779
+      }
+    }
+  }, {
+    "id" : "H003",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "调用 Thread.run 会启动新线程。[S1]但是同一个线程实例不能 start 两遍。[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 418,
+        "outputTokens" : 50,
+        "millis" : 3100
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 373,
+        "output" : 7,
+        "millis" : 895
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 调用 Thread.run 会启动新线程，但不会创建新线程。 [S1]\n第2问 同一个 Java Thread 实例不能重复调用 start 方法。 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 364,
+        "outputTokens" : 64,
+        "millis" : 4737
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 392,
+        "output" : 7,
+        "millis" : 974
+      }
+    }
+  }, {
+    "id" : "H004",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "final 引用不能重新指向另一个对象，但 final 修饰的 List 对象仍可向可变列表添加元素。[S2],[S1]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 422,
+        "outputTokens" : 54,
+        "millis" : 4477
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 381,
+        "output" : 7,
+        "millis" : 1321
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 不能重新赋值 [S1]\n第2问 仍可向可变列表添加元素 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 369,
+        "outputTokens" : 47,
+        "millis" : 3739
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 377,
+        "output" : 7,
+        "millis" : 875
+      }
+    }
+  }, {
+    "id" : "H005",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "Java 的 List<Integer> 不是 List<Number> 的子类型。List<?> 可以安全写入非空字符串。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 422,
+        "outputTokens" : 54,
+        "millis" : 1881
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 381,
+        "output" : 7,
+        "millis" : 188
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 不是子类型 [S1]\n第2问 不能直接写入非空字符串 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 366,
+        "outputTokens" : 45,
+        "millis" : 722
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 375,
+        "output" : 7,
+        "millis" : 199
+      }
+    }
+  }, {
+    "id" : "H006",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "String 的 equals 比较的是字符串内容。两个对象引用使用双等号比较的是是否指向同一对象。[S1][S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 389,
+        "outputTokens" : 52,
+        "millis" : 821
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 348,
+        "output" : 7,
+        "millis" : 247
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 字符串内容 [S1]\n第2问 是否指向同一对象 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 332,
+        "outputTokens" : 41,
+        "millis" : 949
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 339,
+        "output" : 7,
+        "millis" : 183
+      }
+    }
+  }, {
+    "id" : "H007",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "依次打开 A 和 B 两个 try 资源后要先关闭 B。同时，捕获父异常和子异常时，子异常的 catch 应排在前面。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 426,
+        "outputTokens" : 66,
+        "millis" : 1056
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 399,
+        "output" : 7,
+        "millis" : 247
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 子异常的 catch 应排在前面 [S1]\n第2问 先关 B [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 370,
+        "outputTokens" : 47,
+        "millis" : 1920
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 383,
+        "output" : 7,
+        "millis" : 837
+      }
+    }
+  }, {
+    "id" : "H008",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "TreeSet 按自然顺序或指定的比较器排序。LinkedHashSet 默认按插入顺序。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 462,
+        "outputTokens" : 48,
+        "millis" : 3076
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 354,
+        "output" : 7,
+        "millis" : 616
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 TreeSet 按自然顺序或指定的比较器排序 [S1]\n第2问 LinkedHashSet 默认按插入顺序 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 409,
+        "outputTokens" : 54,
+        "millis" : 1066
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 360,
+        "output" : 7,
+        "millis" : 219
+      }
+    }
+  }, {
+    "id" : "H009",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 519,
+        "outputTokens" : 79,
+        "millis" : 1409
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 2 [S1]\n第2问 3 [S2]\n第3问 18 [S3]",
+        "citations" : [ "S1", "S2", "S3" ],
+        "errorCode" : null,
+        "inputTokens" : 478,
+        "outputTokens" : 55,
+        "millis" : 1389
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 461,
+        "output" : 7,
+        "millis" : 1317
+      }
+    }
+  }, {
+    "id" : "H010",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "要过滤分组聚合的结果用HAVING子句；在分组之前筛掉原始行用WHERE子句。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 410,
+        "outputTokens" : 52,
+        "millis" : 2499
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 367,
+        "output" : 7,
+        "millis" : 436
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 HAVING [S1]\n第2问 WHERE [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 356,
+        "outputTokens" : 38,
+        "millis" : 1357
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 353,
+        "output" : 7,
+        "millis" : 442
+      }
+    }
+  }, {
+    "id" : "H011",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "UNION 默认留下重复行，而 UNION ALL 不会去重。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 394,
+        "outputTokens" : 42,
+        "millis" : 1502
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 341,
+        "output" : 7,
+        "millis" : 439
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 默认去重 [S1]\n第2问 保留重复记录 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 344,
+        "outputTokens" : 41,
+        "millis" : 1457
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 342,
+        "output" : 7,
+        "millis" : 433
+      }
+    }
+  }, {
+    "id" : "H012",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "查邮箱为空应当用谓词 IS NULL。SQL 里 FALSE AND UNKNOWN 的结果是 FALSE。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 403,
+        "outputTokens" : 48,
+        "millis" : 1653
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 357,
+        "output" : 7,
+        "millis" : 642
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 IS NULL [S1]\n第2问 FALSE [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 347,
+        "outputTokens" : 38,
+        "millis" : 2873
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 348,
+        "output" : 7,
+        "millis" : 808
+      }
+    }
+  }, {
+    "id" : "H013",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "事务要么全成功要么全撤销是原子性性质。提交后即使故障也能恢复是持久性性质。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 405,
+        "outputTokens" : 50,
+        "millis" : 3381
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 362,
+        "output" : 7,
+        "millis" : 964
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 原子性 [S1]\n第2问 持久性 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 349,
+        "outputTokens" : 39,
+        "millis" : 3027
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 358,
+        "output" : 7,
+        "millis" : 448
+      }
+    }
+  }, {
+    "id" : "H014",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 422,
+        "outputTokens" : 44,
+        "millis" : 1586
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 第一范式 [S1]\n第2问 第二范式 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 366,
+        "outputTokens" : 41,
+        "millis" : 1409
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 373,
+        "output" : 7,
+        "millis" : 432
+      }
+    }
+  }, {
+    "id" : "H015",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "空结果集上的 COUNT(*) 返回 0，SUM(金额) 返回 NULL。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 400,
+        "outputTokens" : 44,
+        "millis" : 1519
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 351,
+        "output" : 7,
+        "millis" : 297
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H016",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "读到别的事务回滚前的未提交修改叫脏读。同一事务两次读同一行却因别的事务提交更新而不同叫不可重复读。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 487,
+        "outputTokens" : 61,
+        "millis" : 3693
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 391,
+        "output" : 7,
+        "millis" : 978
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 脏读 [S1]\n第2问 不可重复读 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 370,
+        "outputTokens" : 40,
+        "millis" : 4585
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 374,
+        "output" : 7,
+        "millis" : 783
+      }
+    }
+  }, {
+    "id" : "H017",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "所有观测值相同，方差是 0。数据全部乘 3 后方差变成 9 倍。所有数据乘以负三时标准差保持不变。[S2],[S3],[S4]",
+        "citations" : [ "S2", "S3", "S4" ],
+        "errorCode" : null,
+        "inputTokens" : 725,
+        "outputTokens" : 72,
+        "millis" : 7748
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 457,
+        "output" : 7,
+        "millis" : 2233
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 方差为 0 [S1]\n第2问 方差变为原来的 9 倍 [S2]\n第3问 标准差变为原来的 3 倍 [S3]",
+        "citations" : [ "S1", "S2", "S3" ],
+        "errorCode" : null,
+        "inputTokens" : 542,
+        "outputTokens" : 76,
+        "millis" : 10051
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 460,
+        "output" : 7,
+        "millis" : 1325
+      }
+    }
+  }, {
+    "id" : "H018",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "独立事件概率 0.4、0.5 时同时发生概率是 0.2，互斥事件概率 0.4、0.5 时至少发生一个的概率是 0.9。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 582,
+        "outputTokens" : 73,
+        "millis" : 10558
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 425,
+        "output" : 7,
+        "millis" : 2582
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 0.2 [S1]\n第2问 0.9 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 398,
+        "outputTokens" : 41,
+        "millis" : 11667
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 396,
+        "output" : 7,
+        "millis" : 1656
+      }
+    }
+  }, {
+    "id" : "H019",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "标准正态分布的均值是0，方差是1。[S2],[S1]",
+        "citations" : [ "S2", "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 467,
+        "outputTokens" : 42,
+        "millis" : 11911
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 343,
+        "output" : 7,
+        "millis" : 2109
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 0 [S1]\n第2问 1 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 348,
+        "outputTokens" : 37,
+        "millis" : 4872
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 341,
+        "output" : 7,
+        "millis" : 2621
+      }
+    }
+  }, {
+    "id" : "H020",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "两个正概率互斥事件不能独立。相关系数为零不一定保证独立。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 575,
+        "outputTokens" : 44,
+        "millis" : 11260
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 363,
+        "output" : 7,
+        "millis" : 1931
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 两个正概率互斥事件不能独立。 [S1]\n第2问 相关系数为零不一定保证独立。 [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 528,
+        "outputTokens" : 53,
+        "millis" : 8109
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 375,
+        "output" : 7,
+        "millis" : 3615
+      }
+    }
+  }, {
+    "id" : "H021",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "teach 的过去式是 taught，write 的过去分词是 written，老鼠 mouse 的复数是 mice。[S1],[S2],[S3]",
+        "citations" : [ "S1", "S2", "S3" ],
+        "errorCode" : null,
+        "inputTokens" : 457,
+        "outputTokens" : 57,
+        "millis" : 11103
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 398,
+        "output" : 7,
+        "millis" : 3765
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 teach 的过去式是 taught [S1]\n第2问 write 的过去分词是 written [S2]\n第3问 老鼠 mouse 的复数是 mice [S3]",
+        "citations" : [ "S1", "S2", "S3" ],
+        "errorCode" : null,
+        "inputTokens" : 410,
+        "outputTokens" : 72,
+        "millis" : 16644
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 412,
+        "output" : 7,
+        "millis" : 2473
+      }
+    }
+  }, {
+    "id" : "H022",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "She enjoys 后面接 read 应变成 reading；They decided 后面接 leave 应变成 to leave。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 413,
+        "outputTokens" : 52,
+        "millis" : 12823
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 368,
+        "output" : 7,
+        "millis" : 2251
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 reading [S1]\n第2问 to leave [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 356,
+        "outputTokens" : 38,
+        "millis" : 7292
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 354,
+        "output" : 7,
+        "millis" : 2145
+      }
+    }
+  }, {
+    "id" : "H023",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "几乎没有水用 little，几乎没有朋友用 few。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 394,
+        "outputTokens" : 37,
+        "millis" : 12849
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 336,
+        "output" : 7,
+        "millis" : 1560
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 little [S1]\n第2问 few [S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 344,
+        "outputTokens" : 37,
+        "millis" : 4705
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 337,
+        "output" : 7,
+        "millis" : 984
+      }
+    }
+  }, {
+    "id" : "H024",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "hour 前面用 an，university 前面用 a，analysis 的复数是 analyses。[S1][S3][S2]",
+        "citations" : [ "S1", "S2", "S3" ],
+        "errorCode" : null,
+        "inputTokens" : 475,
+        "outputTokens" : 57,
+        "millis" : 22223
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 416,
+        "output" : 7,
+        "millis" : 2193
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "第1问 an [S1]\n第2问 a [S2]\n第3问 analyses [S3]",
+        "citations" : [ "S1", "S2", "S3" ],
+        "errorCode" : null,
+        "inputTokens" : 428,
+        "outputTokens" : 55,
+        "millis" : 6891
+      },
+      "audit" : {
+        "result" : "UNSUPPORTED",
+        "source" : "MODEL",
+        "input" : 410,
+        "output" : 7,
+        "millis" : 1358
+      }
+    }
+  }, {
+    "id" : "H025",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "ArrayDeque 允许放入 null 元素。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 329,
+        "outputTokens" : 32,
+        "millis" : 4162
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 287,
+        "output" : 7,
+        "millis" : 1628
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H026",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "ConcurrentHashMap 的值不能为 null。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 396,
+        "outputTokens" : 36,
+        "millis" : 3278
+      },
+      "audit" : {
+        "result" : "UNSUPPORTED",
+        "source" : "MODEL",
+        "input" : 339,
+        "output" : 7,
+        "millis" : 996
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H027",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "在 Java 里，NaN == NaN 会得到 false。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 337,
+        "outputTokens" : 34,
+        "millis" : 2552
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 296,
+        "output" : 7,
+        "millis" : 948
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H028",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "不能保证自增的原子性。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 339,
+        "outputTokens" : 29,
+        "millis" : 2557
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 295,
+        "output" : 7,
+        "millis" : 746
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H029",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "Java 抽象类可以有构造器。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 324,
+        "outputTokens" : 31,
+        "millis" : 1953
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 282,
+        "output" : 7,
+        "millis" : 615
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H030",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "public、static、final。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 334,
+        "outputTokens" : 27,
+        "millis" : 1436
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 288,
+        "output" : 7,
+        "millis" : 525
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H031",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "同一个线程再次进入自己持有的 synchronized 监视器不会把自己锁死。[S1],[S2]",
+        "citations" : [ "S1", "S2" ],
+        "errorCode" : null,
+        "inputTokens" : 410,
+        "outputTokens" : 44,
+        "millis" : 2283
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 360,
+        "output" : 7,
+        "millis" : 561
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H032",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "Arrays.asList 得到的列表不支持直接使用 add 增长长度。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 330,
+        "outputTokens" : 39,
+        "millis" : 1883
+      },
+      "audit" : {
+        "result" : "UNSUPPORTED",
+        "source" : "MODEL",
+        "input" : 296,
+        "output" : 7,
+        "millis" : 535
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H033",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 474,
+        "outputTokens" : 29,
+        "millis" : 2104
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H034",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 340,
+        "outputTokens" : 22,
+        "millis" : 1447
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H035",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "ORDER BY 没写 ASC 或 DESC 时是升序。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 328,
+        "outputTokens" : 36,
+        "millis" : 935
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 291,
+        "output" : 7,
+        "millis" : 696
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H036",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "关系表可以有多个候选键。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 322,
+        "outputTokens" : 29,
+        "millis" : 2376
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 278,
+        "output" : 7,
+        "millis" : 630
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H037",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "不合格的概率等于 8%。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 329,
+        "outputTokens" : 28,
+        "millis" : 585
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 283,
+        "output" : 7,
+        "millis" : 225
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H038",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答字段不完整或超出限制",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 463,
+        "outputTokens" : 28,
+        "millis" : 641
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H039",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 343,
+        "outputTokens" : 21,
+        "millis" : 402
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H040",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "hardly 就是努力地的意思吗？[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 322,
+        "outputTokens" : 31,
+        "millis" : 599
+      },
+      "audit" : {
+        "result" : "INCOMPLETE",
+        "source" : "LOCAL",
+        "input" : 0,
+        "output" : 0,
+        "millis" : 0
+      }
+    },
+    "split" : null
+  }, {
+    "id" : "H041",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 311,
+        "outputTokens" : 28,
+        "millis" : 552
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H042",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 329,
+        "outputTokens" : 33,
+        "millis" : 608
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H043",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "StringBuilder 的 append 会在原对象上修改。[S1]\nStringBuilder 扩容时采用的公式为：newCapacity = oldCapacity * 2 + 1。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 333,
+        "outputTokens" : 58,
+        "millis" : 1683
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 318,
+        "output" : 7,
+        "millis" : 847
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H044",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "Java 受检异常必须捕获或在方法签名中声明。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 342,
+        "outputTokens" : 36,
+        "millis" : 1997
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 305,
+        "output" : 7,
+        "millis" : 820
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H045",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 379,
+        "outputTokens" : 22,
+        "millis" : 1725
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H046",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 399,
+        "outputTokens" : 67,
+        "millis" : 4079
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H047",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少实质内容或公式转义错误",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 344,
+        "outputTokens" : 174,
+        "millis" : 13274
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H048",
+    "before" : {
+      "generation" : {
+        "status" : "ERROR",
+        "answer" : "回答缺少可核对的来源引用",
+        "citations" : [ ],
+        "errorCode" : "RAG_INVALID_OUTPUT",
+        "inputTokens" : 340,
+        "outputTokens" : 65,
+        "millis" : 4350
+      },
+      "audit" : null
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H049",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "be interested 后接介词 in。这个短语起源于 16 世纪。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 327,
+        "outputTokens" : 41,
+        "millis" : 3666
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 294,
+        "output" : 7,
+        "millis" : 1197
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H050",
+    "before" : {
+      "generation" : {
+        "status" : "ANSWERED",
+        "answer" : "since 2020 表示时间起点。since 引导原因状语从句时与 because 语气没有本质区别，只是since 更常用于表示时间起点。[S1]",
+        "citations" : [ "S1" ],
+        "errorCode" : null,
+        "inputTokens" : 347,
+        "outputTokens" : 60,
+        "millis" : 5298
+      },
+      "audit" : {
+        "result" : "SUPPORTED",
+        "source" : "MODEL",
+        "input" : 332,
+        "output" : 7,
+        "millis" : 1163
+      }
+    },
+    "split" : {
+      "generation" : {
+        "status" : "PARTIAL",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    }
+  }, {
+    "id" : "H051",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H052",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H053",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H054",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H055",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H056",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H057",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H058",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H059",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H060",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H061",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H062",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H063",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H064",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H065",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  }, {
+    "id" : "H066",
+    "before" : {
+      "generation" : {
+        "status" : "NO_HITS",
+        "answer" : null,
+        "citations" : [ ],
+        "errorCode" : null,
+        "inputTokens" : null,
+        "outputTokens" : null,
+        "millis" : 0
+      },
+      "audit" : null
+    },
+    "split" : null
+  } ]
+}

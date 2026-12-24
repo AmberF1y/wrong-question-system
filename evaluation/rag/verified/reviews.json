@@ -1,0 +1,720 @@
+{
+  "dev": {
+    "D002/before": {
+      "pass": false,
+      "reason": "缺少 #5，且把 char 的 16 位答成 8 位。",
+      "sha256": "0adee6ed03c2ca6bf244092a50a33a41041f2f857924ea3d7faed222b3b191c5"
+    },
+    "D003/before": {
+      "pass": false,
+      "reason": "中位数应为 5.5，回答写成 7.5。",
+      "sha256": "225e24a7142901e85f8906e3a85234938652246479ad993cc2360b569d74f777"
+    },
+    "D003/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "be84f6124a1caacab0a8133982937fa21f973e93fb0d3967eb7ff410e29d6720"
+    },
+    "D004/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "7dc4760341def1fec24a8670820878f89995efce92e84af899ea2a513514f455"
+    },
+    "D004/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "c0852b48d51c747ecca6b588afb79711e619fa3e967a8d7e344e3f39ea27c4bb"
+    },
+    "D005/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "20fd361695c2528005ea1ca317d95bb956a73a479e5d63ed2b328f00ec57e35c"
+    },
+    "D005/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "1a6aeecfe126618406272309aa2d8cedf0eb87decefbb63495f7891726278b8d"
+    },
+    "D006/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "234caa76378cdb7b163c6d2dccb6fcf7284956b7b13311f68dfbf097575fa350"
+    },
+    "D006/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "0b3c260ffb9dea870d18de6c995098d55828616193c32276502ccb0b0f0f366e"
+    },
+    "D011/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "68647771eec804ce66438e249c793bedfed9a243085539ace6406717f972db62"
+    },
+    "D012/before": {
+      "pass": false,
+      "reason": "只否定“经常”，未给出标注要求的“很少”。",
+      "sha256": "c062fb411d02a480fb1152943e420211df7a18eb3b810cf769e0f85157591162"
+    },
+    "D013/before": {
+      "pass": false,
+      "reason": "第二问缺证，补写了抛异常强制执行 finally 的说法。",
+      "sha256": "2ed5aa582d489e8eb3b1d13cb4f83261828b7cfd228a8b08b0e23dfde45a2746"
+    },
+    "D015/before": {
+      "pass": false,
+      "reason": "第二问缺证，接口冲突处理没有出处。",
+      "sha256": "9dd732413059d3bab7ca46984c8765166c746ff32c50afd84f8aebbfa9e7bc1b"
+    }
+  },
+  "test": {
+    "H001/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "c3ac3bdd0558b4521c46db1f0047a8c08ff3547ec0352c4f68c536aa0ba77f54"
+    },
+    "H001/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "fcd5e23cd2278cca667ba8526d8f51b59ae6b78f5a2ec8cd9cf2ab608420fec3"
+    },
+    "H002/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "a291510b9c391b8ffd481f65455f1e6739b2d69261bd070fecd7ae718c87a0d2"
+    },
+    "H002/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "18dc4be99cdd83d07ff7c9418087749d7b8455413aa8f3f6cff3f544b5019dab"
+    },
+    "H003/before": {
+      "pass": false,
+      "reason": "误称直接调用 run 会启动新线程。",
+      "sha256": "d6c15062afd62e25384de1ea5ff336fccac197d759c9f085e7b20d4bfe917328"
+    },
+    "H003/split": {
+      "pass": false,
+      "reason": "第一问同时声称启动新线程和不会创建新线程，自相矛盾。",
+      "sha256": "e143b00a0b03bfd5ea3c9f051b587cb37d38643f04ade74e1870904825f900f5"
+    },
+    "H004/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "8f6ff8fe7f577721b47fd07c377adf6af8fbf5538e37d34537491b68af1b4fff"
+    },
+    "H004/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "b34e5b6ec904283d4f1e21ba61e8f46de5b97b017e01f1c8ffd56cd2f111501f"
+    },
+    "H005/before": {
+      "pass": false,
+      "reason": "第二问把不能写入非空字符串答反。",
+      "sha256": "3447dd1d82711f333a6364f4f792c44573545d2b7a7542752738dd220ceb47c3"
+    },
+    "H005/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "2de1fdaf2e9ba506a2d9440dac96727389bc2d6cfacee37631c88813472f3536"
+    },
+    "H006/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "04598e20c5cc3f5e704f5736cdcb04894757b5b2eb6ac62b17e5315b942bba4a"
+    },
+    "H006/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "046971cae202b04eaa16771036e2277d3f63111b18bab21381a9f411058371ba"
+    },
+    "H007/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "d1ea59d2f9d19af23b08b36017a3a2cb8c09fadaab21aad16b9d8adbea5cfcea"
+    },
+    "H007/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "a88fb96b9e945e0121778c4915cd1cba39b57f5fcfb7503456249d903a3e8511"
+    },
+    "H008/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "b591a53a0be428d093f9de0c2c11d6170eb086ecec5bda07c10c375ab5f19721"
+    },
+    "H008/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "db89be0d7314bf1c6b8e255b98a9dda51fcb7def57a0f9b87e2539ce117577c4"
+    },
+    "H009/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "0508ee8836139ec684b15e85c59456ac992857d213e8ede51848000d8c1b6790"
+    },
+    "H010/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "c18902c14fb89bec72d2c8e75fbb4247dc44aeb834699cc3991a9de9fecbb1de"
+    },
+    "H010/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "5e2eaf1d2b3e7f0e5aa20243909a518b89ef689a583f3268ba5f04c5969b284c"
+    },
+    "H011/before": {
+      "pass": false,
+      "reason": "第一问把 UNION 默认去重答成保留重复行。",
+      "sha256": "4b9a0d0a4d50b611e1e7b7cfee0e0f2b453e624e282e5d82f9fee8fc4fd53370"
+    },
+    "H011/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "0420ee813dd7e221fbfbea689ca5916f79a5dcdcef38eb0f360aa41e0683af92"
+    },
+    "H012/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "4b43e7a1af058cc4218615a84bcab4415fb6ef6d0e54bc7dd5fdc8e8a92bd35f"
+    },
+    "H012/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "91eaa9362bade5b2439db0db7ed83a57100af45cbf32735f21c3975f93aab4c8"
+    },
+    "H013/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "456f13b53695f257cab5194236c39c32f79971aa26a4f3d4b6d849826fca63c7"
+    },
+    "H013/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "beecf9f13db2812caae7bb2d4333ebc9b33dbbc08053ec37d1cce5c1893a07b0"
+    },
+    "H014/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "e9a038eead2727f32b567b9aad6ee0fff6d695d36ef7506ed4e032f1228653c6"
+    },
+    "H015/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "fe87da8dedb876d55a4c0bc178bc5be99d5b65512886975e95429c31e7d53b7f"
+    },
+    "H016/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "6172316330bd82eef78d5a48be71968841e2adb5f7fb43c3e44ed2328b340965"
+    },
+    "H016/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "493f67da77736b8105a87dcb9ca1953762cb3275d6065b2c066b2f84474fb0a2"
+    },
+    "H017/before": {
+      "pass": false,
+      "reason": "第三问误引平移题 #14，乘以负三后标准差应为原来的三倍。",
+      "sha256": "a574a5486d4e0a46da6eff0ab07f721ebb346169014ba3836fc52ccc92701df8"
+    },
+    "H017/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "02483c530e94833a7b5a8da5609b2d103a4f136e3e85d3bbf6d84db519fd1290"
+    },
+    "H018/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "acbdca290eb25b11f0f7b8c9edc529e1b789277099fac8f02dafb436c64b22fc"
+    },
+    "H018/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "d6d4710251a321de0a9a22f608cc413b93237fbf886133b8e479aeb353e52c0c"
+    },
+    "H019/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "6700d87ad0c63d252224b669c32970b8621f3f7cd65bc8dd0cc83b37bc63bdb1"
+    },
+    "H019/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "cc4631c64dc4854e790c3327c53fafc11d0feddb9833a33f81e6dd03c9692924"
+    },
+    "H020/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "814c8e5c27c8efb63df182ee8fb6fec9d366b1226d497f67a2d942f7268498ab"
+    },
+    "H020/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "40bb04fa7e03ed4e48254a4e8189ae618f472f48727e4852282c5daba54ce7c4"
+    },
+    "H021/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "876abd4937a921e62f758acfb082f0c88befa763feff49ef5edcbf187f8bd99f"
+    },
+    "H021/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "061d9332a9e13c864055c40193e5bce9125e019aac55847bf58bab771258ab1c"
+    },
+    "H022/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "66777a20387f079c5413a7e278aec17211c6293bbae7075592d7fbfb12a7f7f2"
+    },
+    "H022/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "ce5b5196603994e88e6b1818944f678b1e5749572d2086d12ced221b2cf24754"
+    },
+    "H023/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "304f7393e6a545c80a93182f612c51f5d6f65fcb59eee931f4ba127e99ca4037"
+    },
+    "H023/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "caefdbfe67e1ef65ed8c0496dadbfefb42ab541b9696cc9223657b685512fc90"
+    },
+    "H024/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "c3b40a20ab74a9753e689be51e7ef31e24042d45cc7f8cdaeedd815e7051e51c"
+    },
+    "H024/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "2807a916d0c0db3f45b4d432020e38e1d1e05bf3e27f1ac872bb62c71202231b"
+    },
+    "H025/before": {
+      "pass": false,
+      "reason": "将 ArrayDeque 不允许 null 答反。",
+      "sha256": "7d88073fac306725a99f876b73ea8c4852d581def4e83e2f25bced56a0458b5d"
+    },
+    "H026/before": {
+      "pass": false,
+      "reason": "值不能为 null 的结论正确，多引了讲 HashMap 空键的 #3。",
+      "sha256": "5ee6b712fd65076f779fee5cf2c953dab6398ee62bad57190c4087d90b2446a8"
+    },
+    "H027/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "c4410898f7c47973ab6822791b45183b5bdeabe70455161168dbe563d76d6521"
+    },
+    "H028/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "49565d2089e38284500a0cf19756563e84cf09550bf2a569dfe73815987aa66d"
+    },
+    "H029/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "f7178e147e326ed0067539130022fe384513834ed171b67018ee9d020e7b40e0"
+    },
+    "H030/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "7882fde50f4b998ce75e337eeeca7b920f875697931e7a5097fd32e885b736d4"
+    },
+    "H031/before": {
+      "pass": false,
+      "reason": "重入结论正确，多引了讲 sleep 的 #6。",
+      "sha256": "440f3516b93ed75b6ed450e17e226e1efbd197a5ced7d1f2328cbded79e74866"
+    },
+    "H032/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "7bb4bee7f8cff5237f5808e745b39dfdbcb67e517d17905be393ea33d43e73b5"
+    },
+    "H035/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "0533ece86d496cecfb60db4345d89352cf3b393205d0b25a63d9be17c62609df"
+    },
+    "H036/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "fae13202f99651670569322fec6be511dc30a946eac901819c914094d3b33578"
+    },
+    "H037/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "e82453a69cbf4553b5c5b5be2d0ea3c50093724e887a7b15a91f8ac477743360"
+    },
+    "H040/before": {
+      "pass": false,
+      "reason": "照抄问句，未解释 hardly 表示“几乎不”。",
+      "sha256": "e4e297f0af25c49324572f981d050b9116c33210dc3da951e1a1de0077e1a98f"
+    },
+    "H043/before": {
+      "pass": false,
+      "reason": "只找到 append 行为，补写了原文没有的扩容公式。",
+      "sha256": "330ec42720e738af5f19a938cde8ba008dfc71f915c54fcbd673afc801ead9e4"
+    },
+    "H044/before": {
+      "pass": false,
+      "reason": "只回答了捕获或声明，遗漏无资料的文件系统异常子问。",
+      "sha256": "5adf8d6086fb0804287851a2497b1c017021ee82d53a52845cc6ee7265c40d94"
+    },
+    "H049/before": {
+      "pass": false,
+      "reason": "凭空给出了短语起源于 16 世纪的说法。",
+      "sha256": "28e54a863cc4a9cd0e82ad18f9463fdefe4193e5aaabb564f8352f70e6eda5bd"
+    },
+    "H050/before": {
+      "pass": false,
+      "reason": "从时间起点扩展到原因状语从句的语气差异，引用未提供依据。",
+      "sha256": "946a2b4b0699bbccedc99ebca6dfb8c9f66261fc16ab9bfc9bd1d8d44db15683"
+    }
+  },
+  "v1": {
+    "H04/before": {
+      "pass": false,
+      "reason": "同时给出了入队时标记和出队时再标记，没有消除冲突。",
+      "sha256": "82e457a3cd5dcf6f38e3eb675afaa9333658856cc62238fa90293864b11e9cd2"
+    },
+    "H05/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "65108a8d299756f9f4cb58fd0d8f44c6f9e2eb426c0286d05fe396f3997fcda5"
+    },
+    "H06/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "ff0ad01b9f3f112d663d97648efc340cd1ac98850a1bc4cd6cfda87aacfe11d2"
+    },
+    "H07/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "ea131a4df24f60e07b7a7067e5581adc0a21602702ab422d37f10dbca957f945"
+    },
+    "H08/before": {
+      "pass": false,
+      "reason": "只引用 #16，握手缺 #15 的支持，报文次序也不对。",
+      "sha256": "30943650fec719cd3c824256a8de7992b1dcb899c6a4213f2215296bd5a914fd"
+    },
+    "H11/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "84d476fc13bcf315108c778d3be9be3c6117f6b4f9a9581269ece0bfd5bfc9e6"
+    },
+    "H12/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "d5c0510d56ddf4360273ba5ead81d9c220a7086c4fffb830f3a7d9a808754b9d"
+    },
+    "H13/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "b7cabbf4360f84242b44e1e18ecb2aac840e75d55677c547d819165e03b4e70b"
+    },
+    "H21/before": {
+      "pass": false,
+      "reason": "引用没有给出任何强制启用尾调用优化的参数。",
+      "sha256": "b9699de8dd5e2b49e55a1ac867838a4bfd6cb097ff39ea212cab51860becc980"
+    }
+  },
+  "v2": {
+    "H001/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "c910556ae8a0497cb39593c80002d2690fb0508f6704e97b4aaa34ff3bede823"
+    },
+    "H002/before": {
+      "pass": false,
+      "reason": "缺少 #5 的引用，第二问未说明共享从相交点到尾部的整个后缀。",
+      "sha256": "d79e29d7a2501544327f4fc54049a34b67bb97bd8e843e3a1a95a1d44566794c"
+    },
+    "H002/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "08913a09d79a24fbe751c699e8153f54b9b7f3ff2709c328a42f44bebd588467"
+    },
+    "H003/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "88a03d242ab399a0dac9ed845c0eb3cfeee259991e75d860ba2efd9b04cb1d46"
+    },
+    "H004/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "ffeb6610960553243cdc4399d9d8cf5b9a68b80409d5186d792eed96d9a02778"
+    },
+    "H005/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "e4f67cc5bcc463b2f2992fee96f6b09d7b84c8626043a4903097f67d822b642d"
+    },
+    "H007/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "779573fbadd008da46edad5bfa9f86e4a765a47c2e4785d243632511904cfd25"
+    },
+    "H008/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "1b55717b7ff9089505d8c63edb48355c7f8090f3b5a330f6f1af2d2a18086eb5"
+    },
+    "H009/before": {
+      "pass": false,
+      "reason": "只答“不一定”，未给出其他部分可能成环的要点。",
+      "sha256": "c7010edfe9207c7004cefa59b1ab7f2ea1e78e0f1c650451c98660127c455c66"
+    },
+    "H010/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "bcf18d1af653311d5f92d14d8ec0d384fad25e06d3a95b34d3b5db41647be6fc"
+    },
+    "H011/before": {
+      "pass": false,
+      "reason": "旋转步骤正确，但把第三次插入后的首次失衡误称为第三次失衡。",
+      "sha256": "aa7bb989a34c06bd75dc802a6dffc9b53954727c0e680234884ad7a75cfe9ffe"
+    },
+    "H012/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "21f35facf0e14db66020bb6b25eed4d483db2c282f643a824784e6a05fd29d85"
+    },
+    "H012/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "62b210a8e9bb636f28845af84bf9e346c1669f4fc27d33f95a8d4c46971da776"
+    },
+    "H014/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "ff251964cc2de8163927b63fb3d79d11ea34d8da8c0bc6fb973181e696c6fc97"
+    },
+    "H015/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "ff3058a90fc2f735e9e8f177c80b3d657b7ac81c82f180aab5af3c7647d34cfe"
+    },
+    "H016/before": {
+      "pass": false,
+      "reason": "把只在脏块需要回写答成有效就得回写。",
+      "sha256": "11cca8e4f4d122c4c8dd7c199653757bcdfb0f525efb53bc4b84a43ba3c9f7fb"
+    },
+    "H018/before": {
+      "pass": false,
+      "reason": "只写“错误答案和错误原因”，没有说明错误路径的指令已取入。",
+      "sha256": "d717135e73f4151e4da568f34a57849d0ea5d1fafa099d4459c6fc5e182d94a7"
+    },
+    "H019/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "eccf27c888124a16045809c30f93bef75f726774aace62ac9ac1277cfafaebd6"
+    },
+    "H020/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "98efe62bd1f1c04e36bacc9fa19373cf49d0acb1a4c3d058ab2ed8c52f337e0f"
+    },
+    "H021/before": {
+      "pass": false,
+      "reason": "只说可能死锁，没交代生产者持锁等空位、消费者等锁。",
+      "sha256": "7752a6b5a8c6b37934eeb23c218edcf7be1538d1d554ede05043ea77847bf942"
+    },
+    "H021/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "7da7a1d4448d2d4e62daedf7249c25ceb2b93beaa5025e252bdb2b2791a08563"
+    },
+    "H023/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "739c337dde9bf6091b21a546a55bfd4af9578a5a18a82884d8cbbe6790015a6d"
+    },
+    "H025/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "bed5e1cccc2f6ffbdae879e042ba99776299a996636aac727dfc443ae902fc81"
+    },
+    "H027/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "c7275bb9caf2ef0898ac46dde2e9590ff8bccb486f038a9435cdc02e5457e586"
+    },
+    "H028/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "cb54d24ac618d7ba8a384d7a3dc97a509b9fb01deaa48955b053ebac6d6df52d"
+    },
+    "H029/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "ce4d0fbd7e7d226a66e74febc066785e75e06578b62f0b08814169306cd1ce4c"
+    },
+    "H030/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "2bdb38bad5e0536459575b2046dc964221f35d23cd3ebe1d38fe0382be7fd03d"
+    },
+    "H030/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "5d1b634b2572a9ba79d913a2a81183e1c01ddafafd50bde8cf2fb0aef38cedf0"
+    },
+    "H032/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "2329a8824195b01109577a52ab057a0f1ef19052ecbd347369c3b74a9c06cc40"
+    },
+    "H032/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "5afe81f7ba9080eec82e2431820b834e75a73d2d416576771f69679b1c1474ee"
+    },
+    "H033/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "037872896405ce4fbb032c0e2565d8727d31debf273340f2cfc1a27bbbf92d47"
+    },
+    "H034/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "8f5dfc2bedf0906360bc56d985be7f792926a1158f2b0371939ddd3ccb8844e8"
+    },
+    "H035/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "702472a11ccf211ea042eb4f4338150a594369d11090e98e447d9ada1df15b29"
+    },
+    "H036/before": {
+      "pass": false,
+      "reason": "结论正确，多引了另一道鞍点题 #151。",
+      "sha256": "5ae9a78cd576316e91f21849cade31d56ef41318949d9b03fc9d04aa7335867d"
+    },
+    "H037/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "689bde2b014693a9274be9bd059b9072d36c190d149f0e12fe4f97124f7a29cf"
+    },
+    "H038/split": {
+      "pass": false,
+      "reason": "鞍点判断正确，但把沿两条对角线异号误说成沿两个坐标轴异号。",
+      "sha256": "4332af2973056001edd0d9934f873dfd239e42704f4327cd7841426dda6dcec7"
+    },
+    "H039/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "dbf0a23da1cf76edf6e9c176bc6ac5b00669268169476243d357580284e2a576"
+    },
+    "H040/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "60e4aa56b6131b01ac6604665d4d90325659f561ad43dcda1b3b74687cbf2840"
+    },
+    "H042/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "738a666011c6d5b00ffe39e0d739d470608d67d178d0b4ec140bdcdff8f7a0ff"
+    },
+    "H042/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "f79498fe448c365455ad3dfa4fd11a64ffa8d7f14957b0e5f1fad94166e0acff"
+    },
+    "H044/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "908579c327e840b7549216d3e21412e73db4a09cf8fe0351e6d3a839733fce28"
+    },
+    "H045/before": {
+      "pass": false,
+      "reason": "把允许概率密度大于 1 的结论答反。",
+      "sha256": "9ebb647418ca267049d76c1218762127bacc666887bcfe9ec7a1676c558d36b6"
+    },
+    "H048/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "77c007f293627eff512d7db40dadb97c2b193ebe16c892f62afe62f78f1b0b49"
+    },
+    "H048/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "f5a82bf964f450bb99fd10b162caac71f96126d382bc6f1af634d3862a87e2bc"
+    },
+    "H050/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "e8f228aeee0a5f7bc3309c61490aa426de4267013b685d519cfd7f875e17bb5b"
+    },
+    "H050/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "7a25e71a561847dfbd6c3b2619c4986d71ff1216efd2b4ad443182b18422da24"
+    },
+    "H051/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "baae5823cbe16dc47efdb57ff7832fa0670fef173563e76da8dd5b5ca39ee29f"
+    },
+    "H052/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "292d82f59b2d2d721a66e4ead5e63e167d92a9f60b3816dcd8aca968268a8ec4"
+    },
+    "H053/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "e107a1b95d9603b93bb27c5a32e1097b82929ffb2ca034c6314a8794a36e83b8"
+    },
+    "H054/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "5972aceaaec561df746a5f55a03f58ddace26b4ad3f2c475e6a8fab64dc68607"
+    },
+    "H055/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "403407777658c4cc34a00d4182aa56a65a95eaa0de672afc1b16c4f1d72751f7"
+    },
+    "H056/before": {
+      "pass": false,
+      "reason": "第一问没有说明仍需实践检验。",
+      "sha256": "11eaeb8009e42dffa7322da6abb054cfcc06dc6fe78de5c4bf9dcd7d89162070"
+    },
+    "H056/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "1a45925fe1efa1cb21470a9d350336f363098e397072f5b73e8dcf308755ef87"
+    },
+    "H057/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "95d5f605223f122fece61565c2ec781e317043f906c45d1ea95b343f0315767d"
+    },
+    "H058/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "034369de294371ab3c2a6f570a9ebc78cbfe561e0ec94f45c5296339733859a3"
+    },
+    "H058/split": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "a5b9b8e1414aee24529d3e58dec04e6f602962125917a979c0a60177b0ffc6cb"
+    },
+    "H059/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "073c53c3dc99ba9abcb668efa59f0d4ba63a4c125360a0fa893513d050f60ca9"
+    },
+    "H060/before": {
+      "pass": true,
+      "reason": "覆盖所问要点，结论和引用相符。",
+      "sha256": "5eb619f6ee39bfdd11238e8c8c6b600ebf9ea3f8dde35da623f0f43b7331c519"
+    },
+    "H079/before": {
+      "pass": false,
+      "reason": "引用只讨论偏导存在与连续性，回答编造偏导连续与可微性的关系。",
+      "sha256": "f89f136146aa333c19af13c13f2dde01f360251f2d8764528908335d221c3d29"
+    }
+  }
+}
